@@ -1,8 +1,8 @@
-- [Database](#Database)
-- [Backend](#Backend)
+- [Dev Application Map](#dev-application-map)
+- [API](#api)
 - [Frontend](#Frontend)
 
-## Database
+## Dev Application Map
 
 [Dev Application Map](https://portal.azure.com/#@cdc.onmicrosoft.com/resource/subscriptions/7d1e3999-6577-4cd5-b296-f518e5c8e677/resourceGroups/prime-simple-report-dev/providers/Microsoft.Insights/components/prime-simple-report-dev-insights/applicationMap)
 
