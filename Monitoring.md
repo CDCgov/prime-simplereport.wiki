@@ -1,5 +1,6 @@
 - [Application Map](#application-map)
 - [API](#api)
+- [Alerts](#alerts)
 - [Frontend](#Frontend)
 
 ## Application Map
