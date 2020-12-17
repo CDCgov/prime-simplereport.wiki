@@ -1,6 +1,7 @@
 - [Application Map](#application-map)
 - [API](#api)
   - [Failures](#failures)
+  - [Live Metrics](#live-metrics)
 - [Alerts](#alerts)
 - [Frontend](#Frontend)
 
@@ -23,6 +24,10 @@
 [Failure Dashboard](https://portal.azure.com/#@cdc.onmicrosoft.com/resource/subscriptions/7d1e3999-6577-4cd5-b296-f518e5c8e677/resourceGroups/prime-simple-report-prod/providers/Microsoft.Insights/components/prime-simple-report-prod-insights/failures)
 
 [How to Diagnose a failure](https://docs.microsoft.com/en-us/azure/azure-monitor/app/asp-net-exceptions#diagnosing-failures-using-the-azure-portal)
+
+### Live Metrics
+
+[Last 60 seconds dashborad](https://portal.azure.com/#@cdc.onmicrosoft.com/resource/subscriptions/7d1e3999-6577-4cd5-b296-f518e5c8e677/resourceGroups/prime-simple-report-prod/providers/Microsoft.Insights/components/prime-simple-report-prod-insights/quickPulse)
 
 ## Alerts
 
