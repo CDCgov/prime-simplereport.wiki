@@ -1,5 +1,6 @@
 - [Application Map](#application-map)
 - [API](#api)
+  - [Failures](#failures)
 - [Alerts](#alerts)
 - [Frontend](#Frontend)
 
@@ -17,6 +18,11 @@
 
 
 [Azure Insights Dashboard](https://portal.azure.com/#@cdc.onmicrosoft.com/dashboard/arm/subscriptions/7d1e3999-6577-4cd5-b296-f518e5c8e677/resourcegroups/prime-simple-report-dev/providers/microsoft.portal/dashboards/3c5cceae-f2c6-4ede-9efa-3ee591b8234b-dashboard)
+
+### Failures
+[Failure Dashboard](https://portal.azure.com/#@cdc.onmicrosoft.com/resource/subscriptions/7d1e3999-6577-4cd5-b296-f518e5c8e677/resourceGroups/prime-simple-report-prod/providers/Microsoft.Insights/components/prime-simple-report-prod-insights/failures)
+
+[How to Diagnose a failure](https://docs.microsoft.com/en-us/azure/azure-monitor/app/asp-net-exceptions#diagnosing-failures-using-the-azure-portal)
 
 ## Alerts
 
