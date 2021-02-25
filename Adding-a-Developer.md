@@ -24,3 +24,4 @@
 
 ## Site admin
 * ask developer to add themselves to the `simple-report.site-admin-emails` list in `application-azure-${ENV}.yaml`
+    * the email used has to match their okta username
