@@ -13,6 +13,10 @@
   * send new developer link: https://github.com/usds/prime-simplereport-docs/invitations
 
 ## Okta
-- Add user to Okta via https://hhs-prime-admin.okta.com/admin/users
-- go to the newly created user profile and assign apps for all environments
-- add to groups for test and dev
+* Add user to Okta via https://hhs-prime-admin.okta.com/admin/users
+* go to the newly created user profile and assign apps for all environments
+* add to groups for test and dev
+
+## Azure
+* ask dev to sign in to portal.azure.com
+* Go to every Resource group -> Access control (IAM). Select "+ Add". Select "Add role assignment". fill out form and save
