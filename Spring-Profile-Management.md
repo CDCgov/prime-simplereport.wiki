@@ -24,7 +24,7 @@ In addition, we have one set of "facet" profiles to link API deployments to Okta
 :-----:|:-----:|
 no-security|Disables Okta authentication and gets user identity from demo user configuration, not JWT
 no-okta-mgmt|Creates and manages Okta resources (users, groups) in-memory vs thru Okta management API
-single-tenant|Disables Okta authorization
+single-tenant|Disables Okta authorization...? (seems suspiciously similar to no-security)
 create-sample-data|Initializes sample organization, facilities, users
 auth-dev|enables authority testing at /authTest
 
