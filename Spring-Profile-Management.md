@@ -20,12 +20,12 @@ Profiles that are intended to define a deployment environment include:
 
 In addition, we have one set of "facet" profiles to link API deployments to Okta environments: `okta-dev`, `okta-stg` and `okta-prod`. These should be included in deployment-specific profiles using `spring.profiles.include`, as if they were bean-activating profiles.
 
-**Profile**|**Authentication**|**Contains Profiles**|**Comments**
-:-----:|:-----:|:-----:|:-----:|
-no-security|None||
-no-okta-mgmt|N/A||
-single-tenant|||
-create-sample-data|||
+**Profile**|**Comments**
+:-----:|:-----:|
+no-security|Disables Okta authentication and gets user identity from demo user configuration, not JWT
+no-okta-mgmt|Creates and manages Okta resources (users, groups) in-memory vs thru Okta management API
+single-tenant|Disables Okta authorization
+create-sample-data|
 
 **Environment**|**azure-***|**okta-***|**no-security**|**single-tenant**|**no-okta-mgmt**|**create-sample-data**|**auth-dev**|**local**
 :-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
