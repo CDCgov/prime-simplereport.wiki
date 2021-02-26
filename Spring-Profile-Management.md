@@ -36,7 +36,7 @@ demo|azure-demo,no-security,single-tenant,no-okta-mgmt,create-sample-data|Y||Y|Y
 training|azure-training,no-security,single-tenant,no-okta-mgmt,create-sample-data|Y||Y|Y|Y|Y||
 pentest|azure-pentest,okta-pentest|Y|Y||||||
 stg|azure-stg,okta-stg|Y|Y||||||
-dev|azure-dev,okta-dev,auth-dev|Y|Y||||||
+dev|azure-dev,okta-dev,auth-dev|Y|Y|||||Y|
 test|azure-test,okta-test,auth-dev|Y|Y|||||Y|
 local|dev,no-security,auth-dev,single-tenant,create-sample-data,local|||Y|Y||Y|Y|Y
 unit tests|no-security,no-okta-mgmt,local(?)|||Y||Y|||Y
