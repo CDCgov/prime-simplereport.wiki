@@ -26,6 +26,7 @@ no-security|Disables Okta authentication and gets user identity from demo user c
 no-okta-mgmt|Creates and manages Okta resources (users, groups) in-memory vs thru Okta management API
 single-tenant|Disables Okta authorization
 create-sample-data|Initializes sample organization, facilities, users
+auth-dev|enables authority testing at /authTest
 
 **Environment**|**azure-***|**okta-***|**no-security**|**single-tenant**|**no-okta-mgmt**|**create-sample-data**|**auth-dev**|**local**
 :-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
