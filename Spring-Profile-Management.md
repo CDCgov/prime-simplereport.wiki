@@ -37,7 +37,7 @@ pentest|Y|Y||||||
 stg|Y|Y||||||
 dev|Y|Y|||||Y|
 test|Y|Y|||||Y|
-local|||Y|Y||Y|Y|Y
+local dev|||Y|Y||Y|Y|Y
 unit tests|||Y||Y|||Y
 
 ## Did we miss any?
