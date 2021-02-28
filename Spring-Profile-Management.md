@@ -12,21 +12,18 @@ out of src/main). These profiles are mainly incorporated into deployment profile
 ## Profiles for deployment
 
 Profiles that are intended to define a deployment environment include:
-* `dev` (local development, though also used for some tests)
-* `local` is a special case profile that is ignored by git so that local property overrides can be made without editing a version-controlled file. It is automatically included in the `dev` profile, but otherwise ignored.
-* `prod` (original production deployment)
-* `cloud` (any deployment to cloud.gov or other PCF instance)
-* `azure-dev`, `azure-demo`, `azure-staging` and `azure-prod`, which are the eventual profiles for deploying through managed infrastructure.
+* `dev` (local development)
+* `azure-${ENV}`, where the current list of options includes `dev` (confusingly), `test`, `demo`, `training`, `stg`, `prod` and `pentest`. These are the base profiles for deploying through managed infrastructure in Azure: other bean profiles activated for each environment are listed in `spring.profiles.include` in these property files.
 
-In addition, we have one set of "facet" profiles to link API deployments to Okta environments: `okta-dev`, `okta-stg` and `okta-prod`. These should be included in deployment-specific profiles using `spring.profiles.include`, as if they were bean-activating profiles.
+In addition, we have one set of "facet" profiles to link API deployments to Okta environments: `okta-dev`, `okta-stg` and so forth. These should be included in deployment-specific profiles using `spring.profiles.include`, as if they were bean-activating profiles.
 
 **Profile**|**Comments**
 :-----:|:-----:|
 no-security|Disables Okta authentication and gets user identity from demo user configuration, not JWT
 no-okta-mgmt|Creates and manages Okta resources (users, groups) in-memory vs thru Okta management API
-single-tenant|Disables Okta authorization...? (seems suspiciously similar to no-security)
+single-tenant| Disables Okta authorization falls back on a single organization for all users. Currently only used in conjunction with no-security.
 create-sample-data|Initializes sample organization, facilities, users
-auth-dev|enables authority testing at /authTest
+auth-dev|enables authorization testing at /authTest
 
 **Environment**|**azure-***|**okta-***|**no-security**|**single-tenant**|**no-okta-mgmt**|**create-sample-data**|**auth-dev**|**local**
 :-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
