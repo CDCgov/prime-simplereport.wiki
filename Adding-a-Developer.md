@@ -15,7 +15,7 @@
 ## Okta
 * Add user to Okta via https://hhs-prime-admin.okta.com/admin/users
 * go to the newly created user profile and assign apps for all environments
-* add to groups for test and dev
+* add to groups for test and dev, as well as Prime Team Members and Prime Okta Admins
 
 ## Azure
 * ask dev to sign in to portal.azure.com
