@@ -20,22 +20,21 @@ In addition, we have one set of "facet" profiles to link API deployments to Okta
 **Profile**|**Comments**
 :-----:|:-----:|
 no-security|Disables Okta authentication and gets user identity from demo user configuration, not JWT
-no-okta-mgmt|Creates and manages Okta resources (users, groups) in-memory vs thru Okta management API
-single-tenant| Disables Okta authorization falls back on a single organization for all users. Currently only used in conjunction with no-security.
+no-okta-mgmt|Creates and manages Okta resources (users, groups) in-memory vs thru Okta management API. Highly correlated with no-security.
 create-sample-data|Initializes sample organization, facilities, users
 auth-dev|enables authorization testing at /authTest
 
-**Environment**|**azure-***|**okta-***|**no-security**|**single-tenant**|**no-okta-mgmt**|**create-sample-data**|**auth-dev**|**local**
-:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
-prod|Y|Y||||||
-demo|Y||Y|Y|Y|Y||
-training|Y||Y|Y|Y|Y||
+**Environment**|**azure-***|**okta-***|**no-security**|**no-okta-mgmt**|**create-sample-data**|**auth-dev**|**local**|
+:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
+prod|Y|Y|||||
+demo|Y||Y|Y|Y||
+training|Y||Y|Y|Y||
 pentest|Y|Y||||||
-stg|Y|Y||||||
-dev|Y|Y|||||Y|
-test|Y|Y|||||Y|
-local dev|||Y|Y||Y|Y|Y
-unit tests|||Y||Y|||Y
+stg|Y|Y|||||
+dev|Y|Y||||Y||
+test|Y|Y||||Y||
+local dev|||Y|Y|Y|Y|Y
+unit tests|||Y|Y|||Y
 
 ## Did we miss any?
 
