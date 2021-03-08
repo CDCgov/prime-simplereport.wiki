@@ -6,8 +6,7 @@ profiles from the first set within them.
 
 ## Profiles within the code 
 
-See the BeanProfiles class for profiles that can be used within the code. At the time of this writing they are `no-security`, `single-tenant`, and `auth-dev`. In addition, there is a `test` profile for integration tests, though this should probably be removed (or at least moved
-out of src/main). These profiles are mainly incorporated into deployment profiles by way of the `spring.profiles.include` property.
+See the BeanProfiles class for profiles that can be used within the code. At the time of this writing they are `no-security`, `no-okta-mgmt`, `create-sample-data` and `server-debug`. These profiles are mainly incorporated into deployment profiles by way of the `spring.profiles.include` property.
 
 ## Profiles for deployment
 
@@ -22,9 +21,9 @@ In addition, we have one set of "facet" profiles to link API deployments to Okta
 no-security|Disables Okta authentication and gets user identity from demo user configuration, not JWT
 no-okta-mgmt|Creates and manages Okta resources (users, groups) in-memory vs thru Okta management API. Highly correlated with no-security.
 create-sample-data|Initializes sample organization, facilities, users
-auth-dev|enables authorization testing at /authTest
+server-debug|enables some simple echo-back features to show what the server sees for a request, to be compared with what the developer expected it to see
 
-**Environment**|**azure-***|**okta-***|**no-security**|**no-okta-mgmt**|**create-sample-data**|**auth-dev**|**local**|
+**Environment**|**azure-***|**okta-***|**no-security**|**no-okta-mgmt**|**create-sample-data**|**server-debug**|**local**|
 :-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
 prod|Y|Y|||||
 demo|Y||Y|Y|Y||
