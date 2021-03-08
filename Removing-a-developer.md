@@ -5,7 +5,7 @@
 * remove from [application](https://github.com/CDCgov/prime-simplereport/settings/access)
 * remove from [static site](https://github.com/CDCgov/SimpleReport_Public_Site/settings/access)
 * remove from [internal docs](https://github.com/usds/prime-simplereport-docs/settings/access)
-
+* remove from [Coverity](https://scan.coverity.com/projects/cdcgov-prime-simplereport?tab=members)
 
 ## Okta
 * Deactivate user on Okta via https://hhs-prime-admin.okta.com/admin/users
