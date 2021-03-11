@@ -12,6 +12,7 @@
 
 ## Azure
 * Go to every Resource group -> Access control (IAM). Select the reveloper. Select "X Remove"
+* Go to key vault `simple-report-global` and remove users Access policies
 
 ## Site admin
 * remove developers email from `simple-report.site-admin-emails` list in `application-azure-${ENV}.yaml`
