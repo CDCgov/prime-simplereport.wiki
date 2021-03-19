@@ -12,6 +12,14 @@ We currently store all of this, implicitly or explicitly, in the DeviceType obje
 
 And that's why we need a wiki page to explain it.
 
+# SimpleReport Original Data Model: most things are implicit, the DeviceType owns everything else
+
+* the type of device on which the test was run is a first-class object. It is identified by its make and model _(this is a thing some of us misunderstood because we were confused about the different taxonomy codes that exist)_
+* the type of specimen is implicit: it is always a nasal swab
+* the identity of the actual biochemical assay being run, as described by its [LOINC code](https://www.cdc.gov/csels/dls/sars-cov-2-livd-codes.html), is a property of the device type (each device type can only one be used to record one assay in this configuration)
+* the class of biochemical marker being assayed is implicit in the LOINC code, but we assumed everything was an antigen test (this was close to correct)
+* the disease being diagnosed is in all cases COVID-19
+
 # LOL Ben hasn't filled this in yet.
 
 Make him do that.
