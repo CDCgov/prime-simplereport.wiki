@@ -12,7 +12,9 @@ We currently store all of this, implicitly or explicitly, in the DeviceType obje
 
 And that's why we need a wiki page to explain it.
 
-# SimpleReport Original Data Model: most things are implicit, the DeviceType owns everything else
+# SimpleReport Data Model Evolution
+
+## Original Data Model: most things are implicit, the DeviceType owns everything else
 
 * the type of device on which the test was run is a first-class object. It is identified by its make and model _(this is a thing some of us misunderstood because we were confused about the different taxonomy codes that exist)_
 * the type of specimen is implicit: it is always a nasal swab
@@ -20,6 +22,17 @@ And that's why we need a wiki page to explain it.
 * the class of biochemical marker being assayed is implicit in the LOINC code, but we assumed everything was an antigen test (this was close to correct)
 * the disease being diagnosed is in all cases COVID-19
 
-# LOL Ben hasn't filled this in yet.
+## Next: swab types and assay names sneak in
+
+* As an intermediate step before making specimen types fully functional, we added a "swab type" field to DeviceType, allowing each DeviceType to have its own swab type, but still requiring all users of the same type of device to be using the same type of swab
+* In order to enable printing with an assay name instead of a LOINC code, we implemented a ghastly shim that provides all the human-readable names that go along with the LOINC codes that are currently active in production
+
+## Coming soon: first class SpecimenTypes
+
+## Cut to the chase
+
+What we would need to make this a fully configurable multi-disease system. 
+
+## LOL Ben hasn't filled this in yet.
 
 Make him do that.
