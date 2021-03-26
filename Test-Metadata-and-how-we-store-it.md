@@ -29,10 +29,19 @@ And that's why we need a wiki page to explain it.
 
 ## Coming soon: first class SpecimenTypes
 
-## Cut to the chase
+* In this model, SpecimenType has a many-to-many relationship to DeviceType: a given method of specimen collection (finger stick, nasal swab, etc.) can be used for many device types, and a given device type (Abbott IDNow, for example) may be able to use several types of specimen collection.
+* each test now links to a specimen-type/device-type tuple (imaginatively titled "DeviceSpecimenType")
+* each facility now has a set of DeviceSpecimenTypes representing the combinations that they employ
+* SpecimenType has the collection location code as a secondary value because some public health departments insist on it, even though it's implied by a sufficiently precise specimen type code
 
-What we would need to make this a fully configurable multi-disease system. 
 
-## LOL Ben hasn't filled this in yet.
+## And in the end...
 
-Make him do that.
+What we would need to make this a fully configurable multi-disease system is a couple of steps beyond:
+
+* assay type needs to become a database-managed entity, so that the information currently stored in the TestDescription shim in the graphql layer can be extended to more test types
+* AssayType would need a many-to-one relationship to "Condition" (or "Disease" if you want a scarier-sounding but less ambiguous entity title)
+* Each DeviceType would then have a many-to-many relationship with AssayType, indicating which tests (for which diseases) are capable of being carried out using this type of device.
+* The queue would then be either separated by or filterable by disease, and your options for which device you were using would depend which disease you were trying to detect.
+
+
