@@ -21,9 +21,8 @@
 
 ## Azure
 * ask dev to sign in to portal.azure.com
-* Go to every Resource group -> Access control (IAM). Select "+ Add". Select "Add role assignment". Select "Owner" for the role, make sure "User, group, or service principal" is selected for "Assign Access To" (it should be by default), and then enter the email address(es) of the user being added - you can add multiple addresses at once if needed. Then save.
-* Follow instructions at https://github.com/usds/prime-simplereport-docs/tree/main/azure#notes-on-key-vaults
-* Add Access policy for new user to key vault simple-report-global
+* add the dev to the "SimpleReport Maintainers" group
+* 🎉 
 
 ## Site admin
 * ask developer to add themselves to the `simple-report.site-admin-emails` list in `application-azure-${ENV}.yaml`
