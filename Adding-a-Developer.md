@@ -2,7 +2,7 @@
 
 ## Information needed
 * CDC email
-* github username
+* Github username
 
 ## GitHub access
 * Invite to [application](https://github.com/CDCgov/prime-simplereport/settings/access)
@@ -16,11 +16,11 @@
 
 ## Okta
 * Add user to Okta via https://hhs-prime-admin.okta.com/admin/users
-* go to the newly created user profile and assign apps for all environments
-* add to groups for test and dev, as well as Prime Team Members and Prime Okta Admins
-* to make the user a site admin, add to admin group for each appropriate environment (`SR-${ENV}-ADMINS`), this replaces the old `site-admin-emails` list in the source code
+* Go to the newly created user profile and assign apps for all environments
+* Add to groups for test and dev, as well as Prime Team Members and Prime Okta Admins
+* To make the user a site admin, add to admin group for each appropriate environment (`SR-${ENV}-ADMINS`), this replaces the old `site-admin-emails` list in the source code
 
 ## Azure
-* ask dev to sign in to portal.azure.com
-* add the dev to the "SimpleReport Maintainers" group
+* Ask dev to sign in to portal.azure.com
+* Add the dev to the "SimpleReport Maintainers" group
 * 🎉 
