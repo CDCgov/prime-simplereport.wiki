@@ -18,12 +18,9 @@
 * Add user to Okta via https://hhs-prime-admin.okta.com/admin/users
 * go to the newly created user profile and assign apps for all environments
 * add to groups for test and dev, as well as Prime Team Members and Prime Okta Admins
+* to make the user a site admin, add to admin group for each appropriate environment (`SR-${ENV}-ADMINS`), this replaces the old `site-admin-emails` list in the source code
 
 ## Azure
 * ask dev to sign in to portal.azure.com
 * add the dev to the "SimpleReport Maintainers" group
 * 🎉 
-
-## Site admin
-* ask developer to add themselves to the `simple-report.site-admin-emails` list in `application-azure-${ENV}.yaml`
-    * the email used has to match their okta username
