@@ -9,12 +9,10 @@
 
 ## Okta
 * Deactivate user on Okta via https://hhs-prime-admin.okta.com/admin/users
+* Remove the user from the Okta site admin groups (`SR-${ENV}-ADMINS`).  Though not technically required, this will keep the group lists short and easier to scan who has these privileges.
 
 ## Azure
 * Remove the developer from the "SimpleReport Maintainers" group and the "SimpleReport Azure Admins" group (if that second group still exists)
 * These may be obsolete but may not: please check.
   * Go to every Resource group -> Access control (IAM). Select the developer. Select "X Remove"
   * Go to key vault `simple-report-global` and remove users Access policies
-
-## Site admin
-* remove developers email from `simple-report.site-admin-emails` list in `application-azure-${ENV}.yaml`
