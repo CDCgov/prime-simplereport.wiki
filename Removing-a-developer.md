@@ -16,3 +16,6 @@
 * These may be obsolete but may not: please check.
   * Go to every Resource group -> Access control (IAM). Select the developer. Select "X Remove"
   * Go to key vault `simple-report-global` and remove users Access policies
+
+## Pagerduty
+* delete user https://prime-cdc.pagerduty.com/users
