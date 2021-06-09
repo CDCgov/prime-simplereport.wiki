@@ -12,7 +12,7 @@
 * Remove the user from the Okta site admin groups (`SR-${ENV}-ADMINS`).  Though not technically required, this will keep the group lists short and easier to scan who has these privileges.
 
 ## Azure
-* Remove the developer from the "SimpleReport Maintainers" group and the "SimpleReport Azure Admins" group (if that second group still exists)
+* Remove the developer from the "[SimpleReport Maintainers](https://portal.azure.com/#blade/Microsoft_AAD_IAM/GroupDetailsMenuBlade/Members/groupId/6e6c47eb-5b10-45a9-bd94-2795a0391f51)" group and the "[SimpleReport Azure Admins](https://portal.azure.com/#blade/Microsoft_AAD_IAM/GroupDetailsMenuBlade/Members/groupId/46af84f6-c7cc-4009-ac24-87378ebd4e4d)" group (if that second group still exists)
 * These may be obsolete but may not: please check.
   * Go to every Resource group -> Access control (IAM). Select the developer. Select "X Remove"
   * Go to key vault `simple-report-global` and remove users Access policies
