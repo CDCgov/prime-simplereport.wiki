@@ -7,7 +7,9 @@
 ## GitHub access
 * Invite to [application](https://github.com/CDCgov/prime-simplereport/settings/access)
   * send new developer link: https://github.com/CDCgov/prime-simplereport/invitations
-  * ask developer to verify access to [sonarcloud](https://sonarcloud.io/dashboard?id=CDCgov_prime-data-input-client) after accepting invite
+  * after the developer accepts the invite. ask the developer to verify access to:
+    * [sonarcloud](https://sonarcloud.io/dashboard?id=CDCgov_prime-data-input-client) 
+    * [chromatic](https://www.chromatic.com/builds?appId=60a556a7c807cc0039ec6786)
 * Invite to [static site](https://github.com/CDCgov/SimpleReport_Public_Site/settings/access)
   * send new developer link: https://github.com/CDCgov/SimpleReport_Public_Site/invitations
 * Invite to [internal docs](https://github.com/usds/prime-simplereport-docs/settings/access)
