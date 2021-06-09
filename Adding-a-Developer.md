@@ -23,4 +23,12 @@
 ## Azure
 * Ask dev to sign in to portal.azure.com
 * Add the dev to the "[SimpleReport Maintainers](https://portal.azure.com/#blade/Microsoft_AAD_IAM/GroupDetailsMenuBlade/Members/groupId/6e6c47eb-5b10-45a9-bd94-2795a0391f51)" group
-* 🎉 
+
+
+## PagerDuty
+* Add the dev to [PagerDuty](https://prime-cdc.pagerduty.com/users)
+* Prompt the dev to install the PagerDuty app and setup their notifications
+* Add the user to the [SimpleReport Escalation](https://prime-cdc.pagerduty.com/escalation_policies#PVF6645)
+
+🎉 🎉 🎉 🎉 🎉 
+
