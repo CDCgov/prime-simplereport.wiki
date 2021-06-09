@@ -22,5 +22,5 @@
 
 ## Azure
 * Ask dev to sign in to portal.azure.com
-* Add the dev to the "SimpleReport Maintainers" group
+* Add the dev to the "[SimpleReport Maintainers](https://portal.azure.com/#blade/Microsoft_AAD_IAM/GroupDetailsMenuBlade/Members/groupId/6e6c47eb-5b10-45a9-bd94-2795a0391f51)" group
 * 🎉 
