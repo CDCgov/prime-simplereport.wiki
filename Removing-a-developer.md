@@ -17,5 +17,10 @@
   * Go to every Resource group -> Access control (IAM). Select the developer. Select "X Remove"
   * Go to key vault `simple-report-global` and remove users Access policies
 
-## Pagerduty
-* delete user https://prime-cdc.pagerduty.com/users
+## Other Services
+* DAP: Ask dev to follow the [instructions](https://github.com/usds/prime-simplereport-docs/wiki/DAP-access) 
+* search.gov: add the user to https://search.usa.gov/sites/8523/users
+* Pagerduty: delete user https://prime-cdc.pagerduty.com/users
+
+
+* 
