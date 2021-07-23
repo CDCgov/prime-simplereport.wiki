@@ -36,6 +36,7 @@
 ## Other Services
 * DAP: Ask dev to follow the [instructions](https://github.com/usds/prime-simplereport-docs/wiki/DAP-access) 
 * search.gov: add the user to https://search.usa.gov/sites/8523/users
+* [twilio](https://www.twilio.com/console/project/users) 
 
 🎉 🎉 🎉 🎉 🎉 
 
