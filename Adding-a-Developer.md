@@ -16,14 +16,13 @@
 * Invite to [Snyk](https://app.snyk.io/org/prime-simplereport/manage/members)
 
 ## Okta
-* Add user to Okta via https://hhs-prime-admin.okta.com/admin/users
-* Go to the newly created user profile and assign apps for all environments
-* Add to groups for `test`, `dev`, and `Prime Team Members`
-* To make the user a site admin, add to admin group for each appropriate environment (`SR-${ENV}-ADMINS`), this replaces the old `site-admin-emails` list in the source code
-
+* Login to [test.simplereport.gov](https://test.simplereport.gov) and invite the new developer to your org as and admin of all facilities
+* After they sign up find their account in the [Okta admin portal](https://hhs-prime-admin.okta.com/admin/users)
+* Add them to the [Prime Team Members](https://hhs-prime-admin.okta.com/admin/group/00g59yr2iGP8XShT24h6) group
 
 ## After getting a CDC account
 * Add user to the `Prime Okta Admins` group in Okta
+* To make the user a site admin, add to admin group for each appropriate environment (`SR-${ENV}-ADMINS`)
 
 ## Azure
 * Ask dev to sign in to portal.azure.com
