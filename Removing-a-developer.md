@@ -16,7 +16,6 @@
 * Remove the developer from the "[SimpleReport Maintainers](https://portal.azure.com/#blade/Microsoft_AAD_IAM/GroupDetailsMenuBlade/Members/groupId/6e6c47eb-5b10-45a9-bd94-2795a0391f51)" group and the "[SimpleReport Azure Admins](https://portal.azure.com/#blade/Microsoft_AAD_IAM/GroupDetailsMenuBlade/Members/groupId/46af84f6-c7cc-4009-ac24-87378ebd4e4d)" group (if that second group still exists)
 
 ## Other Services
-* DAP
 * search.gov: remove the user from https://search.usa.gov/sites/8523/users
 * Pagerduty: delete user https://prime-cdc.pagerduty.com/users
 * [twilio](https://www.twilio.com/console/project/users) 
