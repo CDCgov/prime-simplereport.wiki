@@ -1,13 +1,10 @@
 # Adding a Developer
 
-## Information needed
-* CDC email
-* Github username
+## Before getting a CDC account
 
-## GitHub access
+### GitHub access
 * Invite to [application](https://github.com/CDCgov/prime-simplereport/settings/access)
   * send new developer link: https://github.com/CDCgov/prime-simplereport/invitations
-  * add developer to security alerts (https://github.com/CDCgov/prime-simplereport/settings/security_analysis)
   * after the developer accepts the invite. ask the developer to verify access to:
     * [sonarcloud](https://sonarcloud.io/dashboard?id=CDCgov_prime-data-input-client) 
     * [chromatic](https://www.chromatic.com/builds?appId=60a556a7c807cc0039ec6786)
@@ -16,17 +13,24 @@
 * Invite to [internal docs](https://github.com/usds/prime-simplereport-docs/settings/access)
   * send new developer link: https://github.com/usds/prime-simplereport-docs/invitations
 * Invite to [Coverity](https://scan.coverity.com/projects/cdcgov-prime-simplereport?tab=invite)
+* Invite to [Snyk](https://app.snyk.io/org/prime-simplereport/manage/members)
 
 ## Okta
 * Add user to Okta via https://hhs-prime-admin.okta.com/admin/users
 * Go to the newly created user profile and assign apps for all environments
-* Add to groups for test and dev, as well as Prime Team Members and Prime Okta Admins
+* Add to groups for `test`, `dev`, and `Prime Team Members`
 * To make the user a site admin, add to admin group for each appropriate environment (`SR-${ENV}-ADMINS`), this replaces the old `site-admin-emails` list in the source code
+
+
+## After getting a CDC account
+* Add user to the `Prime Okta Admins` group in Okta
 
 ## Azure
 * Ask dev to sign in to portal.azure.com
 * Add the dev to the "[SimpleReport Maintainers](https://portal.azure.com/#blade/Microsoft_AAD_IAM/GroupDetailsMenuBlade/Members/groupId/6e6c47eb-5b10-45a9-bd94-2795a0391f51)" group
 
+### Github Access
+* add developer to security alerts (https://github.com/CDCgov/prime-simplereport/settings/security_analysis)
 
 ## PagerDuty
 * Add the dev to [PagerDuty](https://prime-cdc.pagerduty.com/users)
@@ -37,6 +41,7 @@
 * DAP: Ask dev to follow the [instructions](https://github.com/usds/prime-simplereport-docs/wiki/DAP-access) 
 * search.gov: add the user to https://search.usa.gov/sites/8523/users
 * [twilio](https://www.twilio.com/console/project/users) 
+* [sendgrid](https://app.sendgrid.com/settings/teammates?)
 
 🎉 🎉 🎉 🎉 🎉 
 
