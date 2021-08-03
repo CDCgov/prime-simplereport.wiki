@@ -1,12 +1,15 @@
 # Removing a Developer
 
-
-## GitHub access
-* remove from [application](https://github.com/CDCgov/prime-simplereport/settings/access)
-* remove from [static site](https://github.com/CDCgov/SimpleReport_Public_Site/settings/access)
-* remove from [internal docs](https://github.com/usds/prime-simplereport-docs/settings/access)
-* remove from [Coverity](https://scan.coverity.com/projects/cdcgov-prime-simplereport?tab=members)
-* remove from [Snyk](https://app.snyk.io/org/prime-simplereport/manage/members)
+## Remove the developer from:
+* [application](https://github.com/CDCgov/prime-simplereport/settings/access)
+* [static site](https://github.com/CDCgov/SimpleReport_Public_Site/settings/access)
+* [internal docs](https://github.com/usds/prime-simplereport-docs/settings/access)
+* [Coverity](https://scan.coverity.com/projects/cdcgov-prime-simplereport?tab=members)
+* [Snyk](https://app.snyk.io/org/prime-simplereport/manage/members)
+* [search.gov](https://search.usa.gov/sites/8523/users)
+* [Pagerduty](https://prime-cdc.pagerduty.com/users)
+* [twilio](https://www.twilio.com/console/project/users) 
+* [sendgrid](https://app.sendgrid.com/settings/teammates?)
 
 ## Okta
 * Deactivate user on Okta via https://hhs-prime-admin.okta.com/admin/users
@@ -15,7 +18,3 @@
 ## Azure
 * Remove the developer from the "[SimpleReport Maintainers](https://portal.azure.com/#blade/Microsoft_AAD_IAM/GroupDetailsMenuBlade/Members/groupId/6e6c47eb-5b10-45a9-bd94-2795a0391f51)" group and the "[SimpleReport Azure Admins](https://portal.azure.com/#blade/Microsoft_AAD_IAM/GroupDetailsMenuBlade/Members/groupId/46af84f6-c7cc-4009-ac24-87378ebd4e4d)" group (if that second group still exists)
 
-## Other Services
-* search.gov: remove the user from https://search.usa.gov/sites/8523/users
-* Pagerduty: delete user https://prime-cdc.pagerduty.com/users
-* [twilio](https://www.twilio.com/console/project/users) 
