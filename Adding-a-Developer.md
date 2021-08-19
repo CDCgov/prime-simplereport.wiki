@@ -25,6 +25,7 @@
 * To make the user a site admin, add to admin group for each appropriate environment (`SR-${ENV}-ADMINS`)
 
 ## Azure
+* set up the dev with a -su account [process doc](https://cdc.sharepoint.com/:w:/r/teams/USDSatCDC/_layouts/15/Doc.aspx?sourcedoc=%7BE83CD4B0-6B36-40A8-B822-DA9222A801A9%7D&file=Azure%20Onboarding.docx&action=default&mobileredirect=true)
 * Ask dev to sign in to portal.azure.com
 * Add the dev to the "[SimpleReport Maintainers](https://portal.azure.com/#blade/Microsoft_AAD_IAM/GroupDetailsMenuBlade/Members/groupId/6e6c47eb-5b10-45a9-bd94-2795a0391f51)" group
 
