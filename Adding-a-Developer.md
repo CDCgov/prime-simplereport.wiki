@@ -20,6 +20,8 @@
 * After they sign up find their account in the [Okta admin portal](https://hhs-prime-admin.okta.com/admin/users)
 * Add them to the [Prime Team Members](https://hhs-prime-admin.okta.com/admin/group/00g59yr2iGP8XShT24h6) group
 
+* add user to [SimpleReport Engineering](https://hhs-prime-admin.oktapreview.com/admin/group/00g1aokpewXYfEORc1d7) in the Okta preview account
+
 ## After getting a CDC account
 * Add user to the `Prime Okta Admins` group in Okta
 * To make the user a site admin, add to admin group for each appropriate environment (`SR-${ENV}-ADMINS`)
