@@ -29,10 +29,21 @@ Whenever these `.graphqls` files are changed, you need to run `yarn codegen` on 
 
 Let's follow the path of a GraphQL query all the way through our application. (Note that this was written 12/1/2021, apologies if it's out of date by the time you're reading this.)
 
-In this example, let's look at fetching the list of users on the `Manage Users` page. 
+In this example, we'll look at fetching the list of users on the `Manage Users` page. 
 
 ![Manage Users Page](images/manageUsers.png)
 
+### Frontend
+[`ManageUsersContainer.tsx`](https://github.com/CDCgov/prime-simplereport/blob/45bba17db190523af920bc4985666fe938b4ece6/frontend/src/app/Settings/Users/ManageUsersContainer.tsx) and [`ManageUsers.tsx`](https://github.com/CDCgov/prime-simplereport/blob/45bba17db190523af920bc4985666fe938b4ece6/frontend/src/app/Settings/Users/ManageUsers.tsx#L73) hold most of the frontend logic for this page. The query we're interested in here is `getUsersAndStatus`, which fetches basic user and account status information for the user list. It returns the user's id, name, email address, and account status (as string) for each user in an organization.
+
+The query itself is defined in [`main.graphqls`](https://github.com/CDCgov/prime-simplereport/blob/main/backend/src/main/resources/graphql/main.graphqls#L355), but for our purposes on the frontend, it's contained in the generated Typescript file [`graphql.tsx`](https://github.com/CDCgov/prime-simplereport/blob/main/frontend/src/generated/graphql.tsx). 
+
+Notice that the query called in `ManageUsersContainer` has a [`refetch`](https://github.com/CDCgov/prime-simplereport/blob/45bba17db190523af920bc4985666fe938b4ece6/frontend/src/app/Settings/Users/ManageUsersContainer.tsx#L126) parameter, which  gets passed to `ManageUsers`. This refetch allows us to call the query again in the event that the data underlying the query changes, i.e. a user has been added to or removed from the organization.
+
+The initial state within `ManageUsers` also contains a [list of `users`](https://github.com/CDCgov/prime-simplereport/blob/45bba17db190523af920bc4985666fe938b4ece6/frontend/src/app/Settings/Users/ManageUsers.tsx#L124), which is the output of the initial call to `getUsersAndStatus`. This list is sorted and passed into the [`UsersSideNav`](https://github.com/CDCgov/prime-simplereport/blob/45bba17db190523af920bc4985666fe938b4ece6/frontend/src/app/Settings/Users/UsersSideNav.tsx#L19) component.
+
+### Backend
+The `getUsersWithStatus` mutation is query is defined in [`UserResolver.java`](https://github.com/CDCgov/prime-simplereport/blob/main/backend/src/main/resources/graphql/main.graphqls#L355).
 
 ## How do I add (or edit) a mutation?
 Here I am testing out a local change
