@@ -31,7 +31,7 @@ Let's follow the path of a GraphQL query all the way through our application. (N
 
 In this example, let's look at fetching the list of users on the `Manage Users` page. 
 
-![Manage Users Page](images/manage-users.png)
+![Manage Users Page](images/manageUsers.png)
 
 
 ## How do I add (or edit) a mutation?
