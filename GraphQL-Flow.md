@@ -43,8 +43,11 @@ Notice that the query called in `ManageUsersContainer` has a [`refetch`](https:/
 The initial state within `ManageUsers` also contains a [list of `users`](https://github.com/CDCgov/prime-simplereport/blob/45bba17db190523af920bc4985666fe938b4ece6/frontend/src/app/Settings/Users/ManageUsers.tsx#L124), which is the output of the initial call to `getUsersAndStatus`. This list is sorted and passed into the [`UsersSideNav`](https://github.com/CDCgov/prime-simplereport/blob/45bba17db190523af920bc4985666fe938b4ece6/frontend/src/app/Settings/Users/UsersSideNav.tsx#L19) component.
 
 ### Backend
-The `getUsersWithStatus` mutation is query is defined in [`UserResolver.java`](https://github.com/CDCgov/prime-simplereport/blob/main/backend/src/main/resources/graphql/main.graphqls#L355).
+The `getUsersWithStatus` query is defined in [`UserResolver.java`](https://github.com/CDCgov/prime-simplereport/blob/main/backend/src/main/resources/graphql/main.graphqls#L355). This in turn calls the [`ApiUserService`](https://github.com/CDCgov/prime-simplereport/blob/b325a827696615a9546747b9464d33bb00c667b3/backend/src/main/java/gov/cdc/usds/simplereport/service/ApiUserService.java#L47) method `getUsersAndStatusInCurrentOrg`. 
+
+Unlike most other GraphQL methods, this query does not only look at the database for data. It also queries Okta to retrieve the user's status. The Okta calls are directed to [`LiveOktaRepository`](https://github.com/CDCgov/prime-simplereport/blob/b325a827696615a9546747b9464d33bb00c667b3/backend/src/main/java/gov/cdc/usds/simplereport/idp/repository/LiveOktaRepository.java#L214), which fetches the list of all users for the given organization and returns a map of their email to account status. Then, the database is directly queried with the [`ApiUserRepository`](https://github.com/CDCgov/prime-simplereport/blob/b325a827696615a9546747b9464d33bb00c667b3/backend/src/main/java/gov/cdc/usds/simplereport/db/repository/ApiUserRepository.java#L31), returning all database objects for a given set of login emails.
+
+The results of these two queries are merged into an [`ApiUserWithStatus`](https://github.com/CDCgov/prime-simplereport/blob/b325a827696615a9546747b9464d33bb00c667b3/backend/src/main/java/gov/cdc/usds/simplereport/api/model/ApiUserWithStatus.java#L10) object, which contains all the information that's expected to return from the [original GraphQL query](https://github.com/CDCgov/prime-simplereport/blob/main/backend/src/main/resources/graphql/main.graphqls#L146).
 
 ## How do I add (or edit) a mutation?
-Here I am testing out a local change
-
+Coming soon!
