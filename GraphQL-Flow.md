@@ -49,5 +49,38 @@ Unlike most other GraphQL methods, this query does not only look at the database
 
 The results of these two queries are merged into an [`ApiUserWithStatus`](https://github.com/CDCgov/prime-simplereport/blob/b325a827696615a9546747b9464d33bb00c667b3/backend/src/main/java/gov/cdc/usds/simplereport/api/model/ApiUserWithStatus.java#L10) object, which contains all the information that's expected to return from the [original GraphQL query](https://github.com/CDCgov/prime-simplereport/blob/main/backend/src/main/resources/graphql/main.graphqls#L146).
 
-## How do I add (or edit) a mutation?
-Coming soon!
+## How do I add a query or mutation?
+To add a new query or mutation, the first step is finding the appropriate .graphqls file. In most cases you'll be adding to [`main.graphqls`](https://github.com/CDCgov/prime-simplereport/blob/main/backend/src/main/resources/graphql/main.graphqls). 
+
+In each graphqls file there's a section for queries and mutations, so make sure you're editing the right section.
+
+To create a new query type, you'll name the query and define the parameters and return type. You may also need to define the permission levels required to use the query. In the example below, `user` is the name of the query, `id` is the required parameter to pass, `User` is the return type (defined further up in the graphql file) and the `MANAGE_USERS` permission level is required. Required params are designated with an exclamation point.
+
+`user(id: ID!): User @requiredPermissions(allOf: ["MANAGE_USERS"])`
+
+Once you've defined the query in the graphqls schema, you'll need to write the backend logic for it (or at least define a placeholder method.) To do so, find the appropriate `QueryResolver` or `Resolver` java class - it should extend `GraphQLQueryResolver`. Then add a new method to define the query. This is essentially defining the request/response for any HTTP calls that are made on your new query.
+
+Continuing the user example, the backend method to fetch a user given their id is defined in [UserResolver](https://github.com/CDCgov/prime-simplereport/blob/b325a827696615a9546747b9464d33bb00c667b3/backend/src/main/java/gov/cdc/usds/simplereport/api/apiuser/UserResolver.java) as:
+
+>     public User getUser(UUID userId) {
+>        return new User(_userService.getUser(userId));
+>     }
+
+You'll notice that the parameters and return type of this method are the same as those defined in the schema. (The [User](https://github.com/CDCgov/prime-simplereport/blob/b325a827696615a9546747b9464d33bb00c667b3/backend/src/main/java/gov/cdc/usds/simplereport/api/model/User.java) defined here is the Java object, but it maps directly to the [User](https://github.com/CDCgov/prime-simplereport/blob/b325a827696615a9546747b9464d33bb00c667b3/backend/src/main/resources/graphql/main.graphqls#L83) defined in the graphQL schema.) If the parameters and return type don't match the schema, you'll see an error message on startup to the effect that graphQL cannot find a resolver with the appropriate method.
+
+Once you have the backend resolver method written, you'll want to add logic to it. The logic for most backend components is kept in `Service` classes, like [`ApiUserService`](https://github.com/CDCgov/prime-simplereport/blob/45bba17db190523af920bc4985666fe938b4ece6/backend/src/main/java/gov/cdc/usds/simplereport/service/ApiUserService.java).
+
+Once the backend is complete, you'll want to wire up the frontend. Start by running `yarn codegen` in the frontend directory to update the generated files, then import the appropriate generated methods to the frontend component you want to update. To call a new query, follow this format:
+
+` const { data, loading, error, refetch: getUsers, } = useGetUsersAndStatusQuery({ fetchPolicy: "no-cache" });`
+
+You can access the data returned by calling `data.fieldName`, i.e. `data.usersWithStatus`. You'll likely want to check the loading and error status before attempting to access the data. 
+
+To call a mutation, you'll want to use the generated `use{MutationName}Mutation`, like `useResendActivationEmailMutation()`. Once that's defined in a variable, you can call the mutation with any required variables, like so:
+
+`await resendUserActivationEmail{( variables: { id: userId, }, });`
+
+## How do I edit a query or mutation?
+Editing queries and mutations follows much the same path as adding new ones, with the caveat that you'll need to ensure any changes are backwards-compatible to both the frontend and backend. So, you need to be prepared for your new backend code to run concurrently with old frontend code, or for new frontend code to run against old backend code. If this doesn't happen the oncall will almost certainly be paged and we'll need to roll back, so please be careful!
+
+To maintain backwards-compatibility, make sure you're thinking closely about the data being passed through the graphQL schema. Removing a required field, for example, may need to be done in two steps - one to make the field optional and a second to remove it entirely. Otherwise you may have a stale frontend trying to request with the required field and not seeing the appropriate mutation on the backend. 
