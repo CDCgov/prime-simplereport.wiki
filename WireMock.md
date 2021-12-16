@@ -3,6 +3,25 @@
 
 When running in record mode, WireMock acts as a proxy for all your requests to the third-party service and generates mappings based off the actual responses from the service. In later runnings of the test, WireMock will serve up the mappings instead of calling the third party service again. (This is particularly important with Okta because we're rate-limited and they don't have a test instance, so we can't just hit a real Okta endpoint every time we want to run a test.)
 
+## Generating new mappings
+If you are writing a new Cypress test for a flow that uses an external service, you can generate new mappings by using Wiremock's [recording feature](http://wiremock.org/docs/record-playback/). To use it, start Wiremock in [standalone mode](http://wiremock.org/docs/running-standalone/):
+```
+cd frontend
+./cypress/support/wiremock/download-wiremock.sh
+./cypress/support/wiremock/start-wiremock.sh
+```
+Then navigate to http://localhost:8088/__admin/recorder. That will open a page where you can point Wiremock at the external service you wish to record for. You'll then need to configure the app to point at Wiremock for the service, which will then proxy the requests to the real service through the recorder. For example, if you are generating mappings for Okta, you would set the following in `application-local.yml`:
+```
+okta:
+  client:
+    org-url: http://localhost:8088
+```
+And point the Wiremock recorder at https://hhs-prime.oktapreview.com. **NOTE:** since Okta requires https, you'll need to run the backend with the following environment variable `OKTA_TESTING_DISABLEHTTPSCHECK=true` (or serve Wiremock via https if you wanna get real fancy)
+
+Then you can open up the app in your browser and take whatever actions you plan on doing in the test (or write the test first and actually run it). When you're done, click "Stop" on the Wiremock recording page. Your new mappings should then appear in `frontend/cypress/stubs`! You can then organize them into their own subfolder (see existing mappings for example).
+
+You may need to make adjustments to make the mappings a little more broad so that they can cover more test cases, for example by using regex matching. See the doc pages on [stubbing](http://wiremock.org/docs/stubbing/) and [request matching](http://wiremock.org/docs/request-matching/) for more info on this.
+
 ## Updating LiveOktaAuthentication
 LiveOktaAuthentication is tested with WireMock. If you make changes to that file, you'll likely need to update the WireMock recordings.
 
