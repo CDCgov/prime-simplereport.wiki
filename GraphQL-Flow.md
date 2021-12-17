@@ -70,7 +70,9 @@ You'll notice that the parameters and return type of this method are the same as
 
 Once you have the backend resolver method written, you'll want to add logic to it. The logic for most backend components is kept in `Service` classes, like [`ApiUserService`](https://github.com/CDCgov/prime-simplereport/blob/45bba17db190523af920bc4985666fe938b4ece6/backend/src/main/java/gov/cdc/usds/simplereport/service/ApiUserService.java).
 
-Once the backend is complete, you'll want to wire up the frontend. Start by running `yarn codegen` in the frontend directory to update the generated files, then import the appropriate generated methods to the frontend component you want to update. To call a new query, follow this format:
+Once the backend is complete, you'll want to wire up the frontend. Start by adding the preferred mutation to the appropriate `operations.graphql` file in the same filepath as your frontend component.
+
+Then, run `yarn codegen` in the frontend directory to update the generated files and import the appropriate generated methods to the frontend component you want to update. To call a new query, follow this format:
 
 ` const { data, loading, error, refetch: getUsers, } = useGetUsersAndStatusQuery({ fetchPolicy: "no-cache" });`
 
