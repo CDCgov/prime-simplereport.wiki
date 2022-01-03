@@ -2,7 +2,7 @@
 
 In addition to the support tasks done by the CDC service desk, support requests sometimes also need to be handled by SimpleReport engineers. These support requests come in through SimpleReport inbox and are tracked within the internal support spreadsheet. Contact a SimpleReport engineer for access to the later. 
 
-## How to move users
+## Moving users
 
 Moving users between organizations is a very frequent request. This usually happens when a user signs up for SimpleReport rather than being added by their administrator. When the admin tries to add them to SimpleReport, they get an error to the effect that the user is already in the system.
 
@@ -21,16 +21,18 @@ Organization names sometimes need to be edited post verification. This process c
 
 After changing the name, please notify ReportStream in the #prime-reportstream channel of any name changes so they can make the relevant changes on their end.
 
-## How to add/adjust devices
+## Adding/adjusting devices
 
 Requests to add new/adjust existing device types happens whenever facilities have a misalignment between their testing implements and the options within SimpleReport. In order to ensure we're sending correctly labeled/validated data downstream to health departments, we need to ensure the relevant change complies with the CDC-maintained device registry.
-1. [Reference the LIVD Publication spreadsheet from the CDC](https://www.cdc.gov/csels/dls/sars-cov-2-livd-codes.html) to make sure we can support the device they’re requesting. Support devices are recorded in the 'LOINC Mapping' tab.
-1. Ensure the provided information matches with the recorded information in the LOINC Mapping tab. If the provided information doesn't match, we can't support that device/swab at this time. If it does, proceed to the next step.
+1. [Reference the LIVD Publication spreadsheet from the CDC](https://www.cdc.gov/csels/dls/sars-cov-2-livd-codes.html) to make sure we can support the device they’re requesting. Supportted devices are recorded in the 'LOINC Mapping' tab.
+1. Ensure the requested device matches exists in the LOINC Mapping tab. If it doesn't, we can't support that device/swab at this time. If it does, proceed to the next step.
 1. [Check Metabase](hhttps://prime-simple-report-prod-metabase.azurewebsites.net/question#eyJuYW1lIjpudWxsLCJkYXRhc2V0X3F1ZXJ5Ijp7ImRhdGFiYXNlIjoyLCJ0eXBlIjoicXVlcnkiLCJxdWVyeSI6eyJzb3VyY2UtdGFibGUiOjV9fSwiZGlzcGxheSI6InRhYmxlIiwidmlzdWFsaXphdGlvbl9zZXR0aW5ncyI6e319) to ensure we haven't already entered the requested device under a different name. If the device exists already under a different name, relay this to the user and make a note to potentially update the device name to aid discoverability. If the device doesn't exist, proceed to the next step. 
-1. The LIVD data is the singular source of truth across the PRIME pipeline, so **ensure the data entered in subsequent steps matches exactly, character for character, with the spreadsheet data** for new devices/swabs. Specifically, check that the Manufacturer, Model, Test Performed LOINC Code, and SNOMED code all match with what's on the spreadsheet.
+1. The LIVD data is the singular source of truth across the PRIME pipeline, so **ensure the data entered in subsequent steps matches exactly, character for character, with the spreadsheet data** for new devices/swabs. Specifically, check that the Manufacturer, Model, LOINC Code*, and SNOMED code all match with what's on the spreadsheet. 
 1. Navigate to the super-admin management screen within SimpleReport and to the Manage/Create new device type pages as relevant. Fill out the relevant forms.
     1. For new devices, fill in the "Device name" field in the COMMON_NAME-(TESTING-TYPE) format. Use your best judgement on how to potentially shorten the LIVD Model name into a human-readable device name, but be sure to include the device testing type in parentheses (eg the Abbot BinaxNOW COVID-19 Ag Card antigen device, line 28, is Abbott BinaxNOW (Antigen) in our system).
 1. Hit save and verify that the new device/edit has been submitted by checking the device/swab list. Relay the final change to the user.
+
+*There are two LOINC codes in the LIVD spreadsheet. We want the "Test Performed" column for our purposes.
 
 ## Running support-related mutations
 
