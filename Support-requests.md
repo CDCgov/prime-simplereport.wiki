@@ -17,7 +17,7 @@ To move a user, you'll need the user's name/email address, and either the correc
 
 ## Changing organization names
 
-Organization names sometimes need to be edited post verification. This process can be done through UI by ghosting into the relevant organization and changing the name in the manage user tab. See the [screen recording](https://drive.google.com/file/d/1Sbvir3hrFO1lTMr6_DfTgnDVpcq_nnl8/view?usp=sharing) for more info.
+Organization names sometimes need to be edited post verification. This process can be done through UI by ghosting into the relevant organization and changing the name in the manage user tab. 
 
 After changing the name, please notify ReportStream in the #prime-reportstream channel of any name changes so they can make the relevant changes on their end.
 
