@@ -51,16 +51,66 @@ Before running any of these mutations, you'll need to [download Insomnia](https:
     1. In Insomnia, navigate to the Header tab within the created request environment.
     1. Create a new header line with the `Authorization` field and a value of `Bearer [YOUR-COPIED-API-KEY]` with a space in between. This value is regenerated regularly by SimpleReport, so you'll likely have to repeat this last step each time you send in support mutations.
 
-### Useful support mutations
+### Undeleting patients
 
-Below is a running list of useful support-related mutations. For all of these, you'll need to wrap them in the following tag in the schema field:
+Patients in facility settings may be deleted accidentally, preventing admins from accessing their test results at a later date when needed. In these cases, we can interact with the patient table to recover those patient entries, allowing their corresponding test events to population in the appropriate places. ** Understand that this information is PII, so proceed with caution. **
+
+1. Run the `patients` query with `showDeleted=true`, filtering by the necessary patient identifiers.
+1. Recover the patient ID that needs to be undeleted and store it for the next step.
+1. Run the `setPatientIsDeleted` with the recovered ID. Verify that the patient's information is populating in the right places.
+
+### Running queries against the production database
+
+In certain edge cases, the need to run direct queries against the production database may arise. Documentation for this process is available in the private docs repo. Have another engineer pair with you on those tasks to prevent any unwanted changes to prod data.
+
+### Useful support mutations/queries
+
+Below is a running list of useful support-related mutations and query. For all of these, you'll need to wrap them in the appropriate tag in the schema field:
 
 ```
 mutation {
    # your mutation code here
 }
+
+query {
+   # your query code here
+}
 ```
-All relevant ID strings can be found in the corresponding Metabase table.
+All relevant ID strings can be found in the corresponding Metabase table or the corresponding query results in the case of PII information.
+
+patients - query to list patient data at the requisite facility. Required inputs are the facility ID we want to filter by, with the return values specified in the corresponding patient object.
+
+```
+patients(
+	facilityId: "[FACILITY-ID]"
+	pageNumber: 0 # note that results will be zero indexed
+	pageSize: 20 # or whatever size you want it to be
+	showDeleted: true
+	){
+	id
+	facility {
+		id
+		name
+	}
+	firstName
+	lastName
+}
+```
+setPatientIsDeleted - used to delete/undelete users. 
+```
+setPatientIsDeleted(
+	id: "043f38ec-9c0c-40fb-a943-5b38ae0cab77"
+        deleted: false) {
+		id
+		facility {
+			id
+			name
+		}
+		firstName
+		lastName
+		isDeleted
+}
+```
 
 setUserIsDeleted - used to delete/undelete users. 
 ```
