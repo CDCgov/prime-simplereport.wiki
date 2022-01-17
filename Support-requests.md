@@ -96,7 +96,7 @@ patients(
 	lastName
 }
 ```
-setPatientIsDeleted - used to delete/undelete users. 
+setPatientIsDeleted - used to delete/undelete patients. 
 ```
 setPatientIsDeleted(
 	id: "[PATIENT-ID]"
