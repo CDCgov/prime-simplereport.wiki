@@ -99,7 +99,7 @@ patients(
 setPatientIsDeleted - used to delete/undelete users. 
 ```
 setPatientIsDeleted(
-	id: "043f38ec-9c0c-40fb-a943-5b38ae0cab77"
+	id: "[PATIENT-ID]"
         deleted: false) {
 		id
 		facility {
