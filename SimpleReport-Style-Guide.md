@@ -11,4 +11,4 @@ No:
 
 Yes:
 
-`private String getUserStatus(UUID id) throws IllegalStateException {}`
+`private String getUserStatus(UUID id) throws IllegalStateException, BadRequestException {}`
