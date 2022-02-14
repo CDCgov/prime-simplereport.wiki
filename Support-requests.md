@@ -55,6 +55,7 @@ Before running any of these mutations, you'll need to [download Insomnia](https:
 
 Patients in facility settings may be deleted accidentally, preventing admins from accessing their test results at a later date when needed. In these cases, we can interact with the patient table to recover those patient entries, allowing their corresponding test events to population in the appropriate places. ** Understand that this information is PII, so proceed with caution. **
 
+1. Ghost into the relevant org and get the accessToken generated **after** ghosting (ie repeat the setup steps from above.) The following steps won't work unless the generated access token matches with the organization the patient needs to be undeleted from.
 1. Run the `patients` query with `showDeleted=true`, filtering by the necessary patient identifiers.
 1. Recover the patient ID that needs to be undeleted and store it for the next step.
 1. Run the `setPatientIsDeleted` with the recovered ID. Verify that the patient's information is populating in the right places.
