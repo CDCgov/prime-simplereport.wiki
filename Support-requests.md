@@ -40,7 +40,7 @@ Updates to certain application details sometimes need to be done manually by run
 
 ### Setup
 
-Before running any of these mutations, you'll need to [download Insomnia](https://insomnia.rest/download) and do some setup to run them against the production application's API endpoints. 
+Before running any of these mutations, you'll need to [download Insomnia](https://insomnia.rest/download) or a similar API testing tool and do some setup to run them against the production application's API endpoints. The setup below is for Insomnia, but similar functionality can be replicated in other tools.
 1. On download, create a new request collection to house support-related calls.
 1. Within that collection, create and name a new POST request with a GraphQL Query body to run the GraphQL mutations against.
 1. Add the application's GraphQL endpoint URL to the field next to the `Send` button. As of 12/31/21, this URL is `https://www.simplereport.gov/api/graphql` 
