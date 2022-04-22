@@ -61,6 +61,7 @@ Once your results are satisfactory, commit your changes to your local branch.
 **NOTE:** You may see an error like the following:
 > `Error: waiting for creation of the Postgresql Flexible Server "simple-report-dev4-flexible-db" (Resource Group "prime-simple-report-dev"): Code="VirtualNetworkNotLinkedToPrivateDnsZone" Message="The virtual network simple-report-dev4-network is not linked to private DNS zone privatelink.dev4.postgres.database.azure.com. Please link the virtual network to zone and retry."
 `
+
 This is usually a timing issue. To resolve, simply wait 5 minutes, and repeat steps 2-5.
 
 If the above error persists, or if additional errors result, modify your Terraform code accordingly, perform the `terraform plan` process again, and attempt another `terraform apply`.
