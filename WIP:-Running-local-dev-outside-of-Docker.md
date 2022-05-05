@@ -12,6 +12,10 @@ see nick's DM
 
 Running ngnix
 copy default.conf into directory /usr/local/etc/nginx/servers
+change frontend and backend to localhost
 
+copy certs folder to /usr/loca/etc/nginx
+
+./gradlew bootRun --args='--spring.profiles.active=okta-local,local'
 
 
