@@ -18,4 +18,9 @@ copy certs folder to /usr/loca/etc/nginx
 
 ./gradlew bootRun --args='--spring.profiles.active=okta-local,local'
 
+## IntelliJ setup
+If you mess up somewhere do  `sudo rm -rf .idea`
+
+
+
 
