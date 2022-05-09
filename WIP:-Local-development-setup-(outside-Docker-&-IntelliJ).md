@@ -6,24 +6,33 @@ Have the following installed
 
 ## Local development setup
 ### Database
- 
-Running DB locally
-run this:
+In the project root, run the following to create the local database
+```
 POSTGRES_USER=$USER LIB_DIR="$(pwd)/backend/db-setup" POSTGRES_DB=postgres ./backend/db-setup/create-db.sh
+```
 
-in backend need application.local.yml put here backend/src/main/resources/application-local.yaml
+in backend need application.local.yml put here backend/src/main/resources/application-local.yml
 see nick's DM
 
-Running ngnix
-copy default.conf into directory /usr/local/etc/nginx/servers
-change frontend and backend to localhost
+
+### nginx
+Copy the repo's `nginx/default.conf` file into your local nginx servers directory.
+It may look something like:
+```
+cp nginx/default.conf /usr/local/etc/nginx/servers/default.conf
+```
+In the newly copied `/usr/local/etc/nginx/servers/default.conf` update any mentions of
+- `http://frontend:3000` to `http://localhost:3000`
+- `http://backend:8080` to `http://localhost:8080`
 
 copy certs folder to /usr/loca/etc/nginx
 
 ./gradlew bootRun --args='--spring.profiles.active=okta-local,local'
 
-## IntelliJ setup
-If you mess up somewhere do  `sudo rm -rf .idea`
+## IntelliJ IDEA setup
+**Note**: If you mess up somewhere do  `sudo rm -rf .idea` in the project root to start from scratch
+
+
 
 
 
