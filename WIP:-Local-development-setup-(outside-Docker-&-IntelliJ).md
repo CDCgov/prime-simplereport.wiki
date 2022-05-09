@@ -51,9 +51,10 @@ touch backend/src/main/resources/application-local.yml
 ```
 TODO: figure out if OK to include application-local.yml
 
-
+2. You should be able to start the backend locally from the `backend` directory by running:
+```
 ./gradlew bootRun --args='--spring.profiles.active=okta-local,local'
-
+```
 
 ### Frontend
 1. Create a '.env.local` file in the repo's `frontend/src` directory
@@ -94,5 +95,24 @@ After opening the project,
 <img width="717" alt="Screen Shot 2022-05-06 at 3 47 03 PM" src="https://user-images.githubusercontent.com/20211771/167454128-a858cde9-006d-4905-ab00-bf5d5c41664f.png">
 
 - Once that is done, you should start seeing green arrows to the right of the line numbers in that file
-<img width="1398" alt="Screen Shot 2022-05-09 at 11 25 10 AM" src="https://user-images.githubusercontent.com/20211771/167455588-bc56ac91-f9df-4f9d-8072-636b54ff4292.png">
+<img width="1167" alt="Screen Shot 2022-05-06 at 3 52 59 PM" src="https://user-images.githubusercontent.com/20211771/167461496-d1a8b256-a11c-4db3-bf87-9e30cdad1ce9.png">
+
+- To the left of the green hammer, you should click the dropdown and select "Edit Configurations..."
+<img width="1432" alt="Screen Shot 2022-05-09 at 12 06 54 PM" src="https://user-images.githubusercontent.com/20211771/167461319-899bb305-aa32-4d81-bfd5-b6cac470d465.png">
+
+- That should open a new window called "Run/Debug Configurations", open the "npm" tab and click "Frontend".
+
+- Set "Environment:" to `BROWSER=none` and click "Apply". Ignore the other options.
+<img width="1035" alt="Screen Shot 2022-05-06 at 3 57 50 PM" src="https://user-images.githubusercontent.com/20211771/167461901-d0f841b5-7ee0-4187-8e70-64f6ea469050.png">
+
+- Open the "Spring Boot" tab and click "Backend".
+
+- Set the following:
+  - "Active profiles:" to `okta-local,local`
+  - "Environment variables:" to the values in the repository's `.env` file as a comma separated list and without the double quotes (e.g. `SMARTY_AUTH_ID=123,SMARTY_AUTH_TOKEN=123,OKTA_API_KEY=123`)
+
+- You should now be able to run both the frontend and backend from IntelliJ by selecting them and pressing the "green play triangle" (or on Mac `^R`)
+<img width="423" alt="Screen Shot 2022-05-09 at 12 17 06 PM" src="https://user-images.githubusercontent.com/20211771/167463431-6d72f1be-71f4-492d-a0a7-b18f49a69204.png">
+
+<img width="360" alt="Screen Shot 2022-05-09 at 12 17 17 PM" src="https://user-images.githubusercontent.com/20211771/167463454-2b0fbb27-654f-4f33-97a0-247703e962b6.png">
 
