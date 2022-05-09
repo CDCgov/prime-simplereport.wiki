@@ -19,7 +19,7 @@ POSTGRES_USER=$USER LIB_DIR="$(pwd)/backend/db-setup" POSTGRES_DB=postgres ./bac
 cp nginx/default.conf /usr/local/etc/nginx/servers/default.conf
 ```
 
-2. In the newly copied `/usr/local/etc/nginx/servers/default.conf` update any mentions of
+2. In the newly copied `/usr/local/etc/nginx/servers/default.conf` update any usage of
 - `http://frontend:3000` to `http://localhost:3000`
 - `http://backend:8080` to `http://localhost:8080`
 
@@ -52,9 +52,6 @@ touch backend/src/main/resources/application-local.yml
 TODO: figure out if OK to include application-local.yml
 
 2. You should be able to start the backend locally from the `backend` directory by running:
-```
-./gradlew bootRun --args='--spring.profiles.active=okta-local,local'
-```
 
 ### Frontend
 1. Create a '.env.local` file in the repo's `frontend/src` directory
@@ -115,4 +112,3 @@ After opening the project,
 <img width="423" alt="Screen Shot 2022-05-09 at 12 17 06 PM" src="https://user-images.githubusercontent.com/20211771/167463431-6d72f1be-71f4-492d-a0a7-b18f49a69204.png">
 
 <img width="360" alt="Screen Shot 2022-05-09 at 12 17 17 PM" src="https://user-images.githubusercontent.com/20211771/167463454-2b0fbb27-654f-4f33-97a0-247703e962b6.png">
-
