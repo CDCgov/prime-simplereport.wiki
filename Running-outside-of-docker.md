@@ -3,37 +3,53 @@
 1. Install Docker and docker-compose
    - You can install docker hub directly: https://hub.docker.com/. This is the preferred solution and should come with docker-compose
    - Alternatively, you can install docker and run it as a daemon: `brew install docker docker-compose`.
+1. Install IntelliJ IDEA
 
-## Backend
+## Install Dependencies
 
-There are two major pieces:
+There are three major components to the application:
+- a Java SpringBoot backend
+- a PostgreSQL database
+- a React frontend
 
-- a Java Spring Boot application
-- a postgresql database
+To run locally, you need a JDK and some way of running PostgreSQL (most of us use Docker, but you can also run it as a service separately.) 
 
-To run the service, you need a JDK and some way of running postgresql (most
-people choose to use Docker, but you can also just run it as a service on your
-development box.) To test the full authentication/authorization/user-management
-integration, you will also need Okta credentials, but that is not necessary
-most of the time.
-
-### Backend-Setup
-
-If Java isn't installed on a Mac you can get it from `brew`:
-
+To install Java on a Mac:
 ```sh
 brew tap adoptopenjdk/openjdk
 brew install --cask adoptopenjdk11
 brew install gradle
 ```
 
-Another option (also compatible with Linux) is to install with [jabba](https://github.com/shyiko/jabba), the Java version manager:
+To install Java on Linux, install with [jabba](https://github.com/shyiko/jabba), the Java version manager:
 
 ```sh
 curl -sL https://github.com/shyiko/jabba/raw/master/install.sh | bash && . ~/.jabba/jabba.sh
 jabba install adopt@1.11-0
 jabba use adopt@1.11
 ```
+
+## Run on IntelliJ
+Most of the team runs directly using IntelliJ. Instructions for other setups specific to the frontend and backend are below. 
+
+We include IntelliJ configurations in our project, so once you're up and running on IntelliJ they should appear automatically.
+
+To start the application:
+1. Run the `db up` configuration
+1. Run the `SimpleReport Application` configuration
+1. Run the `Frontend` configuration
+
+To start the application using Okta (required if you're testing any authentication or user management changes)
+1. Run the `db up` configuration
+1. Run the `SimpleReport Application - Okta Local` config
+1. Run the `Frontend with Okta` config
+You'll also need to update the `OKTA_API_KEY on the backend configuration with a real key. Reach out to one of the other developers for the secret. 
+
+## Run outside IntelliJ
+
+You can also run the app outside IntelliJ and Docker (for Docker instructions, see the [README](https://github.com/CDCgov/prime-simplereport#developing-locally).) Options for running independently are below.
+
+### Running the backend 
 
 Running with docker:
 
@@ -198,12 +214,12 @@ To connect to the Postgres server, use the following credentials
 
 ### Tests
 
-All the tests can be run with `gradle test`. Make sure that you do not have `SPRING_PROFILES_ACTIVE` set in your shell environment.
+All the tests can be run with `./gradlew test`. Make sure that you do not have `SPRING_PROFILES_ACTIVE` set in your shell environment.
 
-Running a single test with a full stacktrace can be accomplished by supping the path to `gradle test`. Example
+Running a single test with a full stacktrace can be accomplished by supping the path to `./gradlew test`. Example
 
 ```bash
-gradle test --tests gov.cdc.usds.simplereport.api.QueueManagementTest.updateItemInQueue --stacktrace
+./gradlew test --tests gov.cdc.usds.simplereport.api.QueueManagementTest.updateItemInQueue --stacktrace
 ```
 
 ### Local Settings
