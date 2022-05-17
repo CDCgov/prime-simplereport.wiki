@@ -15,26 +15,44 @@
 * Invite to [Coverity](https://scan.coverity.com/projects/cdcgov-prime-simplereport?tab=invite)
 * Invite to [Snyk](https://app.snyk.io/org/prime-simplereport/manage/members)
 
-## Okta
-* Login to [test.simplereport.gov](https://test.simplereport.gov) and invite the new developer to your org as and admin of all facilities
-* After they sign up find their account in the [Okta admin portal](https://hhs-prime-admin.okta.com/admin/users)
-* Add them to the [Prime Team Members](https://hhs-prime-admin.okta.com/admin/group/00g59yr2iGP8XShT24h6) group
+### Okta
+You need to make sure they've been invited to both Prod and Preview Okta.
 
-* add user to [SimpleReport Engineering](https://hhs-prime-admin.oktapreview.com/admin/group/00g1aokpewXYfEORc1d7) in the Okta preview account
+#### Okta Preview:
+* Login to [test.simplereport.gov](https://test.simplereport.gov) and invite the new developer to your org as an admin of all facilities
+* Find their account in the [Okta admin portal](https://hhs-prime-admin.oktapreview.com/admin/users)
+* Add to the following groups:
+  * Prime Team Members
+  * SimpleReport Engineering
+  * SR-PENTEST-ADMINS
+  * SR-TEST-ADMINS
+  * SR-DEV-ADMINS
+* Add to all the SimpleReport applications (especially `SimpleReport (local dev)`)
+* Make sure they're a member of at least one organization in each environment (it's usually sufficient to add to ADMINS and NO_ACCESS for a given org - admins lets them see the full app view, and no_access ensures they're linked to the SimpleReport database)
+
+#### For Okta Prod:
+* Directly add the user on the [Okta admin portal](https://hhs-prime-admin.okta.com/admin/users)
+* Add to the Prime Team Members group
+
+### Metabase
+* Invite to [production Metabase](https://prime-simple-report-prod-metabase.azurewebsites.net/browse/2-simple-report)
+* Invite to [test Metabase](https://prime-simple-report-test-metabase.azurewebsites.net/admin/people)
 
 ## After getting a CDC account
 * Add user to the `Prime Okta Admins` group in Okta
-* To make the user a site admin, add to admin group for each appropriate environment (`SR-${ENV}-ADMINS`)
+* If the user is helping with support tasks, add to admin group for prod (`SR-PROD-ADMINS`)
 
-## Azure
+### Azure
 * set up the dev with a -su account [process doc](https://cdc.sharepoint.com/:w:/r/teams/USDSatCDC/_layouts/15/Doc.aspx?sourcedoc=%7BE83CD4B0-6B36-40A8-B822-DA9222A801A9%7D&file=Azure%20Onboarding.docx&action=default&mobileredirect=true)
 * Ask dev to sign in to portal.azure.com
-* Add the dev to the "[SimpleReport Maintainers](https://portal.azure.com/#blade/Microsoft_AAD_IAM/GroupDetailsMenuBlade/Members/groupId/6e6c47eb-5b10-45a9-bd94-2795a0391f51)" group
+* Reach out to [CDC Active Directory](adhelpdsk@cdc.gov) team 
+  * Request access for the standard user to all appropriate `reader` groups (`CT-PRIMESIMPLEREPORT{$ENV}-DMZ-AZ-Reader`)
+  * Request access for the SU user to all appropriate `contributor` groups (`CT-PRIMESIMPLEREPORT{$ENV}-DMZ-AZ-Contributor`)
 
 ### Github Access
 * add developer to security alerts (https://github.com/CDCgov/prime-simplereport/settings/security_analysis)
 
-## PagerDuty
+### PagerDuty
 * Add the dev to [PagerDuty](https://prime-cdc.pagerduty.com/users)
 * Prompt the dev to install the PagerDuty app and setup their notifications
 * Add the user to the [SimpleReport Escalation](https://prime-cdc.pagerduty.com/escalation_policies#PVF6645)
@@ -42,8 +60,8 @@
 ## Other Services
 * DAP: Ask dev to follow the [instructions](https://github.com/usds/prime-simplereport-docs/wiki/DAP-access) 
 * search.gov: add the user to https://search.usa.gov/sites/8523/users
-* [twilio](https://www.twilio.com/console/project/users) 
-* [sendgrid](https://app.sendgrid.com/settings/teammates?)
+* [Twilio](https://www.twilio.com/console/project/users) 
+* [Sendgrid](https://app.sendgrid.com/settings/teammates?)
 
 🎉 🎉 🎉 🎉 🎉 
 
