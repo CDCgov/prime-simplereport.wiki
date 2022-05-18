@@ -18,7 +18,7 @@ There's also an ERD available [here](https://github.com/CDCgov/prime-simplerepor
 This is our general flow:
 [[images/backendArch.png]]
 
-#### Making a request
+#### The API layer
 Users interact with the UI, which sends a request to the backend (usually through graphQL). 
 
 The [GraphQL schema](https://github.com/CDCgov/prime-data-input-client/blob/main/backend/src/main/resources/schema.graphqls) defines types, queries and mutations for the graphql API, and is our coordination point with the client.
