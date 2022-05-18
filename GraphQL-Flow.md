@@ -17,13 +17,15 @@ Our frontend calls queries and mutations which are sent to various `Resolver` cl
 
 We define our GraphQL mutations and types in [`main.graphqls`](https://github.com/CDCgov/prime-simplereport/blob/main/backend/src/main/resources/graphql/main.graphqls), [`admin.graphqls`](https://github.com/CDCgov/prime-simplereport/blob/main/backend/src/main/resources/graphql/admin.graphqls), and [`wiring.graphqls`](https://github.com/CDCgov/prime-simplereport/blob/main/backend/src/main/resources/graphql/wiring.graphqls).
 
-`main.graphqls` defines most of the interactions seen by end users - adding patients, facilities, tests, api users, etc, as well as fetching data like tests, organization name, and the patient list. It also defines several `types` that are used across different queries and mutations, such as Organizations and Facilities. These types are usually closely related to our database tables, but that's an artificial construct - there's nothing that directly ties the two.
+`main.graphqls` defines most of the interactions seen by end users - adding patients, facilities, tests, api users, etc, as well as fetching data like tests, organization name, and the patient list. It also defines several `types` that are used across different queries and mutations, such as Organizations and Facilities. These types are usually closely related to our database tables, but that's an artificial construct - there's nothing that requires them to be the same.
 
 `admin.graphqls` defines superadmin or support-capable queries and mutations. These include mutations like resending a group of results to ReportStream, creating or identity verifying a new organization, and marking api users or facilities as deleted or undeleted.
 
 `wiring.graphqls` defines some common types for GraphQL usage, including permission levels, roles, and some statuses. It does not currently define any mutations or queries.
 
 Whenever these `.graphqls` files are changed, you need to run `yarn codegen` on the frontend. There's an additional generated file, [`graphql.tsx`](https://github.com/CDCgov/prime-simplereport/blob/main/frontend/src/generated/graphql.tsx) that converts all our queries, mutations, and types to Typescript-compatible types. Before the team used this generated file, to use a mutation or query on the frontend you'd need to first re-define the mutation/query as a Typescript type within your frontend file. It was very annoying, so just use the generated types instead! 
+
+Each folder also has an `operations.graphqls` file that defines what queries will be used in those components. Adding queries and mutations there prompts Typescript to search for the corresponding functions in `graphql.tsx`.
 
 ## An end to end example
 
