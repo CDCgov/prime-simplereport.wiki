@@ -26,7 +26,7 @@ For this iteration of multiplex implementation, we did not focus on how to repor
 
 * For previous results that weren't corrected or removed, we backfilled the Results table with entries that copied their respective results’ outcomes with joins to the existing TestOrder/Events rows. These entries also got new columns like disease ID needed for multiplex. 
 
-* For each corrected and/or removed test, we made new TestEvent entities. Each new TestEvent was mapped to a new Result entity. These newly created entities were mapped back to the original TestOrder that was updated with correction/removal status.
+* For each corrected and/or removed test, we made new TestEvent entities. Each new TestEvent was mapped to a new Result entity. Both new entities were mapped back to the original TestOrder that was updated with correction/removal status.
     * In this process, the old TestEvents made prior to the TestOrder update are no longer associated with any Result entities. Therefore, we made new Result entities to map the old TestEvents back to the relevant TestOrder and to ensure each TestEvent has a Result. 
     * In other words, TestOrders are one-to-many on Results, which are one-to-one on TestEvents, which are many-to-one on TestOrders :upside_down_face:.
 
