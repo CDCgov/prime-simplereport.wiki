@@ -9,25 +9,26 @@ Additional discussion available [here](https://docs.google.com/document/d/11QpgP
 
 ## Context
 
-As of February 2022, SimpleReport is a COVID-19 specific tool. In order to become more flexible, we are looking to expand SimpleReport’s capabilities to start recording Flu results in the app. We want to support the growing number of SimpleReport users testing on multiplex devices that test for COVID-19, Flu A & B with a single patient sample.
+As of February 2022, SimpleReport was a COVID-19 specific tool. In order to become more flexible, we looked to expand SimpleReport’s capabilities to start recording Flu results. We wanted to support the growing number of SimpleReport users testing on devices that test for COVID-19, Flu A & B with a single patient sample (multiplex).
 
-Over 65,000 tests have been recorded in SimpleReport using these devices. We want users to be able to report flu results from these devices in tandem with COVID-19 results for three reasons:
+Over 65,000 tests were recorded in SimpleReport using these devices as of February 2022. We wanted users to be able to report flu results from these devices in tandem with COVID-19 results for three reasons:
 * To better support users as they track disease outbreaks in their facilities and organizations.
 * To provide a proof-of-concept to the CDC and other public health partners that flu data can be collected and is useful.
 * To begin the engineering work required to add additional diseases.
 
-For this iteration of multiplex testing, we will not focus on how to report these results to public health departments through ReportStream, as many departments do not want this data yet. Instead, we’ll focus on how to collect and store these results within the SimpleReport system. We believe this will provide value to our end users by allowing them to review the test results and provide a more complete test result to the patient via SimpleReport’s SMS and SMTP test result delivery.
-
 ## Decision
 
-* Previous to multiplex, the “results” data schema had the following pieces: an immutable TestEvent object that we send to ReportStream representing “something related to testing has happened in SR” and a mutable TestOrder object that we use to represent corrected/removed tests results that maps more closely to “a test for a person at a time has occurred”. These objects and their relationships were maintained for this round of multiplex.
+For this iteration of multiplex implementation, we did not focus on how to report these results to public health departments through ReportStream, as many departments do not want this data yet. Instead, we focused on how to collect and store these results within the SimpleReport system. We believe this will provide value to our end users by allowing them to review the test results and provide a more complete test result to the patient via SimpleReport’s SMS and SMTP test result delivery.
 
-* Previous to multiplex, we tracked test outcomes/results as columns in the TestEvent/TestOrder tables. To implement multiplex, we replaced these columns with a Results table joined to the TestOrder and TestEvent tables. These joins maintained the mapping of Result <> TestOrder <> TestEvent. The Results table has a "Test Result" column taking one of "positive"/"inconclusive"/"negative" similar to the columns that existed in the TestOrder/Event tables.
+* The “results” data schema has the following pieces: an immutable TestEvent object that we send to ReportStream representing “something related to testing has happened in SR” and a mutable TestOrder object that represented corrected/removed tests results that maps to “a test for a person at a time has occurred”. These objects and their relationships were maintained for this round of multiplex.
 
-* For previous results that weren't corrected or removed, we backfilled the results table with entries that joined existing TestOrder/Events with the respective results’ positive/negative/inconclusive statuses. as well as with the new info like disease ID needed for multiplex 
+* Previous to multiplex, we tracked test outcomes as columns in the TestEvent/TestOrder tables. To implement multiplex, we replaced these columns with a Results table joined to the TestOrder and TestEvent table to maintain the mapping of Result <> TestOrder <> TestEvent. The Results table has a "Test Result" column taking one of "positive"/"inconclusive"/"negative", similar to the columns that existed previously in the TestOrder/Event tables.
 
-* We decided that for corrected and removed tests, we’ll make a new result object that links the TestOrder (which we update with removal/corrects status) to a new TestEvent.
-    * This means for the existing removed/corrected tests, we’ll need make a new result entry that links the old TestEvents (which are orphaned when a new TestEvent is made) to the TestOrders that they should be associated with. In other words, TestOrders are one-to-many on Results, which are one-to-one on TestEvents, which are many-to-one on TestOrders :upside_down_face:.
+* For previous results that weren't corrected or removed, we backfilled the Results table with entries that copied their respective results’ outcomes with joins to the existing TestOrder/Events rows. These entries also got new columns like disease ID needed for multiplex. 
+
+* For each corrected and/or removed test, we made new TestEvent entities. Each new TestEvent was mapped to a new Result entity. These newly created entities were mapped back to the original TestOrder that was updated with correction/removal status.
+    * In this process, the old TestEvents made prior to the TestOrder update are no longer associated with any Result entities. Therefore, we made new Result entities to map the old TestEvents back to the relevant TestOrder and to ensure each TestEvent has a Result. 
+    * In other words, TestOrders are one-to-many on Results, which are one-to-one on TestEvents, which are many-to-one on TestOrders :upside_down_face:.
 
 ## Consequences
 
