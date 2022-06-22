@@ -38,3 +38,17 @@ The ReportStream Batched Publisher has a built-in timer function, `QueueBatchedR
 - Possible corrective actions:
   - Update user records within SimpleReport.
   - Submit a [Twilio support ticket](https://console.twilio.com/us1/support/overview?frameUrl=%252Fconsole%252Fsupport). Twilio suggests that we do this if we have an example of three or more filtered messages that we believe we legitimate sends.
+
+## Prod alert when an ExperianAuthException is seen
+**Affected Component:** SimpleReport backend [LiveExperianService](https://github.com/CDCgov/prime-simplereport/blob/88cc8323097380f75e02fa71a65d99f7251fccf0/backend/src/main/java/gov/cdc/usds/simplereport/service/idverification/LiveExperianService.java)
+
+**What Went Wrong?**
+We use Experian to verify users' identity during user signup. Before we submit a request to Experian, we must first fetch an activation token from Experian using our credentials. If we see this alert, it means there was a problem fetching the token and the identity verification steps couldn't be completed for the user.
+More context on how we use Experian to verify identity can be found [here](https://github.com/CDCgov/prime-simplereport/wiki/Identity-Verification-(Experian)).
+
+**What Should You Do?**
+- View the alert in the Azure portal. Query the exceptions table for ExperianAuthExceptions in the time period of the alert to get the stack trace, which will include the response from Experian.
+- Possible Experian API responses when fetching a token are documented [here](https://developer.experian.com/tutorials/oauth-20-tutorial).
+    - Most exceptions have historically been because of intermittent 500 responses from Experian which are not actionable and resolve themselves.
+- Query requests in Azure to see if this is a one-off and we've since had successful requests to `/identity-verification/get-questions` or `/identity-verification/submit-answers` endpoints or if all requests are failing.
+- This alert can be triggered if Experian doesn't recognize our credentials, which has happened in the past when they expired the application password without notifying us. If this appears to be the cause, first verify that we haven't made any changes to our credentials or the `LiveExperianService` code. If not, the resolution is to contact Experian for help.
