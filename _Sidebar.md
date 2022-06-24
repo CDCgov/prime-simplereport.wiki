@@ -1,19 +1,20 @@
-# How-To Guides
-
-* [[Adding a Developer]]
-* [[Alert Response]] 
-* [[Creating a New Environment Within a Resource Group]]
-* [[How to Add and Use Environment Variables in Azure]]
-* [[Monitoring]]
-* [[Removing a developer]]
-* [[Running outside of docker]]
+# Local Development
 * [[SimpleReport Style Guide]]
 * [[Spring Profile Management]]
 * [[Test Metadata and how we store it]]
+* [[Running outside of docker]]
 * [WIP: Local development setup (outside Docker & IntelliJ)](https://github.com/CDCgov/prime-simplereport/wiki/WIP:-Local-development-setup-(outside-Docker-&-IntelliJ)) 
 * [[Wiremock]] 
 
-# Architecture
+# Oncall
+* [[Alert Response]]
+* [[Monitoring]]
+
+# Environments/Azure
+* [[Creating a New Environment Within a Resource Group]]
+* [[How to Add and Use Environment Variables in Azure]]
+
+# How It Works
 * [[Architectural Decision Records]]
 * [[Backend Stack Overview]]
 * [[Cloud Environments]]
@@ -23,3 +24,7 @@
 * [[Hibernate Lazy fetching and nested models]]
 * [[Identity Verification (Experian)]]
 * [[Okta]]
+
+# How-To Guides
+* [[Adding a Developer]]
+* [[Removing a developer]]
