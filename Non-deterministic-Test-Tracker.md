@@ -13,6 +13,7 @@ Below, please document any such automated tests. Unit tests, integration tests, 
 | File      | Test label | Description
 | ----------- | ----------- | ----------- |
 | QueueManagementTest.java  |queueOperations_standardUser_successDependsOnFacilityAccess() |`org.springframework.web.client.ResourceAccessException at QueueManagementTest.java:263 > Caused by: org.apache.http.ConnectionClosedException at QueueManagementTest.java:263 > {"time": "2022-06-24 18:33:13.403", "level": "INFO", "source": "o.s.s.c.ThreadPoolTaskScheduler:218", "message": "Shutting down ExecutorService 'taskScheduler'"}`  |
+|TestEventExportIntegrationTest | testEventSerialization() | `java.lang.AssertionError at TestEventExportIntegrationTest.java:65` |
 
 
 ### Frontend
