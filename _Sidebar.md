@@ -26,6 +26,7 @@
 * [[Identity Verification (Experian)]]
 * [[TestOrder vs TestEvent]]
 * [[Okta]]
+* [[Accessing patient experience on local dev]](https://github.com/CDCgov/prime-simplereport/wiki/Patient-Experience-access)
 
 # How-To Guides
 * [[Adding a Developer]]
