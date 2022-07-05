@@ -1,3 +1,19 @@
 Welcome to the SimpleReport wiki!
 
 We welcome contributions to this wiki. All team members are encouraged to write new docs, edit out-of-date docs, reorganize, and explore.
+
+## Recent Edits
+
+7/5/22: Added a [Spring Wiring](https://github.com/CDCgov/prime-simplereport/wiki/GraphQL-Flow#spring-wiring) section to the GraphQL page.
+
+7/5/22: Added a page on how to [access patient experience locally](https://github.com/CDCgov/prime-simplereport/wiki/Patient-Experience-access).
+
+6/27/22: Added a page on the differences between [TestOrders and TestEvents](https://github.com/CDCgov/prime-simplereport/wiki/TestOrder-vs-TestEvent).
+
+6/23/22: Added a page to track [nondeterministic (flaky) tests](https://github.com/CDCgov/prime-simplereport/wiki/Non-deterministic-Test-Tracker).
+
+6/21/22: Added a page to track [Architectural Decision Records](https://github.com/CDCgov/prime-simplereport/wiki/Architectural-Decision-Records).
+
+5/19/22: Added a page with information on how to use [Environment Variables in Azure](https://github.com/CDCgov/prime-simplereport/wiki/How-to-Add-and-Use-Environment-Variables-in-Azure).
+
+You can also see the [full wiki history](https://github.com/CDCgov/prime-simplereport/wiki/_history) directly.
