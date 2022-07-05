@@ -6,6 +6,7 @@
 * [[Running outside of docker]]
 * [WIP: Local development setup (outside Docker & IntelliJ)](https://github.com/CDCgov/prime-simplereport/wiki/WIP:-Local-development-setup-(outside-Docker-&-IntelliJ)) 
 * [[Wiremock]] 
+* [Accessing patient experience on local dev](https://github.com/CDCgov/prime-simplereport/wiki/Patient-Experience-access)
 
 # Oncall
 * [[Alert Response]]
@@ -26,7 +27,6 @@
 * [[Identity Verification (Experian)]]
 * [[TestOrder vs TestEvent]]
 * [[Okta]]
-* [Accessing patient experience on local dev](https://github.com/CDCgov/prime-simplereport/wiki/Patient-Experience-access)
 
 # How-To Guides
 * [[Adding a Developer]]
