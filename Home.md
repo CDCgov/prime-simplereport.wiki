@@ -4,6 +4,8 @@ We welcome contributions to this wiki. All team members are encouraged to write 
 
 ## Recent Edits
 
+7/6/22: Added page: [[Web Application Firewall (WAF) Troubleshooting and Maintenance]]
+
 7/5/22: Added a [Spring Wiring](https://github.com/CDCgov/prime-simplereport/wiki/GraphQL-Flow#spring-wiring) section to the GraphQL page.
 
 7/5/22: Added a page on how to [access patient experience locally](https://github.com/CDCgov/prime-simplereport/wiki/Patient-Experience-access).
