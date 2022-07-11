@@ -114,6 +114,8 @@ REACT_APP_BASE_URL=http://localhost:3000
 REACT_APP_OKTA_ENABLED=true
 ```
 
+If using IntelliJ, you can run the [Frontend with Okta](https://github.com/CDCgov/prime-simplereport/blob/db1c6e5bf3115f5e52ec4bd606ac59ce5486fc60/.run/Frontend%20with%20Okta.run.xml) run configuration to start the frontend with the necessary environment variables set.
+
 ### Updating user role
 
 By default the local test user is an organization admin role. If you need to change this value to test out other permissions.
