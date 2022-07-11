@@ -41,9 +41,8 @@ To start the application:
 
 To start the application using Okta (required if you're testing any authentication or user management changes)
 1. Run the `db up` configuration
-1. Run the `SimpleReport Application - Okta Local` config
+1. Run the `Backend Okta` config. You'll also need to update the OKTA_API_KEY on the backend configuration with a real key. Reach out to one of the other developers for the secret. 
 1. Run the `Frontend with Okta` config
-You'll also need to update the `OKTA_API_KEY on the backend configuration with a real key. Reach out to one of the other developers for the secret. 
 
 ## Run outside IntelliJ
 
@@ -114,7 +113,7 @@ REACT_APP_BASE_URL=http://localhost:3000
 REACT_APP_OKTA_ENABLED=true
 ```
 
-If using IntelliJ, you can run the [Frontend with Okta](https://github.com/CDCgov/prime-simplereport/blob/db1c6e5bf3115f5e52ec4bd606ac59ce5486fc60/.run/Frontend%20with%20Okta.run.xml) run configuration to start the frontend with the necessary environment variables set.
+If using IntelliJ, you can [use the run configurations](https://github.com/CDCgov/prime-simplereport/wiki/Running-outside-of-docker/_edit#run-on-intellij) to start the app with all the necessary environment variables set.
 
 ### Updating user role
 
