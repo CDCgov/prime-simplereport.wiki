@@ -4,6 +4,8 @@ We welcome contributions to this wiki. All team members are encouraged to write 
 
 ## Recent Edits
 
+7/12/22: Updates to the [Running outside docker](https://github.com/CDCgov/prime-simplereport/wiki/Running-outside-of-docker) instructions
+
 7/6/22: Added page: [[Web Application Firewall (WAF) Troubleshooting and Maintenance]]
 
 7/5/22: Added a [Spring Wiring](https://github.com/CDCgov/prime-simplereport/wiki/GraphQL-Flow#spring-wiring) section to the GraphQL page.
