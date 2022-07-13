@@ -14,6 +14,7 @@ Below, please document any such automated tests. Unit tests, integration tests, 
 | ----------- | ----------- | ----------- |
 | QueueManagementTest.java  |queueOperations_standardUser_successDependsOnFacilityAccess() |`org.springframework.web.client.ResourceAccessException at QueueManagementTest.java:263 > Caused by: org.apache.http.ConnectionClosedException at QueueManagementTest.java:263 > {"time": "2022-06-24 18:33:13.403", "level": "INFO", "source": "o.s.s.c.ThreadPoolTaskScheduler:218", "message": "Shutting down ExecutorService 'taskScheduler'"}`  |
 |TestEventExportIntegrationTest | testEventSerialization() | `java.lang.AssertionError at TestEventExportIntegrationTest.java:65` |
+|TestResultTest | testResultOperations_standardUser_successDependsOnFacilityAccess() |  `org.springframework.web.client.ResourceAccessException at TestResultTest.java:375 > Caused by: org.apache.http.ConnectionClosedException at TestResultTest.java:375 > {"time": "2022-07-13 15:59:37.890", "level": "INFO", "source": "o.s.s.concurrent.ThreadPoolTaskExecutor:218", "message": "Shutting down ExecutorService 'applicationTaskExecutor'"} > {"time": "2022-07-13 15:59:37.890", "level": "INFO", "source": "o.s.o.j.LocalContainerEntityManagerFactoryBean:651", "message": "Closing JPA EntityManagerFactory for persistence unit 'default'"}`
 
 
 ### Frontend
