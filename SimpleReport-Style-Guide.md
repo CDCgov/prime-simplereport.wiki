@@ -3,7 +3,8 @@ This style guide is very much a WIP! Feel free to edit!
 
 # Java
 
-We use the Google Java Style Guide as our baseline: https://google.github.io/styleguide/javaguide.html
+We use the [Google Java Style Guide](https://google.github.io/styleguide/javaguide.html) as our baseline.
+
 Our gradle `spotlessApply` command (run automatically when committing changes) will format some things based on this style guide like formatting and spacing. However, the linter isn't strongly opinionated so it won't catch everything.
 
 ## Exceptions 
