@@ -1,8 +1,12 @@
-This style guide is very much a WIP!
+This style guide is very much a WIP! Feel free to edit!
 
 
 # Java
 
+We use the Google Java Style Guide as our baseline: https://google.github.io/styleguide/javaguide.html
+Our gradle `spotlessApply` command (run automatically when committing changes) will format some things based on this style guide like formatting and spacing. However, the linter isn't strongly opinionated so it won't catch everything.
+
+## Exceptions 
 Whenever possible, avoid throwing a generic `Exception` in the method signature, preferring to throw the explicit Exception type.
 
 
