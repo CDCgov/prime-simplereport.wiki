@@ -103,50 +103,6 @@ REACT_APP_OKTA_ENABLED=true
 
 If using IntelliJ, you can [use the run configurations](https://github.com/CDCgov/prime-simplereport/wiki/Running-outside-of-docker/_edit#run-on-intellij) to start the app with all the necessary environment variables set.
 
-### Updating user role
-
-By default the local test user is an organization admin role. If you need to change this value to test out other permissions.
-It can be set in `application-local.yaml`. If you have not created one run:
-
-bash
-
-```
-touch backend/src/main/resources/application-local.yaml
-```
-
-#### Organization roles
-
-Organization roles can be set by adding the following to `application-local.yaml`:
-
-```
-simple-report:
-  demo-users:
-    default-user:
-      authorization:
-        granted-roles: ADMIN
-```
-
-current role types are `ADMIN`, `USER`, `ENTRY_ONLY`, `ALL_FACILITIES`, and `NO_ACCESS`. You can check `backend/src/main/java/gov/cdc/usds/simplereport/config/authorization/OrganizationRole.java` for a list of available roles
-
-`ADMIN` - an organization admin with full access to their organization
-`USER` - a site user the has access to everything in their organization but the gear icon
-`ENTRY_ONLY` - a site user that only has access to the Conduct Test tab
-`ALL_FACILITIES` - a site user that can access all facilities in their organization
-`NO_ACCESS` - a member of an organization who has no permissions without possessing other roles
-
-#### Site roles
-
-You can make the default user a site admin by adding the following to `application-local.yaml`:
-
-```
-simple-report:
-  demo-users:
-    site-admin-emails:
-      - bob@example.com
-```
-
-Site admins can access the `/admin` paths and site admin APIs
-
 ### Restart & Clean
 
 When there are DB schema changes the backend may throw an error and fail to start.
