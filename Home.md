@@ -3,6 +3,7 @@ Welcome to the SimpleReport wiki!
 We welcome contributions to this wiki. All team members are encouraged to write new docs, edit out-of-date docs, reorganize, and explore.
 
 ## Recent Edits
+7/22/22: Added page: [[Setup] Docker and docker compose development](https://github.com/CDCgov/prime-simplereport/wiki/%5BSetup%5D-Docker-and-docker-compose-development) and updated sidebar
 
 7/18/22: Added page: [[Container Debugging]]
 
