@@ -9,6 +9,7 @@
 * [WIP: Local development setup (outside Docker & IntelliJ)](https://github.com/CDCgov/prime-simplereport/wiki/WIP:-Local-development-setup-(outside-Docker-&-IntelliJ)) 
 * [[Wiremock]] 
 * [Accessing patient experience on local dev](https://github.com/CDCgov/prime-simplereport/wiki/Patient-Experience-access)
+* [[User roles]]
 
 # Oncall
 * [[Alert Response]]
