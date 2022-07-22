@@ -1,10 +1,10 @@
 # Local Development
 * [[Setup] Docker and docker compose development](https://github.com/CDCgov/prime-simplereport/wiki/%5BSetup%5D-Docker-and-docker-compose-development)
+* [Running outside of docker](https://github.com/CDCgov/prime-simplereport/wiki/%5BSetup%5D-Running-outside-of-docker)
 * [[Non-deterministic test tracker]]
 * [[SimpleReport Style Guide]]
 * [[Spring Profile Management]]
 * [[Test Metadata and how we store it]]
-* [[Running outside of docker]]
 * [WIP: Local development setup (outside Docker & IntelliJ)](https://github.com/CDCgov/prime-simplereport/wiki/WIP:-Local-development-setup-(outside-Docker-&-IntelliJ)) 
 * [[Wiremock]] 
 * [Accessing patient experience on local dev](https://github.com/CDCgov/prime-simplereport/wiki/Patient-Experience-access)
