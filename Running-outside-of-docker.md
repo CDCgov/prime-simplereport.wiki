@@ -176,15 +176,6 @@ touch backend/src/main/resources/application-local.yaml
 
 Useful local settings
 
-- make the default user an admin
-
-```
-simple-report:
-  demo-users:
-    site-admin-emails:
-      - bob@example.com
-```
-
 - make SQL pretty
 
 ```
