@@ -1,0 +1,49 @@
+## Intro
+This page explains how to make requests to the GraphQL API locally using Insomnia
+
+## Prerequisites
+- Install [Insomnia](https://insomnia.rest/download)
+
+## Setup
+### Add a new GraphQL request
+<img width="390" alt="Screen Shot 2022-07-22 at 2 31 25 PM" src="https://user-images.githubusercontent.com/20211771/180514439-27d2bd30-9530-4bb2-bea1-dc155f9a0b56.png">
+
+1. Click the + dropdown
+2. Click "GraphQL Request"
+3. Update the endpoint to be whatever your backend url is + `/graphql`
+  - e.g. if running the backend on `http://localhost:8080` it would be `http://localhost:8080/graphql`
+  - if running the backend on `https://localhost.simplereport.gov/api` it would be `https://localhost.simplereport.gov/api/graphql`
+4. Click the "Header" tab
+5. Add a new header called `Content-Type` with a corresponding value of `application/json`
+6. Add another new header called `Authorization` with a corresponding value of `Bearer ${access_token}` (follow [these steps](https://github.com/CDCgov/prime-simplereport/wiki/_new#get-access_token-from-browser-local-storage) to get the `${access_token}` value)
+7. Click on the "GraphQL" tab
+8. Paste the following query and ensure you get a 200 response:
+```
+query {
+	whoami {
+		id
+	}
+}
+```
+9. You are ready to make requests to the GraphQL API!
+
+### Get `access_token` from browser local storage
+
+- Load the simplereport app in a web broswer
+   - The following will be instructions for a Chrome browser but other browsers should be similar
+
+- Open the dev tools for your browser (CMD + shift + I, or right click -> "Inspect")
+
+- Follow steps 1 OR 2 below
+
+**1. via the "Console" tab**
+  - Click the "Console" tab
+  - Run `localStorage.getItem("access_token")`
+  - Copy the returned value without the beginning and ending quotes
+
+**2. via the "Application" tab**
+  - Click the "Application" tab
+  <img width="195" alt="Screen Shot 2022-07-22 at 2 42 22 PM" src="https://user-images.githubusercontent.com/20211771/180516157-79efacdc-6cf9-4f2f-9d86-8799c3dec4c1.png">
+
+  - Click "Local Storage" and click the url where the frontend is running
+  - Get the value of the key called `access_token`
