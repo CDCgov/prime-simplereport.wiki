@@ -1,4 +1,5 @@
 # Local Development
+* [[Setup] Docker and docker compose development](https://github.com/CDCgov/prime-simplereport/wiki/%5BSetup%5D-Docker-and-docker-compose-development)
 * [[Non-deterministic test tracker]]
 * [[SimpleReport Style Guide]]
 * [[Spring Profile Management]]
