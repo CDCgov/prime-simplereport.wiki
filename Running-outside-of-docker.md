@@ -1,3 +1,12 @@
+## Intro
+This page helps guide through local development setup to not use Docker or docker compose to run the backend and frontend. This setup is preferred for developers working on features.
+
+There are three major components to the application:
+- a PostgreSQL database
+  - can be run locally or via Docker
+- a Java SpringBoot backend
+- a React frontend
+
 ## Setup
 
 1. Install Docker and docker-compose
@@ -7,10 +16,6 @@
 
 ## Install Dependencies
 
-There are three major components to the application:
-- a Java SpringBoot backend
-- a PostgreSQL database
-- a React frontend
 
 To run locally, you need a JDK and some way of running PostgreSQL (most of us use Docker, but you can also run it as a service separately.) 
 
