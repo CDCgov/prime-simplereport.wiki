@@ -4,7 +4,7 @@ We welcome contributions to this wiki. All team members are encouraged to write 
 
 ## Recent Edits
 7/22/22: Added:
-- [[Setup] Docker and docker compose development](https://github.com/CDCgov/prime-simplereport/wiki/%5BSetup%5D-Docker-and-docker-compose-development)
+- [Docker and docker compose development](https://github.com/CDCgov/prime-simplereport/wiki/Docker-and-docker-compose-development)
 - [[API Testing with Insomnia]]
 - [[User roles]]
 
