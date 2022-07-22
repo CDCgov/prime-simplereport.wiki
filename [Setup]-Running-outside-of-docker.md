@@ -182,10 +182,6 @@ $ ./gradlew liquibaseUpdateToTag -PliquibaseCommandValue=${TAG}
 
 If you are required to roll back a non-local database, you may generate the required SQL to execute elsewhere. Use `liquibaseRollbackToDateSQL` or `liquibaseRollbackCountSQL` in the manner described above to write the rollback SQL to stdout.
 
-### API Testing
-
-Go to `localhost:8080` to see interact with the graphql api. You would need to point the api endpoint to the backend at: `http://localhost:8080/graphql` This gives you a preview to query/mutate the local database.
-
 ### Local database manipulation
 To view tables/entries in your local database, team members currently use [Postico](https://eggerapps.at/postico/) and [DataGrip](https://www.jetbrains.com/datagrip/). We recommend you use something similar to view/work with your local data.
 
