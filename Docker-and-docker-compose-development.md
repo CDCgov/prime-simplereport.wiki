@@ -2,7 +2,7 @@
 If you are using a Mac with a M1 chip, this setup will not work as first noticed on 07/13/2022. When trying to start the `frontend`, `backend`, and `ngnix` containers, it will throw a `Function not implemented` error. The `database` container will still work.
 
 ## Intro
-For ease of local setup, we have created a docker compose setup which builds docker images for all the necessary components. It also uses nginx and mkcert to host the app locally over HTTPS. This setup more closely replicates the code being deployed to production and is preferred for testing code in production.
+For ease of local setup, we have created a docker compose setup which builds docker images for all the necessary components. It also uses nginx and mkcert to host the app locally over HTTPS. This setup more closely replicates the code being deployed to production and is preferred for testing code in production. This setup is preferred by DevOps engineers.
 
 ## Prerequisites 
 1. Install [docker and docker compose](https://docs.docker.com/get-docker/).
