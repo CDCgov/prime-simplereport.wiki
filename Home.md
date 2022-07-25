@@ -3,6 +3,8 @@ Welcome to the SimpleReport wiki!
 We welcome contributions to this wiki. All team members are encouraged to write new docs, edit out-of-date docs, reorganize, and explore.
 
 ## Recent Edits
+7/25/22: Added [[ReportStream Integration]] and [[Debugging the ReportStream Uploader]] pages
+
 7/22/22: Added:
 - [Docker and docker compose development](https://github.com/CDCgov/prime-simplereport/wiki/Docker-and-docker-compose-development)
 - [[API Testing with Insomnia]]
