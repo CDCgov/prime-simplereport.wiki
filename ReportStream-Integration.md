@@ -54,3 +54,8 @@ We currently send to the ReportStream asynchronous processing endpoint, meaning 
 
 # Debugging
 For debugging information and Azure links, please see the wiki page [[Debugging the ReportStream Uploader]].
+
+# CI/CD
+The function app is updated as part of our normal CI/CD pipeline. The folder is compressed into a zip file and uploaded to Azure in the [rs-batched-publisher-function-releases](https://portal.azure.com/#view/Microsoft_Azure_Storage/ContainerMenuBlade/~/overview/storageAccountId/%2Fsubscriptions%2F7d1e3999-6577-4cd5-b296-f518e5c8e677%2FresourceGroups%2Fprime-simple-report-prod%2Fproviders%2FMicrosoft.Storage%2FstorageAccounts%2Fsimplereportprodapp/path/rs-batched-publisher-function-releases/etag/%220x8D98FF9F5719A7D%22/defaultEncryptionScope/%24account-encryption-key/denyEncryptionScopeOverride~/false/defaultId//publicAccessVal/None) container, inside the `simplereportprodapp` storage account.
+
+This does mean that uploads are occasionally interrupted by a new release. Usually when this happens the upload just stops and the messages will be re-processed on the next attempt.
