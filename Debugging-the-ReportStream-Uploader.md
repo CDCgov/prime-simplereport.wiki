@@ -40,3 +40,6 @@ On the left-hand side, look for "Queues" and then select "test-event-publishing"
 <img width="1781" alt="Screen Shot 2022-07-25 at 3 33 22 PM" src="https://user-images.githubusercontent.com/80282552/180885522-a6031a4e-ea59-4648-92e3-d7ec0b0bee4a.png">
 
 Tada! That's our storage queue. Clicking on a message's ID will pull up a more detailed view that enables you to see the actual message text.
+
+# Resending Messages
+Sometimes, we'll be asked to resend test events to ReportStream for reprocessing (either by a public health department or by ReportStream themselves, if there was a pipeline issue). Follow this [guide on the docs repo](https://github.com/usds/prime-simplereport-docs/blob/main/runbooks/Resend%20test%20event%20to%20ReportStream.md) to complete these requests.
