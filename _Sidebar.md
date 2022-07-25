@@ -15,6 +15,7 @@
 * [[Alert Response]]
 * [[Monitoring]]
 * [[Container Debugging]]
+* [[Debugging the ReportStream Uploader]]
 
 # Environments/Azure
 * [[Creating a New Environment Within a Resource Group]]
@@ -32,6 +33,7 @@
 * [[Identity Verification (Experian)]]
 * [[TestOrder vs TestEvent]]
 * [[Okta]]
+* [[ReportStream Integration]] 
 
 # How-To Guides
 * [[Adding a Developer]]
