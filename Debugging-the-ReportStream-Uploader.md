@@ -39,4 +39,4 @@ Navigate to the [`simplereportstorageapp`](https://portal.azure.com/#@cdc.onmicr
 On the left-hand side, look for "Queues" and then select "test-event-publishing":
 <img width="1781" alt="Screen Shot 2022-07-25 at 3 33 22 PM" src="https://user-images.githubusercontent.com/80282552/180885522-a6031a4e-ea59-4648-92e3-d7ec0b0bee4a.png">
 
-Tada! That's our storage queue.
+Tada! That's our storage queue. Clicking on a message's ID will pull up a more detailed view that enables you to see the actual message text.
