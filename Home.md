@@ -5,6 +5,7 @@ We welcome contributions to this wiki. All team members are encouraged to write 
 ## Recent Edits
 7/27/22: Added:
 - [[Running nginx locally]]
+- [[Deploy]]
 
 7/25/22: Added [[ReportStream Integration]] and [[Debugging the ReportStream Uploader]] pages
 
