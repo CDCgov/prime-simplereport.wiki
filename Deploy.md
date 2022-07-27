@@ -17,7 +17,6 @@ Once a PR is merged into `main`, the changes are deployed following the process 
 3. Revert to the desired commit `git revert --no-commit 9999999..HEAD && git commit` where 9999999 is the commit you want to revert to
    - This will revert everything from the HEAD back to the commit hash, meaning it will recreate that commit state in the working tree as if every commit after 9999999 had been walked back
 4. Create a PR with your branch, wait for tests to pass, get approval and merge
-5. Follow instructions in [deploy-with-release](#deploy-with-release) (EDITOR'S NOTE: check link)
 
 ## Deploy with Action
 This is helpful for deploying branches that you are developing to a lower environment for testing purposes.
