@@ -1,6 +1,7 @@
 # Local Development
 * [[Setup] Docker and docker compose development](https://github.com/CDCgov/prime-simplereport/wiki/Docker-and-docker-compose-development)
 * [[Setup] Running outside of docker](https://github.com/CDCgov/prime-simplereport/wiki/Running-outside-of-docker)
+* [[Setup] Running nginx locally](https://github.com/CDCgov/prime-simplereport/wiki/Running-nginx-locally)
 * [[API Testing with Insomnia]]
 * [[Non-deterministic test tracker]]
 * [[SimpleReport Style Guide]]
