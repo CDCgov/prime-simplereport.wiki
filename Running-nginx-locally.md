@@ -35,7 +35,7 @@ server {
 ```
 6. You should now be able to start nginx. Run `sudo nginx`. If you need to stop it, run `sudo nginx -s stop`.
 
-7. Create a '.env.local` file in the repo's `frontend/src` directory
+7. Create a '.env.local` file (if you don't have it already) in the repo's `frontend/src` directory
 ```
 touch frontend/src/.env.local
 ```
