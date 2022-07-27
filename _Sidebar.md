@@ -1,15 +1,16 @@
 # Local Development
 * [[Setup] Docker and docker compose development](https://github.com/CDCgov/prime-simplereport/wiki/Docker-and-docker-compose-development)
+* [[Setup] Running nginx locally (optional)](https://github.com/CDCgov/prime-simplereport/wiki/Running-nginx-locally)
 * [[Setup] Running outside of docker](https://github.com/CDCgov/prime-simplereport/wiki/Running-outside-of-docker)
-* [[Setup] Running nginx locally (optional)](https://github.com/CDCgov/prime-simplereport/wiki/Running-nginx-locally) 
 * [Accessing patient experience on local dev](https://github.com/CDCgov/prime-simplereport/wiki/Patient-Experience-access)
 * [[API Testing with Insomnia]]
+* [[E2E tests]]
 * [[Non-deterministic test tracker]]
 * [[SimpleReport Style Guide]]
 * [[Spring Profile Management]]
-* [WIP: Local development setup (outside Docker & IntelliJ)](https://github.com/CDCgov/prime-simplereport/wiki/WIP:-Local-development-setup-(outside-Docker-&-IntelliJ)) 
-* [[Wiremock]] 
+* [WIP: Local development setup (outside Docker & IntelliJ)](https://github.com/CDCgov/prime-simplereport/wiki/WIP:-Local-development-setup-(outside-Docker-&-IntelliJ))
 * [[User roles]]
+* [[Wiremock]] 
 
 # Oncall
 * [[Alert Response]]
