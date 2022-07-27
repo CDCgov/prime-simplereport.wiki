@@ -39,3 +39,4 @@
 # How-To Guides
 * [[Adding a Developer]]
 * [[Removing a developer]]
+* [[Deploy]]
