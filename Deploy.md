@@ -22,7 +22,7 @@ Once a PR is merged into `main`, the changes are deployed following the process 
 ## Deploy with Action
 This is helpful for deploying branches that you are developing to a lower environment for testing purposes.
 
-If you are deploying to a lower environment (e.g. `test`, `sr-dev1`, `pentest`, etc...), please claim the environment you are using in Slack.
+If you are deploying to a lower environment (e.g. `test`, `sr-dev1`, `pentest`, etc...), please [claim the environment you are using in Slack](https://github.com/CDCgov/prime-simplereport/wiki/Deploy#dibs).
 
 Navigate to the [Github Actions Tab](https://github.com/CDCgov/prime-simplereport/actions)
 ![Screen Shot 2021-02-24 at 11 07 13 AM](https://user-images.githubusercontent.com/53869143/109029807-36673100-7691-11eb-81d1-a474517c1eb6.png)
