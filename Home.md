@@ -7,6 +7,7 @@ We welcome contributions to this wiki. All team members are encouraged to write 
 - [[Running nginx locally]]
 - [[Deploy]]
 - [[E2E tests]]
+- [[Database maintenance]]
 
 7/25/22: Added [[ReportStream Integration]] and [[Debugging the ReportStream Uploader]] pages
 
