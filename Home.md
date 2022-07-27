@@ -3,6 +3,9 @@ Welcome to the SimpleReport wiki!
 We welcome contributions to this wiki. All team members are encouraged to write new docs, edit out-of-date docs, reorganize, and explore.
 
 ## Recent Edits
+7/27/22: Added:
+- [[Running nginx locally]]
+
 7/25/22: Added [[ReportStream Integration]] and [[Debugging the ReportStream Uploader]] pages
 
 7/22/22: Added:
