@@ -1,7 +1,6 @@
 ## Setup
 1. Have the following installed
 - postgreSQL ([Homebrew](https://formulae.brew.sh/formula/postgresql))
-- ngnix ([Homebrew](https://formulae.brew.sh/formula/nginx))
 - [IntelliJ IDEA](https://www.jetbrains.com/idea/download/#section=mac)
 2. Have followed most of the steps on README (TODO: specify up to where)
 
@@ -12,37 +11,6 @@
 POSTGRES_USER=$USER LIB_DIR="$(pwd)/backend/db-setup" POSTGRES_DB=postgres ./backend/db-setup/create-db.sh
 POSTGRES_USER=$USER LIB_DIR="$(pwd)/backend/db-setup" POSTGRES_DB=postgres ./backend/db-setup/create-metabase-db.sh
 ```
-
-### nginx
-1. Copy the repo's `nginx/default.conf` file into your local nginx servers directory. This may look something like:
-```
-cp nginx/default.conf /usr/local/etc/nginx/servers/default.conf
-```
-
-2. In the newly copied `/usr/local/etc/nginx/servers/default.conf` update any usage of
-- `http://frontend:3000` to `http://localhost:3000`
-- `http://backend:8080` to `http://localhost:8080`
-
-3. Copy the `certs` directory to your local nginx directory. This may look something like:
-```
-cp -r certs /usr/local/etc/nginx
-```
-
-4. Open your local `nginx.conf` file in the editor of your choice.
-```
-vi /usr/local/etc/nginx/nginx.conf
-```
-
-5. In your local `nginx.conf` file, comment out the entire `server` block that is listening on port `8080`. The server block may look something like:
-```
-server {
-   listen        8080;
-   server_name   localhost;
-   ...
-   ... 
-}
-```
-6. You should now be able to start nginx. Run `sudo nginx`. If you need to stop it, run `sudo nginx -s stop`.
 
 ### Backend
 1. Create a `application-local.yml` file in the repo's `backend/src/main/resources` directory
