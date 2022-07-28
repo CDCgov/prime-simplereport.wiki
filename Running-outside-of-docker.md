@@ -79,17 +79,6 @@ Running spring app locally and db in docker on port 5433
 The GraphQL playground should load after replacing the default request url with
 `http://localhost:8080/graphql`
 
-# WIP - will be moved to own wiki page
-If you'd like to use a local installation of PostgreSQL, run the following to create a local database:
-
-```bash
-# Run this to create or reset the local db. Assumes your $USER has superuser privileges.
-# If not, use POSTGRES_USER=postgres
-POSTGRES_USER=$USER LIB_DIR="$(pwd)/backend/db-setup" POSTGRES_DB=postgres ./backend/db-setup/create-db.sh
-```
-
-# end of WIP
-
 ### Running locally with Okta
 
 You can run the app against the "Okta Preview" instance by running the backend with the `okta-local` Spring profile. Be sure to set the `OKTA_API_KEY` environment variable. You can generate an API token for yourself by logging into the Okta Preview [admin panel](https://hhs-prime-admin.oktapreview.com) and going into Security > API > Tokens.
