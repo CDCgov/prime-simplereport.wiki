@@ -5,6 +5,7 @@
 * [Accessing patient experience on local dev](https://github.com/CDCgov/prime-simplereport/wiki/Patient-Experience-access)
 * [[API Testing with Insomnia]]
 * [[Database maintenance]]
+* [[MailHog]]
 * [[Non-deterministic test tracker]]
 * [[PR Conventions]]
 * [[Running tests]]
