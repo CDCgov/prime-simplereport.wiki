@@ -7,6 +7,7 @@
 * [[Database maintenance]]
 * [[E2E tests]]
 * [[Non-deterministic test tracker]]
+* [[PR Conventions]]
 * [[SimpleReport Style Guide]]
 * [[Spring Profile Management]]
 * [WIP: Local development setup (outside Docker & IntelliJ)](https://github.com/CDCgov/prime-simplereport/wiki/WIP:-Local-development-setup-(outside-Docker-&-IntelliJ))
@@ -40,5 +41,5 @@
 
 # How-To Guides
 * [[Adding a Developer]]
-* [[Removing a developer]]
 * [[Deploy]]
+* [[Removing a developer]]
