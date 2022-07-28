@@ -13,4 +13,6 @@ To help determine which setup may be for you:
 - Developers working on features use the "Bare metal" option
 
 ## Useful pages
-
+- [[Running tests]]
+- [[PR Conventions]]
+- [[SimpleReport Style Guide]]
