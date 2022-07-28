@@ -31,6 +31,7 @@
 # How It Works
 * [[Architectural Decision Records]]
 * [[Backend Stack Overview]]
+* [[Cloud Architecture]]
 * [[Cloud Environments]]
 * [[Database ERD]]
 * [[External IDs]]
