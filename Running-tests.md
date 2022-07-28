@@ -14,6 +14,14 @@ Run backend unit tests:
 yarn test:backend
 ```
 
+In the `backend` directory, tests can be run with `./gradlew test`. Make sure that you do not have `SPRING_PROFILES_ACTIVE` set in your shell environment.
+
+Running a single test with a full stacktrace can be accomplished by supping the path to `./gradlew test` with the `--tests` flag. Example
+
+```bash
+./gradlew test --tests gov.cdc.usds.simplereport.api.graphql.QueueManagementTest.updateItemInQueue --stacktrace
+```
+
 ## E2E tests
 To learn how to run E2E tests locally, see this wiki page: [[E2E tests]].
 
