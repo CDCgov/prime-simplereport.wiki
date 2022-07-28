@@ -1,0 +1,23 @@
+## Intro
+This page guides through setting up your local database to run outside of Docker. This is entirely optional.
+
+## Prerequisites
+- install postgreSQL ([Homebrew](https://formulae.brew.sh/formula/postgresql))
+
+## Setup
+1. In the project root, run the following to create the local database and metabase, run:
+```
+POSTGRES_USER=$USER LIB_DIR="$(pwd)/backend/db-setup" POSTGRES_DB=postgres ./backend/db-setup/create-db.sh
+POSTGRES_USER=$USER LIB_DIR="$(pwd)/backend/db-setup" POSTGRES_DB=postgres ./backend/db-setup/create-metabase-db.sh
+```
+2. When running the backend, you will need to run it with the following environment variable:
+`SR_DB_PORT=<port_number>`
+
+The `<port_number>` should be whichever port your local DB is running on.
+
+You can add it to IntelliJ backend run configuration's "Environment variables:" section when editing the backend configuration.
+
+### Common Errors
+- When starting the backend, if you get an error saying something like the role "simple_report_no_phi" already exists or is already created, you may need to run the following:
+  1. `psql`
+  2. `DROP role "simple_report_no_phi"`
