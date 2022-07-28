@@ -8,6 +8,7 @@ We welcome contributions to this wiki. All team members are encouraged to write 
 - [[Running tests]]
 - [[Getting started]]
 - [[Twilio]]
+- [[MailHog]]
 
 7/27/22: Added:
 - [[Running nginx locally]]
