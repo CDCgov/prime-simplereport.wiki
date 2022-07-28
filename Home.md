@@ -9,6 +9,7 @@ We welcome contributions to this wiki. All team members are encouraged to write 
 - [[Getting started]]
 - [[Twilio]]
 - [[MailHog]]
+- [[Storybook and Chromatic]]
 
 7/27/22: Added:
 - [[Running nginx locally]]
