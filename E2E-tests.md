@@ -57,3 +57,27 @@ Our e2e tests are currently very state-dependent, so here are some things to kee
 - `05-self_registration_spec.js` expects the org your test user is in to have a patient registration link generated
 
 See the [Cypress documentation](https://docs.cypress.io/api/table-of-contents) for writing new tests. If you need to generate new Wiremock mappings for external services, see [this wiki page](https://github.com/CDCgov/prime-simplereport/wiki/WireMock).
+
+<!-- Dockerized end-to-end tests are currently broken
+Dockerized end-to-end tests require the following file:
+```
+# frontend/cypress/.env.e2e
+REACT_APP_BASE_URL=http://localhost.simplereport.gov
+REACT_APP_BACKEND_URL=http://localhost.simplereport.gov/api
+REACT_APP_OKTA_ENABLED=true
+REACT_APP_OKTA_URL=http://localhost:8088
+```
+
+To run the end-to-end tests in Docker:
+- `yarn e2e`
+  - This will run cypress with default values and display Cypress logs.
+- `yarn e2e:open`
+  - This will open an interactive test runner that lets you select browsers
+  - Additional requirement: To use this command you need to set the WIREMOCK_URL env var in your command line.
+    - Set this for macOS
+        - `WIREMOCK_URL=http://host.docker.internal:8088`
+    - Set this for Linux operating systems (if you have a non standard networking setup, set it to whatever IP will point to your local machine).
+        - `WIREMOCK_URL=http://172.17.0.1:8088`
+- `yarn e2e:verbose`
+  - This will run cypress with default values and display Cypress, API, DB, Frontend, and Nginx logs.
+-->
