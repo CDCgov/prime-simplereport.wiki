@@ -11,6 +11,7 @@ We welcome contributions to this wiki. All team members are encouraged to write 
 - [[MailHog]]
 - [[Storybook and Chromatic]]
 - [[Frontend Overview]]
+- [[Cloud Architecture]]
 
 7/27/22: Added:
 - [[Running nginx locally]]
