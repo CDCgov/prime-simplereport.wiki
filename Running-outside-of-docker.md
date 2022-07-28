@@ -104,15 +104,6 @@ REACT_APP_OKTA_ENABLED=true
 
 If using IntelliJ, you can [use the run configurations](https://github.com/CDCgov/prime-simplereport/wiki/Running-outside-of-docker/_edit#run-on-intellij) to start the app with all the necessary environment variables set.
 
-### Tests
-
-All the tests can be run with `./gradlew test`. Make sure that you do not have `SPRING_PROFILES_ACTIVE` set in your shell environment.
-
-Running a single test with a full stacktrace can be accomplished by supping the path to `./gradlew test` with the `--tests` flag. Example
-
-```bash
-./gradlew test --tests gov.cdc.usds.simplereport.api.QueueManagementTest.updateItemInQueue --stacktrace
-```
 
 ### Local Settings
 
