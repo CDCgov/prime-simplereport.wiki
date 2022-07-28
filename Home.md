@@ -12,6 +12,7 @@ We welcome contributions to this wiki. All team members are encouraged to write 
 - [[Storybook and Chromatic]]
 - [[Frontend Overview]]
 - [[Cloud Architecture]]
+- [[Running DB outside of Docker]]
 
 7/27/22: Added:
 - [[Running nginx locally]]
