@@ -1,8 +1,9 @@
-## Setup
-1. Have the following installed
-- postgreSQL ([Homebrew](https://formulae.brew.sh/formula/postgresql))
-- [IntelliJ IDEA](https://www.jetbrains.com/idea/download/#section=mac)
-2. Have followed most of the steps on README (TODO: specify up to where)
+## Intro
+This page guides through running the app via IntelliJ run configurations.
+
+## Prerequisites
+- complete all [setup steps](https://github.com/CDCgov/prime-simplereport/wiki/Running-outside-of-docker#setup) in [[Running outside of Docker]]
+- install [IntelliJ IDEA](https://www.jetbrains.com/idea/download/#section=mac)
 
 ## Local development setup
 ### Backend
