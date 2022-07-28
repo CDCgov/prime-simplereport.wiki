@@ -5,13 +5,6 @@
 2. Have followed most of the steps on README (TODO: specify up to where)
 
 ## Local development setup
-### Database
-1. In the project root, run the following to create the local database and metabase, run:
-```
-POSTGRES_USER=$USER LIB_DIR="$(pwd)/backend/db-setup" POSTGRES_DB=postgres ./backend/db-setup/create-db.sh
-POSTGRES_USER=$USER LIB_DIR="$(pwd)/backend/db-setup" POSTGRES_DB=postgres ./backend/db-setup/create-metabase-db.sh
-```
-
 ### Backend
 1. Create a `application-local.yml` file in the repo's `backend/src/main/resources` directory
 ```
@@ -35,11 +28,6 @@ PUBLIC_URL=/app/
 REACT_APP_OKTA_ENABLED="true"
 REACT_APP_DISABLE_MAINTENANCE_BANNER="true"
 ```
-
-### Common Errors
-- When starting the backend, if you get an error saying something like the role "simple_report_no_phi" already exists or is already created, you may need to run the following:
-  1. `psql`
-  2. `DROP role "simple_report_no_phi"`
 
 ## IntelliJ IDEA setup
 ### Caveat
