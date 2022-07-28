@@ -42,4 +42,5 @@
 # How-To Guides
 * [[Adding a Developer]]
 * [[Deploy]]
+* [[Getting Started]]
 * [[Removing a developer]]
