@@ -5,6 +5,7 @@ We welcome contributions to this wiki. All team members are encouraged to write 
 ## Recent Edits
 7/28/22: Added:
 - [[PR Conventions]]
+- [[Running tests]]
 
 7/27/22: Added:
 - [[Running nginx locally]]
