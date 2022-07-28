@@ -6,11 +6,11 @@
 
 ## Local development setup
 ### Backend
-1. Create a `application-local.yml` file in the repo's `backend/src/main/resources` directory
+1. Create a `application-local.yaml` file in the repo's `backend/src/main/resources` directory
 ```
-touch backend/src/main/resources/application-local.yml
+touch backend/src/main/resources/application-local.yaml
 ```
-TODO: figure out if OK to include application-local.yml
+TODO: figure out if OK to include application-local.yaml
 
 2. You should be able to start the backend locally from the `backend` directory by running:
 
