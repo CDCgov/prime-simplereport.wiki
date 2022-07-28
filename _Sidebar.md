@@ -5,9 +5,9 @@
 * [Accessing patient experience on local dev](https://github.com/CDCgov/prime-simplereport/wiki/Patient-Experience-access)
 * [[API Testing with Insomnia]]
 * [[Database maintenance]]
-* [[E2E tests]]
 * [[Non-deterministic test tracker]]
 * [[PR Conventions]]
+* [[Running tests]]
 * [[SimpleReport Style Guide]]
 * [[Spring Profile Management]]
 * [WIP: Local development setup (outside Docker & IntelliJ)](https://github.com/CDCgov/prime-simplereport/wiki/WIP:-Local-development-setup-(outside-Docker-&-IntelliJ))
