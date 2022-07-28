@@ -11,6 +11,7 @@
 * [[Running tests]]
 * [[SimpleReport Style Guide]]
 * [[Spring Profile Management]]
+* [[Storybook and Chromatic]]
 * [[Twilio]]
 * [WIP: Local development setup (outside Docker & IntelliJ)](https://github.com/CDCgov/prime-simplereport/wiki/WIP:-Local-development-setup-(outside-Docker-&-IntelliJ))
 * [[User roles]]
