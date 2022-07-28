@@ -1,4 +1,4 @@
-The convention for branch naming on this project is {firstName}/{ticketNumber}-{short-description}. This makes it easier for other developers to find your changes.
+The convention for branch naming on this project is `{firstName}/{ticketNumber}-{short-description}`. This makes it easier for other developers to find your changes.
 
 If you're merging large or complex changes, it is strongly recommended that you smoke test them in a dev environment (e.g. `sr-dev1`), `test`, or `pentest`. This wiki page ([[Deploy]]) provides more information about how to deploy your changes.
 
