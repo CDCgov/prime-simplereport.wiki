@@ -33,10 +33,12 @@ After opening the project,
 
 ### With Okta
 - Open the "Spring Boot" tab and click "Backend with Okta".
+<img width="1031" alt="Screen Shot 2022-07-29 at 10 49 25 AM" src="https://user-images.githubusercontent.com/20211771/181797084-11c6ccbf-7487-4368-9ae2-d3b131d77701.png">
 
 - Set the following:
   - "Active profiles:" to `okta-local,local`
   - "Environment variables:" to the values in the repository's `.env` file as a comma separated list and without the double quotes (e.g. `SMARTY_AUTH_ID=123,SMARTY_AUTH_TOKEN=123,OKTA_API_KEY=123`)
+  - Ask a developer for these values
 
 ### Without Okta
 
