@@ -12,11 +12,9 @@ There are three major components to the application:
 1. Install Docker and docker-compose
    - You can install docker hub directly: https://hub.docker.com/. This is the preferred solution and should come with docker-compose
    - Alternatively, you can install docker and run it as a daemon: `brew install docker docker-compose`.
-1. Install IntelliJ IDEA
 1. Node version is version 14 in order for yarn to build packages correctly
 
-## Install Dependencies
-
+### Install Dependencies
 
 To run locally, you need a JDK and some way of running PostgreSQL (most of us use Docker, but you can also run it as a service separately.) 
 
@@ -33,6 +31,60 @@ To install Java on Linux, install with [jabba](https://github.com/shyiko/jabba),
 curl -sL https://github.com/shyiko/jabba/raw/master/install.sh | bash && . ~/.jabba/jabba.sh
 jabba install adopt@1.11-0
 jabba use adopt@1.11
+```
+
+### Local Settings
+**Backend**
+1. Create a `application-local.yaml` file in the repo's `backend/src/main/resources` directory
+```
+touch backend/src/main/resources/application-local.yaml
+```
+
+Example `application-local.yml` file:
+```
+logging:
+  pattern:
+    console: "%clr(%d{yyyy-MM-dd HH:mm:ss.SSS}){faint} %clr(%5p) %clr(${PID:- }){magenta} %clr(---){faint} %clr([%15.15t]){faint} [Query: %X{graphql-query}] %clr(%-40.40logger{39}){cyan} %clr(:){faint} %m%n%wEx"
+spring:
+  datasource:
+    simplereport:
+      hikari:
+        jdbc-url: jdbc:postgresql://localhost:5432/simple_report
+    metabase:
+      hikari:
+        jdbc-url: jdbc:postgresql://localhost:5432/metabase
+  jpa:
+    properties:
+      hibernate:
+        show_sql: true
+        format_sql: true # override this in application-local.yaml to get pretty-printed SQL all the time
+        default_schema: simple_report
+  liquibase:
+    simplereport:
+      user: simple_report_migrations
+      password: migrations456
+      default-schema: simple_report
+    metabase:
+      user: simple_report_migrations
+      password: migrations456
+      default-schema: public
+```
+
+2. You should be able to start the backend locally from the `backend` directory by running:
+
+### Frontend
+1. Create a '.env.local` file in the repo's `frontend/src` directory
+```
+touch frontend/src/.env.local
+```
+
+2. Copy and save the content below into that newly created file:
+```
+REACT_APP_BASE_URL=https://localhost.simplereport.gov
+REACT_APP_BACKEND_URL=https://localhost.simplereport.gov/api
+PUBLIC_URL=/app/
+REACT_APP_OKTA_ENABLED="true"
+REACT_APP_DISABLE_MAINTENANCE_BANNER="true"
 ```
 
 ## Run on IntelliJ
