@@ -70,8 +70,6 @@ spring:
       default-schema: public
 ```
 
-2. You should be able to start the backend locally from the `backend` directory by running:
-
 ### Frontend
 1. Create a '.env.local` file in the repo's `frontend/src` directory
 ```
@@ -79,12 +77,16 @@ touch frontend/src/.env.local
 ```
 
 2. Copy and save the content below into that newly created file:
+Running without Okta:
 ```
-REACT_APP_BASE_URL=https://localhost.simplereport.gov
-REACT_APP_BACKEND_URL=https://localhost.simplereport.gov/api
-PUBLIC_URL=/app/
-REACT_APP_OKTA_ENABLED="true"
-REACT_APP_DISABLE_MAINTENANCE_BANNER="true"
+REACT_APP_DISABLE_MAINTENANCE_BANNER=true
+```
+
+Running with Okta:
+```
+REACT_APP_BACKEND_URL=http://localhost:8080
+REACT_APP_BASE_URL=http://localhost:3000
+REACT_APP_OKTA_ENABLED=true
 ```
 
 ## Run on IntelliJ
@@ -135,17 +137,6 @@ The GraphQL playground should load after replacing the default request url with
 
 You can run the app against the "Okta Preview" instance by running the backend with the `okta-local` Spring profile. Be sure to set the `OKTA_API_KEY` environment variable. You can generate an API token for yourself by logging into the Okta Preview [admin panel](https://hhs-prime-admin.oktapreview.com) and going into Security > API > Tokens.
 
-You also need to set the following in `frontend/.env.local`:
-
-```
-REACT_APP_BACKEND_URL=http://localhost:8080
-REACT_APP_BASE_URL=http://localhost:3000
-REACT_APP_OKTA_ENABLED=true
-```
-
-If using IntelliJ, you can [use the run configurations](https://github.com/CDCgov/prime-simplereport/wiki/Running-outside-of-docker/_edit#run-on-intellij) to start the app with all the necessary environment variables set.
-
-
 ### Local Settings
 
 To edit Spring Boot settings for your local set up you must first create a `application-local.yaml`
@@ -158,16 +149,6 @@ touch backend/src/main/resources/application-local.yaml
 ```
 
 Useful local settings
-
-- make SQL pretty
-
-```
-spring:
-  jpa:
-    properties:
-      hibernate:
-        format_sql: true
-```
 
 - set CORS allowed-origins (this can be useful for testing the Okta integration)
 
