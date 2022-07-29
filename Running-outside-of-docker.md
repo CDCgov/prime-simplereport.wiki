@@ -35,6 +35,8 @@ jabba use adopt@1.11
 
 ### Local Settings
 **Backend**
+
+To edit Spring Boot settings for your local set up you must first create a `application-local.yaml` (note this file is git ignored):
 1. Create a `application-local.yaml` file in the repo's `backend/src/main/resources` directory
 ```
 touch backend/src/main/resources/application-local.yaml
@@ -70,19 +72,32 @@ spring:
       default-schema: public
 ```
 
+Other useful settings:
+
+- set CORS allowed-origins (this can be useful for testing the Okta integration)
+
+```
+simple-report:
+  cors:
+    allowed-origins:
+      - http://localhost:3000
+```
+
 ### Frontend
-1. Create a '.env.local` file in the repo's `frontend/src` directory
+To edit React settings, create `frontend/.env.local` (also git ignored)
+1. Create a `.env.local` file in the repo's `frontend/src` directory
 ```
 touch frontend/src/.env.local
 ```
 
 2. Copy and save the content below into that newly created file:
-Running without Okta:
+
+**Running without Okta:**
 ```
 REACT_APP_DISABLE_MAINTENANCE_BANNER=true
 ```
 
-Running with Okta:
+**Running with Okta:**
 ```
 REACT_APP_BACKEND_URL=http://localhost:8080
 REACT_APP_BASE_URL=http://localhost:3000
@@ -90,13 +105,14 @@ REACT_APP_OKTA_ENABLED=true
 ```
 
 ## Run on IntelliJ
-Most of the team runs directly using IntelliJ. Instructions for other setups specific to the frontend and backend are below. 
+This setup is  **highly recommended**.
+Most of the team runs directly using IntelliJ. Refer to [[IntelliJ run configurations]] to set up IntelliJ to run the app.
 
 We include IntelliJ configurations in our project, so once you're up and running on IntelliJ they should appear automatically.
 
 To start the application:
 1. Run the `db up` configuration
-1. Run the `SimpleReport Application` configuration
+1. Run the `Backend` configuration
 1. Run the `Frontend` configuration
 
 To start the application using Okta (required if you're testing any authentication or user management changes)
@@ -136,27 +152,3 @@ The GraphQL playground should load after replacing the default request url with
 ### Running locally with Okta
 
 You can run the app against the "Okta Preview" instance by running the backend with the `okta-local` Spring profile. Be sure to set the `OKTA_API_KEY` environment variable. You can generate an API token for yourself by logging into the Okta Preview [admin panel](https://hhs-prime-admin.oktapreview.com) and going into Security > API > Tokens.
-
-### Local Settings
-
-To edit Spring Boot settings for your local set up you must first create a `application-local.yaml`
-(note this file is git ignored):
-
-bash
-
-```
-touch backend/src/main/resources/application-local.yaml
-```
-
-Useful local settings
-
-- set CORS allowed-origins (this can be useful for testing the Okta integration)
-
-```
-simple-report:
-  cors:
-    allowed-origins:
-      - http://localhost:3000
-```
-
-To edit React settings, create `frontend/.env.local` (also git ignored).
