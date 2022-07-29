@@ -45,8 +45,8 @@ touch frontend/src/.env.local
 REACT_APP_BASE_URL=https://localhost.simplereport.gov
 REACT_APP_BACKEND_URL=https://localhost.simplereport.gov/api
 PUBLIC_URL=/app/
-REACT_APP_OKTA_ENABLED="true"
-REACT_APP_DISABLE_MAINTENANCE_BANNER="true"
+REACT_APP_OKTA_ENABLED=true
+REACT_APP_DISABLE_MAINTENANCE_BANNER=true
 ```
 
 9. You should now be able to run the app and access the app via `https://localhost.simplereport.gov`
