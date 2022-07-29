@@ -1,5 +1,6 @@
 # Local Development
 * [[Setup] Docker and docker compose development](https://github.com/CDCgov/prime-simplereport/wiki/Docker-and-docker-compose-development)
+* [[Setup] Running app via IntelliJ](https://github.com/CDCgov/prime-simplereport/wiki/Running-app-via-IntelliJ)
 * [[Setup] Running DB outside of Docker (optional)](https://github.com/CDCgov/prime-simplereport/wiki/Running-DB-outside-of-Docker)
 * [[Setup] Running nginx locally (optional)](https://github.com/CDCgov/prime-simplereport/wiki/Running-nginx-locally)
 * [[Setup] Running outside of docker](https://github.com/CDCgov/prime-simplereport/wiki/Running-outside-of-docker)
@@ -14,7 +15,6 @@
 * [[Spring Profile Management]]
 * [[Storybook and Chromatic]]
 * [[Twilio]]
-* [WIP: Local development setup (outside Docker & IntelliJ)](https://github.com/CDCgov/prime-simplereport/wiki/WIP:-Local-development-setup-(outside-Docker-&-IntelliJ))
 * [[User roles]]
 * [[Wiremock]] 
 
