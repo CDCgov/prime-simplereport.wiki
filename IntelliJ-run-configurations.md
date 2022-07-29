@@ -1,5 +1,5 @@
 ## Intro
-This page guides through running the app via IntelliJ run configurations.
+This page guides through setting up IntelliJ's run configurations to run the app via IntelliJ
 
 ## Prerequisites
 - complete all [setup steps](https://github.com/CDCgov/prime-simplereport/wiki/Running-outside-of-docker#setup) in [[Running outside of Docker]]
@@ -41,11 +41,7 @@ After opening the project,
   - Ask a developer for these values
 
 ### Without Okta
-
-- You should now be able to run both the frontend and backend from IntelliJ by selecting them and pressing the "green play triangle" (or on Mac `^R`)
-<img width="423" alt="Screen Shot 2022-05-09 at 12 17 06 PM" src="https://user-images.githubusercontent.com/20211771/167463431-6d72f1be-71f4-492d-a0a7-b18f49a69204.png">
-
-<img width="360" alt="Screen Shot 2022-05-09 at 12 17 17 PM" src="https://user-images.githubusercontent.com/20211771/167463454-2b0fbb27-654f-4f33-97a0-247703e962b6.png">
+- Ensure the "Backend" run configuration only has the "Active profiles:" set to `dev` (This should be the default)
 
 ### Prevent browser from opening when starting app (optional)
 - open the "npm" tab and click "Frontend" or "Frontend with Okta".
