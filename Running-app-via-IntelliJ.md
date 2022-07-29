@@ -5,32 +5,7 @@ This page guides through running the app via IntelliJ run configurations.
 - complete all [setup steps](https://github.com/CDCgov/prime-simplereport/wiki/Running-outside-of-docker#setup) in [[Running outside of Docker]]
 - install [IntelliJ IDEA](https://www.jetbrains.com/idea/download/#section=mac)
 
-## Local development setup
-### Backend
-1. Create a `application-local.yaml` file in the repo's `backend/src/main/resources` directory
-```
-touch backend/src/main/resources/application-local.yaml
-```
-TODO: figure out if OK to include application-local.yaml
-
-2. You should be able to start the backend locally from the `backend` directory by running:
-
-### Frontend
-1. Create a '.env.local` file in the repo's `frontend/src` directory
-```
-touch frontend/src/.env.local
-```
-
-2. Copy and save the content below into that newly created file:
-```
-REACT_APP_BASE_URL=https://localhost.simplereport.gov
-REACT_APP_BACKEND_URL=https://localhost.simplereport.gov/api
-PUBLIC_URL=/app/
-REACT_APP_OKTA_ENABLED="true"
-REACT_APP_DISABLE_MAINTENANCE_BANNER="true"
-```
-
-## IntelliJ IDEA setup
+## Setup
 ### Caveat
 - Make sure you didn't already open the repo in IntelliJ
 - If you mess up somewhere do  `sudo rm -rf .idea` in the project root to start from scratch
@@ -54,18 +29,24 @@ After opening the project,
 - To the left of the green hammer, you should click the dropdown and select "Edit Configurations..."
 <img width="1432" alt="Screen Shot 2022-05-09 at 12 06 54 PM" src="https://user-images.githubusercontent.com/20211771/167461319-899bb305-aa32-4d81-bfd5-b6cac470d465.png">
 
-- That should open a new window called "Run/Debug Configurations", open the "npm" tab and click "Frontend".
+- That should open a new window called "Run/Debug Configurations",
 
-- Set "Environment:" to `BROWSER=none` and click "Apply". Ignore the other options.
-<img width="1035" alt="Screen Shot 2022-05-06 at 3 57 50 PM" src="https://user-images.githubusercontent.com/20211771/167461901-d0f841b5-7ee0-4187-8e70-64f6ea469050.png">
-
-- Open the "Spring Boot" tab and click "Backend".
+### With Okta
+- Open the "Spring Boot" tab and click "Backend with Okta".
 
 - Set the following:
   - "Active profiles:" to `okta-local,local`
   - "Environment variables:" to the values in the repository's `.env` file as a comma separated list and without the double quotes (e.g. `SMARTY_AUTH_ID=123,SMARTY_AUTH_TOKEN=123,OKTA_API_KEY=123`)
 
+### Without Okta
+
 - You should now be able to run both the frontend and backend from IntelliJ by selecting them and pressing the "green play triangle" (or on Mac `^R`)
 <img width="423" alt="Screen Shot 2022-05-09 at 12 17 06 PM" src="https://user-images.githubusercontent.com/20211771/167463431-6d72f1be-71f4-492d-a0a7-b18f49a69204.png">
 
 <img width="360" alt="Screen Shot 2022-05-09 at 12 17 17 PM" src="https://user-images.githubusercontent.com/20211771/167463454-2b0fbb27-654f-4f33-97a0-247703e962b6.png">
+
+### Prevent browser from opening when starting app (optional)
+- open the "npm" tab and click "Frontend" or "Frontend with Okta".
+
+- Set "Environment:" to `BROWSER=none` and click "Apply". Ignore the other options.
+<img width="1035" alt="Screen Shot 2022-05-06 at 3 57 50 PM" src="https://user-images.githubusercontent.com/20211771/167461901-d0f841b5-7ee0-4187-8e70-64f6ea469050.png">
