@@ -6,4 +6,4 @@ These three environments are roughly the same, with small configuration changes 
 
 For all changes, please ensure the PR checklist is completed before sending out for review. If you're making UI changes, make sure to screenshot and get approval from a designer or product manager, in addition to engineers.
 
-We require two reviewers per changeset, and you cannot merge until all commits have been reviewed.
+We require two reviewers per changeset, and you cannot merge until all comments have been reviewed.
