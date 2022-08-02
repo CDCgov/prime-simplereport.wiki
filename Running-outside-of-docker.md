@@ -30,7 +30,7 @@ To install Java on Linux, install with [jabba](https://github.com/shyiko/jabba),
 ```sh
 curl -sL https://github.com/shyiko/jabba/raw/master/install.sh | bash && . ~/.jabba/jabba.sh
 jabba install adopt@1.11-0
-jabba use adopt@1.11
+jabba use adopt@1.11.0-11
 ```
 
 ### Local Settings
