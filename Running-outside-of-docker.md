@@ -10,7 +10,7 @@ There are three major components to the application:
 ## Setup
 
 1. Install Docker and docker-compose
-   - You can install docker hub directly: https://hub.docker.com/. This is the preferred solution and should come with docker-compose
+   - You can install docker hub directly from [the docker hub website](https://hub.docker.com/welcome#!). This is the preferred solution and should come with docker-compose
    - Alternatively, you can install docker and run it as a daemon: `brew install docker docker-compose`.
 1. Node version is version 14 in order for yarn to build packages correctly
 
