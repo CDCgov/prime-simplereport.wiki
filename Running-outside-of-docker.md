@@ -36,6 +36,8 @@ Note you can also install with jabba on Mac.
 [Install Node](https://nodejs.dev/learn/how-to-install-nodejs). Version 14 is required in order for yarn to build packages correctly
   - You may wish to use a node version manager such as [nvm](https://daily-dev-tips.com/posts/managing-multiple-node-versions-with-nvm/)
 
+You'll need yarn as well for package management. If you don't have it installed, run `brew install yarn`.
+
 #### Database
 
 Most of us use Docker, but you can also run it as a service separately. See [[Setup] Running DB outside of Docker (optional)](https://github.com/CDCgov/prime-simplereport/wiki/Running-DB-outside-of-Docker).
