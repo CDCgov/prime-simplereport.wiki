@@ -15,6 +15,7 @@ After opening the project,
 <img width="521" alt="Screen Shot 2022-05-06 at 3 38 48 PM" src="https://user-images.githubusercontent.com/20211771/167213935-13efb00f-5964-4b5d-927a-79621e39ef88.png">
 
 - Click "Load"
+- You may also see a popup up that asks you if you want to `yarn install`, feel free to do this now although it's not strictly necessary
 
 - Open the `backend/src/main/java/gov/cdc/usds/simplerepot/SimpleReportApplication.java` file in IntelliJ
 - You should see a banner near the top of the editor, saying "Module JDK is not defined", click "Setup SDK".
