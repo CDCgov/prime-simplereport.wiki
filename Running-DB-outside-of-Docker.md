@@ -17,7 +17,7 @@ POSTGRES_USER=$USER LIB_DIR="$(pwd)/backend/db-setup" POSTGRES_DB=postgres ./bac
 2. When running the backend, you will need to run it with the following environment variable:
 `SR_DB_PORT=<port_number>`
 
-The `<port_number>` should be whichever port your local DB is running on.
+The `<port_number>` should be whichever port your local DB is running on, usually `5432`.
 
 You can add it to IntelliJ backend run configuration's "Environment variables:" section when editing the backend configuration.
 
