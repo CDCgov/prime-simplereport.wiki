@@ -19,7 +19,10 @@ POSTGRES_USER=$USER LIB_DIR="$(pwd)/backend/db-setup" POSTGRES_DB=postgres ./bac
 
 The `<port_number>` should be whichever port your local DB is running on, usually `5432`.
 
-You can add it to IntelliJ backend run configuration's "Environment variables:" section when editing the backend configuration.
+You can add it to IntelliJ backend run configuration's "Environment variables:" section when editing the backend configuration:
+
+![Screen Shot 2022-08-03 at 4 04 19 PM](https://user-images.githubusercontent.com/89797785/182699416-f7952bb5-8582-4d21-8868-8c7c4a4f3f7c.png)
+
 
 ### Common Errors
 - When starting the backend, if you get an error saying something like the role "simple_report_no_phi" already exists or is already created, you may need to run the following:
