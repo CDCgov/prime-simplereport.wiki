@@ -14,7 +14,7 @@ After opening the project,
 - You should see the following alerts, appear in the lower right hand corner.
 <img width="521" alt="Screen Shot 2022-05-06 at 3 38 48 PM" src="https://user-images.githubusercontent.com/20211771/167213935-13efb00f-5964-4b5d-927a-79621e39ef88.png">
 
-- TODO: Click "Load" or "backend"?
+- Click "Load"
 
 - Open the `backend/src/main/java/gov/cdc/usds/simplerepot/SimpleReportApplication.java` file in IntelliJ
 - You should see a banner near the top of the editor, saying "Module JDK is not defined", click "Setup SDK".
