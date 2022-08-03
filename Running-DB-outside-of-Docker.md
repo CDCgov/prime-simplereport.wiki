@@ -2,7 +2,11 @@
 This page guides through setting up your local database to run outside of Docker. This is entirely optional.
 
 ## Prerequisites
-- install postgreSQL ([Homebrew](https://formulae.brew.sh/formula/postgresql))
+
+Install postgreSQL. There are several ways to do this:
+- ([Homebrew](https://formulae.brew.sh/formula/postgresql))
+- (Postgres.app)[https://postgresapp.com/] (probably the simplest)
+- (enterprisedb)[https://www.enterprisedb.com/downloads/postgres-postgresql-downloads]
 
 ## Setup
 1. In the project root, run the following to create the local database and metabase, run:
