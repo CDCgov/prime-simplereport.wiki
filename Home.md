@@ -4,7 +4,10 @@ We welcome contributions to this wiki. All team members are encouraged to write 
 
 ## Recent Edits
 
-8/3/2022: Updated [Running outside Docker](https://github.com/CDCgov/prime-simplereport/wiki/Running-outside-of-docker), [[IntelliJ run configurations]], and [[Running DB outside of Docker]]
+8/3/2022: Updated:
+- [Running outside Docker](https://github.com/CDCgov/prime-simplereport/wiki/Running-outside-of-docker)
+- [[IntelliJ run configurations]]
+- [[Running DB outside of Docker]]
 
 7/29/22: Renamed page to [[IntelliJ run configurations]]
 
