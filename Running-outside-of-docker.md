@@ -9,14 +9,11 @@ There are three major components to the application:
 
 ## Setup
 
-1. Install Docker and docker-compose
-   - You can install docker hub directly from [the docker hub website](https://hub.docker.com/welcome#!). This is the preferred solution and should come with docker-compose
-   - Alternatively, you can install docker and run it as a daemon: `brew install docker docker-compose`.
-1. Node version is version 14 in order for yarn to build packages correctly
-
 ### Install Dependencies
 
-To run locally, you need a JDK and some way of running PostgreSQL (most of us use Docker, but you can also run it as a service separately.) 
+To run locally, you need a JDK, Node, and some way of running PostgreSQL.
+
+#### Java
 
 To install Java on a Mac:
 ```sh
@@ -32,6 +29,20 @@ curl -sL https://github.com/shyiko/jabba/raw/master/install.sh | bash && . ~/.ja
 jabba install adopt@1.11-0
 jabba use adopt@1.11-0
 ```
+Note you can also install with jabba on Mac.
+
+#### Node
+
+[Install Node](https://nodejs.dev/learn/how-to-install-nodejs). Version 14 is required in order for yarn to build packages correctly
+  - You may wish to use a node version manager such as [nvm](https://daily-dev-tips.com/posts/managing-multiple-node-versions-with-nvm/)
+
+#### Database
+
+Most of us use Docker, but you can also run it as a service separately. See [[Setup] Running DB outside of Docker (optional)](https://github.com/CDCgov/prime-simplereport/wiki/Running-DB-outside-of-Docker).
+
+1. Install Docker and docker-compose (if you plan to run the database in Docker)
+   - You can install docker hub directly from [the docker hub website](https://hub.docker.com/welcome#!). This is the preferred solution and should come with docker-compose
+   - Alternatively, you can install docker and run it as a daemon: `brew install docker docker-compose`.
 
 ### Local Settings
 **Backend**
@@ -119,6 +130,8 @@ To start the application using Okta (required if you're testing any authenticati
 1. Run the `db up` configuration
 1. Run the `Backend Okta` config. You'll also need to update the OKTA_API_KEY on the backend configuration with a real key. Reach out to one of the other developers for the secret. 
 1. Run the `Frontend with Okta` config
+
+Note that if you choose to run the database outside docker, you don't need to run the `db up` configuration. See [[Setup] Running DB outside of Docker (optional)](https://github.com/CDCgov/prime-simplereport/wiki/Running-DB-outside-of-Docker).
 
 ## Run outside IntelliJ
 
