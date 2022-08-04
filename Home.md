@@ -4,6 +4,9 @@ We welcome contributions to this wiki. All team members are encouraged to write 
 
 ## Recent Edits
 
+8/4/2022: Updated:
+- [[Database anonymization]]
+
 8/3/2022: Updated:
 - [Running outside Docker](https://github.com/CDCgov/prime-simplereport/wiki/Running-outside-of-docker)
 - [[IntelliJ run configurations]]
