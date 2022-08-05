@@ -31,6 +31,7 @@ Navigate to the [Github Actions Tab](https://github.com/CDCgov/prime-simplerepor
 3. Select the branch you want to deploy. In this case we are deploying the latest commit on `main`
 4. Click the green "Run workflow" button.
 5. After the workflow is completed you can verify the changes are live by Checking the deployed commit hash. This is done my going to `/app/static/commit.txt` and `/api/actuator/info`
+6. Visit the environment url to see your changes: `https://{environment}.simplereport.gov/`
 
 ## Deployment Issues
 
