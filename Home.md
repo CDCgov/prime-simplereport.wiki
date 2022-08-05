@@ -4,6 +4,10 @@ We welcome contributions to this wiki. All team members are encouraged to write 
 
 ## Recent Edits
 
+8/5/2022: Updated:
+- [[Deploy]]
+- Table of Contents
+
 8/4/2022: Updated:
 - [[Database anonymization]]
 
