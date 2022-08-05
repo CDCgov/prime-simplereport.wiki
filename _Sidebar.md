@@ -1,4 +1,5 @@
 # Local Development
+* [Getting Started](https://github.com/CDCgov/prime-simplereport/wiki/Getting-Started)
 * [[Setup] Docker and docker compose development](https://github.com/CDCgov/prime-simplereport/wiki/Docker-and-docker-compose-development)
 * [[Setup] IntelliJ run configurations](https://github.com/CDCgov/prime-simplereport/wiki/IntelliJ-run-configurations)
 * [[Setup] Running DB outside of Docker (optional)](https://github.com/CDCgov/prime-simplereport/wiki/Running-DB-outside-of-Docker)
