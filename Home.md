@@ -4,6 +4,11 @@ We welcome contributions to this wiki. All team members are encouraged to write 
 
 ## Recent Edits
 
+8/9/2022: Updated:
+- [[Okta]]
+- [[Running tests]] to include a section for smoke testing
+- [[Cloud Environments]]
+
 8/5/2022: Updated:
 - [[Deploy]]
 - Table of Contents
