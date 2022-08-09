@@ -33,3 +33,7 @@ To compose Locust with the rest of the development stack, run `yarn locust` inst
 To access the Locust user interface, navigate to `http://localhost:8089/`. Load tests will not kick off automatically; they must be manually invoked.
 
 Tests can be configured by modifying `backend/locust/locustfile.py`.
+
+## Smoke tests
+
+You may wish to conduct manual tests in a deployed lower environment. See [[Cloud Environments]] for more information on deploying to our lower environments. To set up your Okta permissions for testing, see [[Okta]].
