@@ -4,7 +4,7 @@ We use Okta for identity management, both in production and lower test environme
 
 To set up your Okta account for testing in a lower deployed environment, you will need to follow a few steps in [Okta preview](https://hhs-prime-admin.oktapreview.com), where we manage Okta groups for deployed applications in lower environments.
 
-First, Create an account in [Okta preview](https://hhs-prime-admin.oktapreview.com). Ask a team member to add you to the Okta group SR-{ENV}-ADMINS once you have an account.
+First, Create an account in [Okta preview](https://hhs-prime-admin.oktapreview.com). Ask a team member to add you to the Okta group `SR-{ENV}-ADMINS` once you have an account.
 
 Next, (once you've [deployed to an environment](https://github.com/CDCgov/prime-simplereport/wiki/Cloud-Environments)) you'll want to set yourself up within the application:
 1. Go to `{env}.[simplereport.gov/app/sign-up`, for instance `test.simplereport.gov/app/sign-up`
