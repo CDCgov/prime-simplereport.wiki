@@ -96,6 +96,16 @@ simple-report:
       - http://localhost:3000
 ```
 
+- set default [user roles](https://github.com/CDCgov/prime-simplereport/wiki/User-roles) (useful for running e2e tests locally but not necessary to run the app)
+```
+simple-report:
+  demo-users:
+    default-user:
+      authorization:
+        granted-roles: ADMIN
+    site-admin-emails: bob@example.com
+```
+
 ### Frontend
 To edit React settings, create `frontend/.env.local` (also git ignored)
 1. Create a `.env.local` file in the repo's `frontend/src` directory
