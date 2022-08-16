@@ -5,6 +5,7 @@ Are you on-call? Lucky you! Here are some common alerts, and how to respond to t
 ## Table of Contents
 * [10+ DB queries with durations over 1.25s in the past 5 minutes](#10-db-queries-with-durations-over-125s-in-the-past-5-minutes)
 * [Prod alert when an ExperianAuthException is seen](#prod-alert-when-an-experianauthexception-is-seen)
+* [Prod HTTP Server 5xx Errors >= 10](##prod-http-server-5xx-errors--10)
 * [QueueBatchedReportStreamUploader failed to successfully complete](#queuebatchedreportstreamuploader-failed-to-successfully-complete)
 * [QueueBatchedReportStreamUploader is not triggering on schedule](#queuebatchedreportstreamuploader-is-not-triggering-on-schedule)
 * [Twilio Alert](#twilio-alert)
@@ -15,10 +16,13 @@ Are you on-call? Lucky you! Here are some common alerts, and how to respond to t
 
 ## 10+ DB queries with durations over 1.25s in the past 5 minutes
 **WIP**
+
 **What Went Wrong?**
+
 A number of known issues can cause slow DB query responses. If there isn't an issue opened for the slow DB query please feel free to open a new issue.
 
 **What Should You Do?**
+
 These alerts usually resolve themselves, however, it is recommended to check the following:
 
 
@@ -39,6 +43,13 @@ More context on how we use Experian to verify identity can be found [here](https
 - Query requests in Azure to see if this is a one-off and we've since had successful requests to `/identity-verification/get-questions` or `/identity-verification/submit-answers` endpoints or if all requests are failing.
 - This alert can be triggered if Experian doesn't recognize our credentials, which has happened in the past when they expired the application password without notifying us. If this appears to be the cause, first verify that we haven't made any changes to our credentials or the `LiveExperianService` code. If not, the resolution is to contact Experian for help.
 
+
+***
+
+
+## Prod HTTP Server 5xx Errors >= 10
+
+**WIP**
 
 ***
 
