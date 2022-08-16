@@ -3,6 +3,7 @@ SimpleReport is actively monitored by Azure's Application Insights. In the event
 Are you on-call? Lucky you! Here are some common alerts, and how to respond to them.
 
 ## Table of Contents
+* [10+ DB queries with durations over 1.25s in the past 5 minutes](#10-db-queries-with-durations-over-125s-in-the-past-5-minutes)
 * [Prod alert when an ExperianAuthException is seen](#prod-alert-when-an-experianauthexception-is-seen)
 * [QueueBatchedReportStreamUploader failed to successfully complete](#queuebatchedreportstreamuploader-failed-to-successfully-complete)
 * [QueueBatchedReportStreamUploader is not triggering on schedule](#queuebatchedreportstreamuploader-is-not-triggering-on-schedule)
@@ -13,12 +14,13 @@ Are you on-call? Lucky you! Here are some common alerts, and how to respond to t
 
 
 ## 10+ DB queries with durations over 1.25s in the past 5 minutes
-[WIP]
+**WIP**
 **What Went Wrong?**
 A number of known issues can cause slow DB query responses. If there isn't an issue opened for the slow DB query please feel free to open a new issue.
 
 **What Should You Do?**
 These alerts usually resolve themselves, however, it is recommended to check the following:
+
 
 ***
 
