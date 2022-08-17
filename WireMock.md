@@ -12,7 +12,7 @@ In the UI, you may create the new [stubs](https://wiremock.org/studio/docs/stubb
 Once complete with modifying the stubs, you can [export](https://wiremock.org/studio/docs/import-export/wiremock/) the stubs using wiremock studio and just simply place it back in the correct `mapping` folder. 
 
 #### Modifying existing stubs
-In order to modify existing stubs, you will have to [export](https://wiremock.org/studio/docs/import-export/wiremock/) the existing stubs from wiremock standalone. 
+In order to modify existing stubs with wiremock studio, you will have to [export](https://wiremock.org/studio/docs/import-export/wiremock/) the existing stubs from wiremock standalone. 
 ```
 cd frontend/
 ./cypress/support/wiremock/download-wiremock.sh
