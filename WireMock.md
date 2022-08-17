@@ -151,7 +151,7 @@ The reason for the nonsense with creating/activating/deleting a user on every ru
 ## Troubleshooting Wiremock
 When using wiremock, the response will usually be given with what wiremock is attempting to match
 ![image](https://user-images.githubusercontent.com/10108172/185184718-c319813b-0c9e-4a7f-adef-9b2e8fe64e9d.png)
-When the Cypress tests are running, you may not be able to see the wiremock logs because Cypress will restart wiremock each time. In order to see those logs, you must update [frontend/cypress/plugins/index.js](https://github.com/CDCgov/prime-simplereport/blob/9232098915c89b4c6dea4aec729dab28fbb3eea6/frontend/cypress/plugins/index.js#L64)
+When the Cypress tests are running, you may not be able to see the wiremock logs because Cypress will restart wiremock each time. In order to see those logs, you must capture the output in the startWireMock method in [frontend/cypress/plugins/index.js](https://github.com/CDCgov/prime-simplereport/blob/9232098915c89b4c6dea4aec729dab28fbb3eea6/frontend/cypress/plugins/index.js#L64)
 
 ```javascript
 let scriptOutput = "";
