@@ -4,13 +4,16 @@ We use Okta for identity management, both in production and lower test environme
 
 To set up your Okta account for testing in a lower deployed environment, you will need to follow a few steps in [Okta preview](https://hhs-prime-admin.oktapreview.com), where we manage Okta groups for deployed applications in lower environments.
 
-First, Create an account in [Okta preview](https://hhs-prime-admin.oktapreview.com). Ask a team member to add you to the Okta group `SR-{ENV}-ADMINS` once you have an account.
+First, ask a team member to invite you to the Okta Preview group (they can do so by inviting you to an organization through the SimpleReport UI.) Once you've received the welcome email and activated your account, ask someone to add you to the following Okta groups:
+- `PRIME Team Members`
+- `SimpleReport Engineering`
+- `SR-{ENV}-ADMINS`
 
 Next, (once you've [deployed to an environment](https://github.com/CDCgov/prime-simplereport/wiki/Cloud-Environments)) you'll want to set yourself up within the application:
 1. Go to `{env}.[simplereport.gov/app/sign-up`, for instance `test.simplereport.gov/app/sign-up`
 1. Select “my org is new to SimpleReport”
 1. Fill out the organization information (note that you will need to use a dummy email address, you’ll get an error if you try to register with an email already in the Okta system) and submit
-1. It’ll take you to a “personal details” form, which you don’t want to fill out - this is for the Experian automated ID verification flow, which is disabled and/or uses a dummy database for almost all environments
+1. It’ll take you to a “personal details” form, which you don’t want to fill out - this is for the Experian automated ID verification flow, which is disabled and/or uses a dummy database for almost all lower environments
 1. Go back to plain `{env}.simplereport.gov/app`, and you should see the superadmin view if you’re part of the Okta group `SR-{ENV}-ADMINS` (you may need to log out/in for the changes to take effect) 
   ![Screen Shot 2022-08-09 at 9 49 46 AM](https://user-images.githubusercontent.com/89797785/183666447-2631fd18-888f-4338-9314-50f2e4bdd184.png)
    - If you don't see this view, ask a team member to add you to the Okta group `SR-{ENV}-ADMINS`
