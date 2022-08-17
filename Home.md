@@ -4,6 +4,9 @@ We welcome contributions to this wiki. All team members are encouraged to write 
 
 ## Recent Edits
 
+8/17/2022: Updated:
+- [[WireMock]] - Add information about Wiremock Studio
+
 8/9/2022: Updated:
 - [[Okta]]
 - [[Running tests]] to include a section for smoke testing
