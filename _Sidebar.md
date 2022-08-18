@@ -7,6 +7,7 @@
 * [[Setup] Running outside of docker](https://github.com/CDCgov/prime-simplereport/wiki/Running-outside-of-docker)
 * [Accessing patient experience on local dev](https://github.com/CDCgov/prime-simplereport/wiki/Patient-Experience-access)
 * [[API Testing with Insomnia]]
+* [[Cypress]]
 * [[Database maintenance]]
 * [[Database anonymization]]
 * [[MailHog]]
