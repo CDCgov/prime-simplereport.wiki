@@ -5,6 +5,9 @@ We welcome contributions to this wiki. All team members are encouraged to write 
 ## Recent Edits
 
 8/17/2022: Updated:
+- [[Sonar]] - Added a sonar page with a note about access and how to get a sonar token
+
+8/17/2022: Updated:
 - [[WireMock]] - Add information about Wiremock Studio
 
 8/9/2022: Updated:
