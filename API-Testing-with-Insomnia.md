@@ -18,7 +18,11 @@ This page explains how to make requests to the GraphQL API using Insomnia
 5. Add a new header called `Content-Type` with a corresponding value of `application/json`
 6. Add another new header called `Authorization` with a corresponding value of `Bearer ${access_token}` (follow [these steps](https://github.com/CDCgov/prime-simplereport/wiki/_new#get-access_token-from-browser-local-storage) to get the `${access_token}` value)
 7. Click on the "GraphQL" tab
-8. Paste the following query and ensure you get a 200 response:
+8. Ensure it is a "POST" request
+
+<img width="598" alt="Screen Shot 2022-08-18 at 6 34 20 PM" src="https://user-images.githubusercontent.com/20211771/185512966-79a2323d-6e50-4134-a70a-915069f11089.png">
+
+9. Paste the following query and ensure you get a 200 response:
 ```
 query {
 	whoami {
@@ -26,10 +30,10 @@ query {
 	}
 }
 ```
-9. You are ready to make requests to the GraphQL API!
+10. You are ready to make requests to the GraphQL API!
 
 ### Get `access_token` from browser local storage
-
+- **NOTE**: You'll need to update the Bearer token periodically, as SimpleReport re-generates access tokens regularly for security purposes.
 - Load the simplereport app in a web broswer
    - The following will be instructions for a Chrome browser but other browsers should be similar
 
