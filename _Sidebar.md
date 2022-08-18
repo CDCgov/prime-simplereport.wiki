@@ -14,6 +14,7 @@
 * [[PR Conventions]]
 * [[Running tests]]
 * [[SimpleReport Style Guide]]
+* [[Sonar]]
 * [[Spring Profile Management]]
 * [[Storybook and Chromatic]]
 * [[Twilio]]
