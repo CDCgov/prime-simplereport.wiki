@@ -4,7 +4,7 @@ We welcome contributions to this wiki. All team members are encouraged to write 
 
 ## Recent Edits
 
-8/18/2022: Updated:
+8/18/2022: Added:
 - [[Cypress]] - Added a Cypress page
 - [[Sonar]] - Added a sonar page with a note about access and how to get a sonar token
 
@@ -20,7 +20,7 @@ We welcome contributions to this wiki. All team members are encouraged to write 
 - [[Deploy]]
 - Table of Contents
 
-8/4/2022: Updated:
+8/4/2022: Added:
 - [[Database anonymization]]
 
 8/3/2022: Updated:
