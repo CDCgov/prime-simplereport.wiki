@@ -1,5 +1,5 @@
 ## Intro
-This page explains how to make requests to the GraphQL API locally using Insomnia
+This page explains how to make requests to the GraphQL API using Insomnia
 
 ## Prerequisites
 - Install [Insomnia](https://insomnia.rest/download)
@@ -13,6 +13,7 @@ This page explains how to make requests to the GraphQL API locally using Insomni
 3. Update the endpoint to be whatever your backend url is + `/graphql`
   - e.g. if running the backend on `http://localhost:8080` it would be `http://localhost:8080/graphql`
   - if running the backend on `https://localhost.simplereport.gov/api` it would be `https://localhost.simplereport.gov/api/graphql`
+  - if trying to make GraphQL request against production it would be `https://www.simplereport.gov/api/graphql`
 4. Click the "Header" tab
 5. Add a new header called `Content-Type` with a corresponding value of `application/json`
 6. Add another new header called `Authorization` with a corresponding value of `Bearer ${access_token}` (follow [these steps](https://github.com/CDCgov/prime-simplereport/wiki/_new#get-access_token-from-browser-local-storage) to get the `${access_token}` value)
