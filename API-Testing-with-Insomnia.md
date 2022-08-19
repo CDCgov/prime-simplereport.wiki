@@ -62,7 +62,13 @@ query {
 You may want to create "Environment Overrides" for your collection of requests so you do not have to manually update the bearer token on each request. To do so, do the following:
 1. Right click your collection of requests in the sidebar and that should open a dropdown
 2. Click "Environment"
+
+<img width="238" alt="Screen Shot 2022-08-18 at 6 56 49 PM" src="https://user-images.githubusercontent.com/20211771/185515170-22d1b43c-b0f0-401f-b185-f2e417064a05.png">
+
 3. That should open up a pop up called "Environment Overrides (JSON Format)"
+
+<img width="779" alt="Screen Shot 2022-08-18 at 7 01 26 PM" src="https://user-images.githubusercontent.com/20211771/185515254-4b77364b-32a1-4e78-bb60-1f9a6e8a794a.png">
+
 4. Here you can add any variables, for example
 ```
 {
