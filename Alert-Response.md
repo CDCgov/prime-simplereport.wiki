@@ -2,8 +2,11 @@ SimpleReport is actively monitored by Azure's Application Insights. In the event
 
 Are you on-call? Lucky you! Here are some common alerts, and how to respond to them.
 
+Don't forget the on-call engineer also needs to address any support requests during their shift. Here's more information on how to [get setup](https://github.com/cdcent/simplereport_docs/wiki/Support-requests-onboarding) and [address support requests](https://github.com/cdcent/simplereport_docs/wiki/Support-requests).
+
 ## Table of Contents
 * [10+ DB queries with durations over 1.25s in the past 5 minutes](#10-db-queries-with-durations-over-125s-in-the-past-5-minutes)
+* [GraphQL query validation failures](#graphql-query-validation-failures)
 * [Prod alert when an ExperianAuthException is seen](#prod-alert-when-an-experianauthexception-is-seen)
 * [Prod HTTP Server 5xx Errors >= 10](##prod-http-server-5xx-errors--10)
 * [QueueBatchedReportStreamUploader failed to successfully complete](#queuebatchedreportstreamuploader-failed-to-successfully-complete)
@@ -25,6 +28,17 @@ A number of known issues can cause slow DB query responses. If there isn't an is
 
 These alerts usually resolve themselves, however, it is recommended to check the following:
 
+
+***
+
+## GraphQL query validation failures
+**What Went Wrong?**
+
+This most often occurs in a "SimpleReport - Non-Prod" environment as a result of a SimpleReport engineer testing on one of the lower environments
+
+**What Should You Do?**
+
+If this is occurring on a lower environment, it does not need the urgency of other production-related pages. However, please make sure to check the logs (follow the second link in the page that starts with `https://portal.azure.com` to explore the logs) for anything noteworthy. It will also be good to check-in with the engineer who is testing on the lower environment to confirm they are in fact testing a change/feature/etc.
 
 ***
 
