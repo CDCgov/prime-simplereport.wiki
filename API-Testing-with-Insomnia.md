@@ -52,3 +52,24 @@ query {
 
   - Click "Local Storage" and click the url where the frontend is running
   - Get the value of the key called `access_token`
+
+## Common Issues
+- If you see any errors saying there were issues loading the schema or something of that nature, try clicking the small `"schema" with a wrench button` and then click "Refresh Schema"
+<img width="608" alt="Screen Shot 2022-08-18 at 4 17 56 PM" src="https://user-images.githubusercontent.com/20211771/185514514-80f039b3-6b83-4754-862f-70e17d37fa7e.png">
+
+## Tips
+### Environment Overrides
+You may want to create "Environment Overrides" for your collection of requests so you do not have to manually update the bearer token on each request. To do so, do the following:
+1. Right click your collection of requests in the sidebar and that should open a dropdown
+2. Click "Environment"
+3. That should open up a pop up called "Environment Overrides (JSON Format)"
+4. Here you can add any variables, for example
+```
+{
+  "bearer": "[YOUR_TOKEN_HERE]"
+}
+```
+5. Now you can use the variable in your requests.
+<img width="595" alt="Screen Shot 2022-08-18 at 6 59 35 PM" src="https://user-images.githubusercontent.com/20211771/185514924-579ff42f-fe41-4ce4-b21a-bda986591fe4.png">
+
+
