@@ -8,7 +8,7 @@ Don't forget the on-call engineer also needs to address any support requests dur
 * [10+ DB queries with durations over 1.25s in the past 5 minutes](#10-db-queries-with-durations-over-125s-in-the-past-5-minutes)
 * [GraphQL query validation failures](#graphql-query-validation-failures)
 * [Prod alert when an ExperianAuthException is seen](#prod-alert-when-an-experianauthexception-is-seen)
-* [Prod HTTP Server 5xx Errors >= 10](##prod-http-server-5xx-errors--10)
+* [Prod HTTP Server 5xx Errors >= 10](#prod-http-server-5xx-errors--10)
 * [QueueBatchedReportStreamUploader failed to successfully complete](#queuebatchedreportstreamuploader-failed-to-successfully-complete)
 * [QueueBatchedReportStreamUploader is not triggering on schedule](#queuebatchedreportstreamuploader-is-not-triggering-on-schedule)
 * [Twilio Alert](#twilio-alert)
@@ -27,7 +27,8 @@ A number of known issues can cause slow DB query responses. If there isn't an is
 **What Should You Do?**
 
 These alerts usually resolve themselves, however, it is recommended to check the following:
-
+- check the logs (follow the second link in the pager duty alert that starts with `https://portal.azure.com` to explore the logs) to see if this is continuing
+- check application insights
 
 ***
 
@@ -38,7 +39,9 @@ This most often occurs in a "SimpleReport - Non-Prod" environment as a result of
 
 **What Should You Do?**
 
-If this is occurring on a lower environment, it does not need the urgency of other production-related pages. However, please make sure to check the logs (follow the second link in the page that starts with `https://portal.azure.com` to explore the logs) for anything noteworthy. It will also be good to check-in with the engineer who is testing on the lower environment to confirm they are in fact testing a change/feature/etc.
+If this is occurring on a lower environment, it does not need the urgency of other production-related pages. However, please make sure to
+- check the logs (follow the second link in the pager duty alert that starts with `https://portal.azure.com` to explore the logs) for anything noteworthy
+- check-in with the engineer who is testing on the lower environment to confirm they are in fact testing a change/feature/etc
 
 ***
 
