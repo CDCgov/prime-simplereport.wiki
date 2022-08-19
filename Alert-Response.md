@@ -18,8 +18,6 @@ Don't forget the on-call engineer also needs to address any support requests dur
 
 
 ## 10+ DB queries with durations over 1.25s in the past 5 minutes
-**WIP**
-
 **What Went Wrong?**
 
 A number of known issues can cause slow DB query responses. If there isn't an issue opened for the slow DB query please feel free to open a new issue.
@@ -28,7 +26,8 @@ A number of known issues can cause slow DB query responses. If there isn't an is
 
 These alerts usually resolve themselves, however, it is recommended to check the following:
 - check the logs (follow the second link in the pager duty alert that starts with `https://portal.azure.com` to explore the logs) to see if this is continuing
-- check application insights
+- check application insights (e.g. for prod `prime-simple-report-prod-insights`) and click the "Overview" tab to explore the graphs for server response time, etc...
+
 
 ***
 
@@ -65,8 +64,19 @@ More context on how we use Experian to verify identity can be found [here](https
 
 
 ## Prod HTTP Server 5xx Errors >= 10
+WIP
+**What Went Wrong?**
 
-**WIP**
+There are several reasons 500 errors can be thrown.
+
+**What Should You Do?**
+
+It is recommended to check the following:
+- check the logs (follow the second link in the pager duty alert that starts with `https://portal.azure.com` to explore the logs) to see if this is continuing
+- check application insights (e.g. for prod `prime-simple-report-prod-insights`)
+  - click the "Overview" tab to explore the graphs for failed requests, etc...
+  - click the "Failures" tab to explore the 500 failures and it may be helpful to get the call stack of the errors
+
 
 ***
 
