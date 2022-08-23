@@ -23,7 +23,7 @@ Running a single test with a full stacktrace can be accomplished by supping the 
 ```
 
 ## E2E tests
-To learn how to run E2E tests locally, see this wiki page: [[E2E tests]].
+To learn how to run E2E tests locally, see this wiki page: [E2E tests](https://github.com/CDCgov/prime-simplereport/wiki/Cypress).
 
 ## Load Tests
 SimpleReport leverages Locust for running its load tests. Currently, Locust starts as part of the local development build, and spawns three separate worker containers for inundating the system.
