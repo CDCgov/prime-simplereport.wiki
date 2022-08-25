@@ -1,4 +1,4 @@
-Starting in [INSERT DATE HERE LATER], SimpleReport took over the CSV uploader feature that previously was handled by ReportStream. As of this writing on 8/23/22, the feature is still being developed. Below are the steps to get access to the feature in local dev.
+Starting in 3/30/22, SimpleReport took over the CSV uploader feature that previously was handled by ReportStream. As of this writing on 8/23/22, the feature is still being developed. Below are the steps to get access to the feature in local dev.
 
 The CSV Uploader feature is made available to all users who have access to the TEST_RESULT_UPLOAD_USER role as defined in `OrganizationRole.java`. In live environments, this is handled through Okta and therefore can be simulated locally by adding this role to your Spring profile config.
 
