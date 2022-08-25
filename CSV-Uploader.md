@@ -1,6 +1,6 @@
 Starting in 3/30/22, SimpleReport took over the CSV uploader feature that previously was handled by ReportStream. As of this writing on 8/23/22, the feature is still being developed. Below are the steps to get access to the feature in local dev.
 
-The CSV Uploader feature is made available to all users who have access to the TEST_RESULT_UPLOAD_USER role as defined in `OrganizationRole.java`. In live environments, this is handled through Okta and therefore can be simulated locally by adding this role to your Spring profile config.
+The CSV Uploader feature is made available to all users who have access to the `TEST_RESULT_UPLOAD_USER` role as defined in `OrganizationRole.java`. In live environments, this is handled through Okta and therefore can be simulated locally by adding this role to your Spring profile config.
 
 1. Follow the instructions outlined [here](https://github.com/CDCgov/prime-simplereport/wiki/User-roles) to create an `application-local.yaml` file if one does not exist already. If it does, add `TEST_RESULT_UPLOAD_USER` to the `granted-roles` configuration. Multiple roles can be added together separated by commas if you wish to combine this role with other existing ones.
 1. Add a seperate block in your yaml file with the following properties. Reach out to another engineer for the secret values 
