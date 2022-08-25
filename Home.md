@@ -4,6 +4,10 @@ We welcome contributions to this wiki. All team members are encouraged to write 
 
 ## Recent Edits
 
+8/25/2022: Updated:
+- [[Okta]] for local development
+- Added link to Okta in [[Running outside of docker]]
+
 8/18/2022: Added:
 - [[Cypress]] - Added a Cypress page
 - [[Sonar]] - Added a sonar page with a note about access and how to get a sonar token
