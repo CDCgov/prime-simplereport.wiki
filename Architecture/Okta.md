@@ -23,10 +23,21 @@ Next, (once you've [deployed to an environment](https://github.com/CDCgov/prime-
 1. Add yourself to the `ADMIN` and `NO_ACCESS` groups for that organization
 1. Go back to the environment and you should see the facility creation page this time! Which means you’ve successfully created the org, you’re in it, and now need to add a facility for it. (You may need to log in/out for the changes to take effect). Voila!
 
+Note that it's advisable to do these separate tasks for your "real" and "dummy" user accounts in separate incognito browser windows.
+
+## Setting up Okta for Local Development
+
+You may wish to run the app locally with Okta enabled. To do so, be sure to follow [setup instructions](https://github.com/CDCgov/prime-simplereport/wiki/Running-outside-of-docker#running-locally-with-okta) first to run the app.
+
+Once you've completed setup, you can log in with your Okta credentials. At this point, you will need to follow the same steps for Setting up Okta for Testing in Lower Environments, see above.
+- Make sure you have an account set up in Okta Preview
+- Follow the steps outlined above to create a new organization, including creating an account with a dummy email address
+- In Okta Preview, assign yourself to the appropriate groups
+
 ## Setting up Okta for Prod
 
 Create an account in ["Real" Okta](https://hhs-prime.okta.com/app), and ask a team member to set you up with the necessary groups.
 
 ## More Info
 
-For more details on Okta and how we manage settings in the Okta UI, see more documentation in our [docs repo wiki](https://github.com/usds/prime-simplereport-docs/wiki/Okta-%5Bdraft%5D).
+For more details on Okta and how we manage settings in the Okta UI, see more documentation in our [docs repo wiki](https://github.com/cdcent/simplereport_docs/wiki/Okta-%5Bdraft%5D).
