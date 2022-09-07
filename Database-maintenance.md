@@ -53,6 +53,22 @@ $ ./gradlew liquibaseUpdateToTag -PliquibaseCommandValue=${TAG}
 If you are required to roll back a non-local database, you may generate the required SQL to execute elsewhere. Use `liquibaseRollbackToDateSQL` or `liquibaseRollbackCountSQL` in the manner described above to write the rollback SQL to stdout.
 
 ## Local database manipulation
+
+### Using Intellij
+Using the database tool in intellij, you can view and modify entries in your database. The database tool window can be opened by clicking by clicking `Database` on the right panel of intellij or by going to `View > Tool Window > Database`
+
+![image](https://user-images.githubusercontent.com/10108172/188950153-816ae805-cce5-4b71-9b26-b26964c6600c.png)
+
+To add your database, go to `+ > Data Source > Postgres`. Set the jdbc url to `jdbc:postgresql://localhost:5432/simple_report` and password to `api123`. In the schema tab ensure the correct schema is selected. Typically you can just set the Schema Pattern to `simple_report:simple_report`. The connection may now be tested and if valid, you may apply the configuration.
+
+To access the data you may go to `simple_report@localhost > simple_report > tables` and double click the table you wish to view.
+To access data via query you can open the query console and run any query. For example, to get all test_events you can use this query `select * from simple_report.test_event;`
+
+![image](https://user-images.githubusercontent.com/10108172/188951230-855bc75f-400a-4f1d-b12a-034e6e12a0d2.png)
+
+
+
+### Using other tools
 To view tables/entries in your local database, team members currently use [Postico](https://eggerapps.at/postico/) and [DataGrip](https://www.jetbrains.com/datagrip/). We recommend you use something similar to view/work with your local data.
 
 To connect to the Postgres server, use the following credentials
