@@ -4,6 +4,10 @@ We welcome contributions to this wiki. All team members are encouraged to write 
 
 ## Recent Edits
 
+9/08/2022: Updated:
+- Reorganized [[Architectural Decision Records]] layout
+- Added a section on Device Addition Automation and Standardization in the [[Architectural Decision Records]]
+
 8/25/2022: Added 
 - [[CSV Uploader]] for local dev
 
