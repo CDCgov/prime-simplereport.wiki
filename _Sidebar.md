@@ -12,7 +12,6 @@
 * [[Database anonymization]]
 * [[MailHog]]
 * [[Non-deterministic test tracker]]
-* [[PR Conventions]]
 * [[Running tests]]
 * [[SimpleReport Style Guide]]
 * [[Sonar]]
