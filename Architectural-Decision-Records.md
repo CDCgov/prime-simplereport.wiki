@@ -82,7 +82,7 @@ The multiplex implementation has enabled SimpleReport to begin accepting Flu A a
 
 **Date:** 09/2022
 
-**Status:** Pending
+**Status:** Approved
 
 Additional discussion available [here](https://docs.google.com/document/d/1QPFTfrJ8wA04fexNzHf-x1bqOylNO0R5420dfJQ5jws/edit?usp=sharing).
 
