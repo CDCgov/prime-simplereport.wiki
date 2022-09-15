@@ -50,6 +50,7 @@
 * [[ReportStream Integration]] 
 
 # How-To Guides
+* [[Code review and PR conventions]]
 * [[Adding a Developer]]
 * [[Deploy]]
 * [[Getting Started]]
