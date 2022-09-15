@@ -3,6 +3,8 @@ Welcome to the SimpleReport wiki!
 We welcome contributions to this wiki. All team members are encouraged to write new docs, edit out-of-date docs, reorganize, and explore.
 
 ## Recent Edits
+9/15/22 
+- Consolidated 8/8 eng sync discussion around code review in the [[Code review and PR conventions]] page
 
 9/08/2022: Updated:
 - Reorganized [[Architectural Decision Records]] layout
