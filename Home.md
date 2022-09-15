@@ -42,7 +42,7 @@ We welcome contributions to this wiki. All team members are encouraged to write 
 7/29/22: Renamed page to [[IntelliJ run configurations]]
 
 7/28/22: Added:
-- [[PR Conventions]]
+- [[Code review and PR conventions]]
 - [[Running tests]]
 - [[Getting started]]
 - [[Twilio]]
