@@ -4,6 +4,8 @@ Are you on-call? Lucky you! Here are some common alerts, and how to respond to t
 
 Don't forget the on-call engineer also needs to address any support requests during their shift. Here's more information on how to [get setup](https://github.com/cdcent/simplereport_docs/wiki/Support-requests-onboarding) and [address support requests](https://github.com/cdcent/simplereport_docs/wiki/Support-requests).
 
+Are you getting a ton of alerts and not sure what to do? [See our escalation policy](https://github.com/cdcent/simplereport_docs/wiki/On-call-Escalation).
+
 ## Table of Contents
 * [10+ DB queries with durations over 1.25s in the past 5 minutes](#10-db-queries-with-durations-over-125s-in-the-past-5-minutes)
 * [GraphQL query validation failures](#graphql-query-validation-failures)
