@@ -14,5 +14,5 @@ To help determine which setup may be for you:
 
 ## Useful pages
 - [[Running tests]]
-- [[PR Conventions]]
+- [Code review PR conventions](https://github.com/CDCgov/prime-simplereport/wiki/Code-review-and-PR-conventions)
 - [[SimpleReport Style Guide]]
