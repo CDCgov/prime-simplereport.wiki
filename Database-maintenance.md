@@ -52,6 +52,17 @@ $ ./gradlew liquibaseUpdateToTag -PliquibaseCommandValue=${TAG}
 
 If you are required to roll back a non-local database, you may generate the required SQL to execute elsewhere. Use `liquibaseRollbackToDateSQL` or `liquibaseRollbackCountSQL` in the manner described above to write the rollback SQL to stdout.
 
+
+
+### Rollback gotchas 
+
+Our [changelog](https://github.com/CDCgov/prime-simplereport/blob/main/backend/src/main/resources/db/changelog/db.changelog-master.yaml) contains a some migrations that make the use of `get_census_dob_group(...)` these migrations are not able to be rolled backward because they need specify the schema and thus be rewritten to `${database.defaultSchemaName}.get_census_dob_group(...)`, rewriting the changelog will required us to manually recompute the checksum inside the `databasechangelog` table for the affected migrations per every environment and will require some downtime.
+
+To get around this issue we decided to only test the 20 rollbacks, that we we don't hit the problematic migrations. as you can see [here](https://github.com/CDCgov/prime-simplereport/blob/95359686370ace3763d8873bdc90c9112b87622d/.github/workflows/testDBChangelog.yml#L45)
+
+We don't see a case where we will ever rollback problematic migrations, thus this compromise is acceptable.
+
+
 ## Local database manipulation
 
 ### Using Intellij
