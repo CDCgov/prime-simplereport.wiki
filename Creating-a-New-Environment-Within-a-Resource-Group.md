@@ -107,6 +107,7 @@ If the above errors persist, or if additional errors result, modify your Terrafo
 ### Phase 5: Cleanup and Code Review
 1. Before committing your final TF code, run `terraform fmt -recursive` from the `ops` directory. This will catch any formatting mistakes before PR creation.
 1. Update `README.md` with information about the new environment.
+1. Update the `Makefile` to include the new environment within the `.valid-env-%` target.
 1. Within GitHub, update the Wiki page "Cloud Environments" with information about the new environment.
 1. Push your completed branch to the `prime-simplereport` repository.
 1. Create a new PR for your changes. It is highly recommended to create this PR as a draft, to allow the suite of automated checks to run.
