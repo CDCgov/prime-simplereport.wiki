@@ -41,7 +41,7 @@ The Deque blog has [a good blog post](https://www.deque.com/blog/how-to-test-for
 
 It is possible, though generally not recommended, to exclude components or set rules to ignore certain errors. See the [official GitHub repo docs](https://github.com/component-driven/cypress-axe#cychecka11y) and this [helpful blog](https://timdeschryver.dev/blog/setting-up-cypress-with-axe-for-accessibility).
 
-Gotchas - When adding accessibility checks in cypress, it's best to wait to call `cy.checkA11y()` until you confirm the page has loaded, otherwise the check may fail in unexpected and incorrect ways. They are most reliable directly after an assertion like `.get` or `.contains` that does not do an action (like a `.click`) that changes the page.
+Gotchas - When adding accessibility checks in cypress, it's best to wait to call `cy.checkA11y()` until you confirm the page has loaded, otherwise the check may fail in unexpected and incorrect ways. The checks are most reliable directly after an assertion like `.get` or `.contains` that does not additionally do an action (like a `.click`) that changes the page.
 
 Also worth noting, because cypress will retry a test if it fails, note that when it re-runs after an accessibility failure, the second run will fail for a different reason.
 
