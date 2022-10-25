@@ -3,6 +3,10 @@ Welcome to the SimpleReport wiki!
 We welcome contributions to this wiki. All team members are encouraged to write new docs, edit out-of-date docs, reorganize, and explore.
 
 ## Recent Edits
+
+10/25/22
+- Added an [[Accessibility Auditing]] page
+
 9/15/22 
 - Consolidated 8/8 eng sync discussion around code review in the [[Code review and PR conventions]] page
 
