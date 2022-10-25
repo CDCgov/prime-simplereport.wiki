@@ -23,7 +23,7 @@ Note that Lighthouse provides two tools for running Lighthouse tests, [`lighthou
 ### Resources
 
 - [`lighthouse-ci` configuration](https://github.com/GoogleChrome/lighthouse-ci/blob/main/docs/configuration.md#configuration)
-- [`lighthouse` cli options](https://github.com/GoogleChrome/lighthouse/#cli-options), which can be added to settings in lighthouse-ci configuration
+- [`lighthouse` cli options](https://github.com/GoogleChrome/lighthouse/#cli-options), which can be added to settings in `lighthouse-ci` configuration
 
 ## 🔁 e2e Testing
 
