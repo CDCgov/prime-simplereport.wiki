@@ -99,6 +99,10 @@ The `.env` file has a template at `.env.cypress.sample` for running cypress agai
 - Run Cypress locally and open interactive mode. Do this if you're running the apps locally with docker-compose with Okta enabled.
   - `yarn e2e:nginx:okta`
 
+### Accessibility auditing in cypress
+
+We utlilize cypress to audit the accessibility of our pages. See the [[Accessibility Auditing]] page for more info.
+
 ### Potential issues:
 
 #### My port is already allocated!
