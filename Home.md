@@ -5,7 +5,7 @@ We welcome contributions to this wiki. All team members are encouraged to write 
 ## Recent Edits
 
 10/25/22
-- Added an [[Accessibility Auditing]] page
+- Added an [[Accessibility Auditing]] page, and added links from the table of contents and testing pages
 
 9/15/22 
 - Consolidated 8/8 eng sync discussion around code review in the [[Code review and PR conventions]] page
