@@ -3,6 +3,8 @@ Welcome to the SimpleReport wiki!
 We welcome contributions to this wiki. All team members are encouraged to write new docs, edit out-of-date docs, reorganize, and explore.
 
 ## Recent Edits
+10/26/22
+- Added a page for [[Maintenance mode]] instructions
 
 10/25/22
 - Added an [[Accessibility Auditing]] page, and added links from the table of contents and testing pages
