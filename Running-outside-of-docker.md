@@ -33,7 +33,7 @@ Note you can also install with jabba on Mac.
 
 #### Node
 
-[Install Node](https://nodejs.dev/learn/how-to-install-nodejs). Version 14 is required in order for yarn to build packages correctly
+[Install Node](https://nodejs.dev/learn/how-to-install-nodejs). Version 18 is required in order for yarn to build packages correctly
   - You may wish to use a node version manager such as [nvm](https://daily-dev-tips.com/posts/managing-multiple-node-versions-with-nvm/)
 
 You'll need yarn as well for package management. If you don't have it installed, run `brew install yarn`.
