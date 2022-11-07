@@ -96,6 +96,12 @@ simple-report:
       - http://localhost:3000
 ```
 
+- setting smarty credentials for address validation. If this is not added, an error will occur when validating addresses
+```
+SMARTY_AUTH_ID: get_from_team
+SMARTY_AUTH_TOKEN: get_from_team
+```
+
 - set default [user roles](https://github.com/CDCgov/prime-simplereport/wiki/User-roles) (useful for running e2e tests locally but not necessary to run the app)
 ```
 simple-report:
