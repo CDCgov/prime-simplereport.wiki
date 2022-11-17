@@ -1,3 +1,5 @@
+## SQL Seeding
+
 Run the following SQL to seed `specimen_type`, `device_type`, `device_specimen_type`
 
 - Make sure you replace the `created_by/updated_by` with a api user id for the new env (use the `db-migrations@simplereport.gov` user id)
@@ -152,3 +154,48 @@ INSERT INTO public.device_specimen_type (internal_id, created_at, created_by, up
 
 
 ```
+
+## GraphQL (manual) seeding
+
+You'll need to manually create several database objects to seed the database.
+
+1. Give yourself superadmin rights in the environment you want to seed.
+
+* [Okta Preview](https://hhs-prime-admin.oktapreview.com/admin) -> Admin -> People -> your account -> Groups -> Add "SR-DEV5-ADMIN" (or whichever env you're working in)
+
+2. Run the mutation to add specimen types
+* [`createSpecimenType`](https://github.com/CDCgov/prime-simplereport/blob/main/backend/src/main/resources/graphql/admin.graphqls#L12)
+* You can grab the latest values out of [production Metabase](https://www.simplereport.gov/metabase/question#eyJkYXRhc2V0X3F1ZXJ5Ijp7ImRhdGFiYXNlIjoyLCJxdWVyeSI6eyJzb3VyY2UtdGFibGUiOjIzfSwidHlwZSI6InF1ZXJ5In0sImRpc3BsYXkiOiJ0YWJsZSIsInZpc3VhbGl6YXRpb25fc2V0dGluZ3MiOnt9fQ==).
+Example:
+```
+mutation {
+  createSpecimenType(
+    name: "Nasopharyngeal Swab",
+    typeCode: "258500001",
+    collectionLocationName: "",
+    collectionLocationCode: ""
+  ) {
+    internalId,
+    name
+    }
+} 
+```
+
+3. Create a device using the superadmin UI in the environment.
+* Again, you can use [prod Metabase](https://www.simplereport.gov/metabase/question#eyJkYXRhc2V0X3F1ZXJ5Ijp7ImRhdGFiYXNlIjoyLCJxdWVyeSI6eyJzb3VyY2UtdGFibGUiOjUsIm9yZGVyLWJ5IjpbWyJhc2MiLFsiZmllbGQiLDU2LG51bGxdXV19LCJ0eXBlIjoicXVlcnkifSwiZGlzcGxheSI6InRhYmxlIiwidmlzdWFsaXphdGlvbl9zZXR0aW5ncyI6e30sIm9yaWdpbmFsX2NhcmRfaWQiOm51bGx9) as your source of truth for devices.
+* [URL for dev5](https://dev5.simplereport.gov/app/admin/create-device-type)
+
+4. Create a new organization 
+
+* www.dev5.simplereport.gov/app/sign-up
+* Don't use your existing SimpleReport email - use something like email+1@address.com. You won't need access to this user once the organization is created anyway. You only need to complete the first page of the form, not the "personal details" page.
+
+5. Going back to the superadmin page, [verify the newly-created organization](https://dev5.simplereport.gov/app/admin/pending-organizations).
+
+6. Back in Okta, assign yourself to the newly created organization by assigning yourself to the new groups, ex. `SR-DEV5-TENANT:AZ-Dis-Organization-ca1d56d4-2ae0-4958-bae7-7f93f8078c3a:ADMIN`. Add yourself to both the `ADMIN` and `NO_ACCESS` versions of these groups.
+* If you really want to make friends and influence people, add your fellow engineers to these new groups too. They'll be happy 😄 
+
+7. Head back to SimpleReport (refresh your creds if necessary) and [create a new facility](https://dev.simplereport.gov/app/settings/add-facility/?facility=28aaac7b-7228-4cd8-94ea-738980bb710b)
+
+That's it! You'll also need to make patient records, or that can be done by individuals as they work in the environment.
+
