@@ -1,6 +1,6 @@
 Run the following SQL to seed `specimen_type`, `device_type`, `device_specimen_type`
 
-- Make sure you replace the `created_by/updated_by` with a api user id for the new env (use the `db-migrations@simplereport.gov` user)
+- Make sure you replace the `created_by/updated_by` with a api user id for the new env (use the `db-migrations@simplereport.gov` user id)
 
 ```sql
 
