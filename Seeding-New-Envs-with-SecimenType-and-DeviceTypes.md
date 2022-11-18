@@ -170,15 +170,17 @@ Example:
 ```
 mutation {
   createSpecimenType(
-    name: "Nasopharyngeal Swab",
-    typeCode: "258500001",
-    collectionLocationName: "",
-    collectionLocationCode: ""
+    input: {
+      name: "Nasal Aspirates"
+      typeCode: "429931000124105"
+      collectionLocationName: ""
+      collectionLocationCode: ""
+    }
   ) {
-    internalId,
+    internalId
     name
     }
-} 
+}
 ```
 
 3. Create a device using the superadmin UI in the environment.
