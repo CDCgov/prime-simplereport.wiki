@@ -189,7 +189,7 @@ mutation {
 
 4. Create a new organization 
 
-* dev5.simplereport.gov/app/sign-up
+* [dev5.simplereport.gov/app/sign-up](https://dev5.simplereport.gov/app/sign-up)
 * Don't use your existing SimpleReport email - use something like email+1@address.com. You won't need access to this user once the organization is created anyway. You only need to complete the first page of the form, not the "personal details" page.
 
 5. Going back to the superadmin page, [verify the newly-created organization](https://dev5.simplereport.gov/app/admin/pending-organizations).
