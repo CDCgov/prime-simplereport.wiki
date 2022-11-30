@@ -1,4 +1,5 @@
-Using Postman Runner it is possible to create bulk data in any environment. 
+Using Postman Runner it is possible to create bulk data in any environment, such as creating a bunch of test results or patients.
+
 ## Downloads
 * [Postman](https://www.postman.com/downloads/) 
 * [Environment](https://gist.github.com/BobanL/037c68cbff3c4ade695523be67ab5b0c)
@@ -20,7 +21,7 @@ The `token` can be fetched from the browser's local storage.
 
 
 ## Adding additional environments
-Each environment will have different for all of the fields for most fields.
+Values in each environment will vary. 
 ![image](https://user-images.githubusercontent.com/10108172/204665865-7a221ca8-be47-4da0-901a-54c1a212b9c4.png)
 One way to fetch those values is to inspect the network calls and use those values to populate the environments in postman.
 ![image](https://user-images.githubusercontent.com/10108172/204667427-3ebac425-a7dc-404a-b7c8-96b24108d6b4.png)
