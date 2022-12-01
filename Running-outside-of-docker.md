@@ -112,8 +112,9 @@ simple-report:
     site-admin-emails: bob@example.com
 ```
 
-### Frontend
-To edit React settings, create `frontend/.env.local` (also git ignored)
+**Frontend**
+
+To edit React settings, create `frontend/.env.local` (also git ignored). Note that this frontend setup is likely _not_ needed at all, but you may wish to reference this as an example:
 1. Create a `.env.local` file in the repo's `frontend/src` directory
 ```
 touch frontend/src/.env.local
@@ -121,12 +122,12 @@ touch frontend/src/.env.local
 
 2. Copy and save the content below into that newly created file:
 
-**Running without Okta:**
+Running without Okta:
 ```
 REACT_APP_DISABLE_MAINTENANCE_BANNER=true
 ```
 
-**Running with Okta:**
+Running with Okta:
 ```
 REACT_APP_BACKEND_URL=http://localhost:8080
 REACT_APP_BASE_URL=http://localhost:3000
@@ -146,7 +147,7 @@ To start the application:
 
 To start the application using Okta (required if you're testing any authentication or user management changes)
 1. Run the `db up` configuration
-1. Run the `Backend Okta` config. You'll also need to update the OKTA_API_KEY on the backend configuration with a real key. Reach out to one of the other developers for the secret. 
+1. Run the `Backend Okta` config. You'll also need to update the OKTA_API_KEY on the backend run configuration with a real key. Reach out to one of the other developers for the secret, or generate your own token. 
 1. Run the `Frontend with Okta` config
 
 Note that if you choose to run the database outside docker, you don't need to run the `db up` configuration. See [[Setup] Running DB outside of Docker (optional)](https://github.com/CDCgov/prime-simplereport/wiki/Running-DB-outside-of-Docker).
@@ -182,6 +183,6 @@ The GraphQL playground should load after replacing the default request url with
 
 ### Running locally with Okta
 
-You can run the app against the "Okta Preview" instance by running the backend with the `okta-local` Spring profile. Be sure to set the `OKTA_API_KEY` environment variable. You can generate an API token for yourself by logging into the Okta Preview [admin panel](https://hhs-prime-admin.oktapreview.com) and going into Security > API > Tokens.
+You can run the app against the "Okta Preview" instance by running the backend with the `okta-local, local` Spring profiles. Be sure to set the `OKTA_API_KEY` environment variable. You can generate an API token for yourself by logging into the Okta Preview [admin panel](https://hhs-prime-admin.oktapreview.com) and going into Security > API > Tokens.
 
 In addition to your local environment setup, you will need to do some additional setup in Okta for full access to the app locally. Follow the instructions on the [[Okta]] page to set this up.
