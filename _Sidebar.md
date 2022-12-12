@@ -28,7 +28,7 @@
 * [[Monitoring]]
 * [[Container Debugging]]
 * [[Debugging the ReportStream Uploader]]
-* [[Renew-Azure-Service-Principal-credentials]]
+* [[Renew Azure Service Principal Credentials]]
 
 # Environments/Azure
 * [[Creating a New Environment Within a Resource Group]]
