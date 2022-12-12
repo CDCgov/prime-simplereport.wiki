@@ -3,6 +3,10 @@ Welcome to the SimpleReport wiki!
 We welcome contributions to this wiki. All team members are encouraged to write new docs, edit out-of-date docs, reorganize, and explore.
 
 ## Recent Edits
+
+12/12/2022
+- Added [[Renew-Azure-Service-Principal-credentials]]
+
 10/26/22
 - Added a page for [[Maintenance mode]] instructions
 
