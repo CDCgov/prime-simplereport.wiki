@@ -32,6 +32,7 @@
 # Environments/Azure
 * [[Creating a New Environment Within a Resource Group]]
 * [[How to Add and Use Environment Variables in Azure]]
+* [[Renew-Azure-Service-Principal-credentials]]
 * [[Web Application Firewall (WAF) Troubleshooting and Maintenance]]
 
 # How It Works
