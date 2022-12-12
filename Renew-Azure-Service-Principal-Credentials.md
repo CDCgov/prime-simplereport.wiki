@@ -1,6 +1,6 @@
 ## What is this?
 
-Our service credentials are used in our automated pipelines; without these credentials, our Azure logins and our Terraform initialization will fail.
+Our service credentials are used in our automated pipelines; without these credentials, our Azure logins and our Terraform initializations will fail.
 
 ## Where to get them
 
