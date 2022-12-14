@@ -19,6 +19,9 @@ Yes:
 
 `private String getUserStatus(UUID id) throws IllegalStateException, BadRequestException {}`
 
+## Variable Names
+SimpleReport follows the Java and Google style guide recommendations for variable names. In particular, we discourage prepending an underscore to local fields, so `organizationService` is used instead of `_organizationService`. See this PR discussion for more details: https://github.com/CDCgov/prime-simplereport/pull/4722#discussion_r1047852222
+
 # Frontend
 
 ## Graphql Queries
