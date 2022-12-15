@@ -3,6 +3,8 @@ Welcome to the SimpleReport wiki!
 We welcome contributions to this wiki. All team members are encouraged to write new docs, edit out-of-date docs, reorganize, and explore.
 
 ## Recent Edits
+12/15/2022
+- Added how to [[Update Touchpoints]]
 
 12/12/2022
 - Added [[Renew Azure Service Principal Credentials]]
