@@ -57,3 +57,4 @@
 * [[Deploy]]
 * [[Getting Started]]
 * [[Removing a developer]]
+* [[Update Touchpoints]]
