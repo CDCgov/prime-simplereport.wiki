@@ -16,7 +16,7 @@ This page explains how to make requests to the GraphQL API using Insomnia
   - if trying to make GraphQL request against production it would be `https://www.simplereport.gov/api/graphql`
 4. Click the "Header" tab
 5. Add a new header called `Content-Type` with a corresponding value of `application/json`
-6. Add another new header called `Authorization` with a corresponding value of `Bearer ${access_token}` (follow [these steps](https://github.com/CDCgov/prime-simplereport/wiki/_new#get-access_token-from-browser-local-storage) to get the `${access_token}` value)
+6. Add another new header called `Authorization` with a corresponding value of `Bearer ${access_token}` (follow [these steps](https://github.com/CDCgov/prime-simplereport/wiki/API-Testing-with-Insomnia#get-access_token-from-browser-local-storage) to get the `${access_token}` value)
 7. Click on the "GraphQL" tab
 8. Ensure it is a "POST" request
 
