@@ -4,7 +4,7 @@
 
 ### Requirements:
 
-#### This file is required in the root of the prime-simplereport repo to run integration tests. Please reach out to an engineering team member if you're missing credentials.
+#### This file is required in the root of the prime-simplereport repo to run integration tests. Please reach out to an engineering team member if you need credentials.
 - `.env`
 
 #### If you're using the docker-compose e2e setup, you'll need to fill out all of these variables in the `.env` file.
@@ -101,17 +101,17 @@ The `.env` file has a template at `.env.cypress.sample` for running cypress agai
 
 ### Accessibility auditing in cypress
 
-We utlilize cypress to audit the accessibility of our pages. See the [[Accessibility Auditing]] page for more info.
+We utilize cypress to audit the accessibility of our pages. See the [[Accessibility Auditing]] page for more info.
 
 ### Potential issues:
 
 #### My port is already allocated!
   - Check that you have brought down all instances of your apps; you may need to kill a hanging process, and try again.
 
-#### I'm missing certs!
+#### I still need certs!
   - Try installing [`mkcert`](https://github.com/FiloSottile/mkcert#installation) and run `yarn start`. This will create the certs you need.
 
-#### I'm using the using the localhost.simplereport.gov domain but I can't see it in the browser!
+#### I'm using the using the localhost.simplereport.gov domain, but I can't see it in the browser!
   - If you want to visit the app in your browser while Cypress runs in docker, you'll need to edit your local /etc/hosts and add the following line.
     - `127.0.0.1 localhost.simplereport.gov`
 
