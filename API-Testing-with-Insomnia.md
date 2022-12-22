@@ -1,5 +1,5 @@
 ## Intro
-This page explains how to make requests to the GraphQL API using Insomnia
+This page explains how to make requests to the GraphQL API using Insomnia.
 
 ## Prerequisites
 - Install [Insomnia](https://insomnia.rest/download)
@@ -10,10 +10,10 @@ This page explains how to make requests to the GraphQL API using Insomnia
 
 1. Click the + dropdown
 2. Click "GraphQL Request"
-3. Update the endpoint to be whatever your backend url is + `/graphql`
-  - e.g. if running the backend on `http://localhost:8080` it would be `http://localhost:8080/graphql`
-  - if running the backend on `https://localhost.simplereport.gov/api` it would be `https://localhost.simplereport.gov/api/graphql`
-  - if trying to make GraphQL request against production it would be `https://www.simplereport.gov/api/graphql`
+3. Update the endpoint to be whatever your backend URL is + `/graphql`
+  - e.g., if running the backend on `http://localhost:8080`, it would be `http://localhost:8080/graphql`
+  - if running the backend on `https://localhost.simplereport.gov/api`, it would be `https://localhost.simplereport.gov/api/graphql`
+  - if trying to make a GraphQL request against production, it would be `https://www.simplereport.gov/api/graphql`
 4. Click the "Header" tab
 5. Add a new header called `Content-Type` with a corresponding value of `application/json`
 6. Add another new header called `Authorization` with a corresponding value of `Bearer ${access_token}` (follow [these steps](https://github.com/CDCgov/prime-simplereport/wiki/API-Testing-with-Insomnia#get-access_token-from-browser-local-storage) to get the `${access_token}` value)
@@ -32,10 +32,10 @@ query {
 ```
 10. You are ready to make requests to the GraphQL API!
 
-### Get `access_token` from browser local storage
+### Get `access_token` from browser's local storage
 - **NOTE**: You'll need to update the Bearer token periodically, as SimpleReport re-generates access tokens regularly for security purposes.
-- Load the simplereport app in a web broswer
-   - The following will be instructions for a Chrome browser but other browsers should be similar
+- Load the simplereport app in a web browser
+   - The following will be instructions for a Chrome browser, but other browsers should be similar
 
 - Open the dev tools for your browser (CMD + shift + I, or right click -> "Inspect")
 
@@ -50,22 +50,22 @@ query {
   - Click the "Application" tab
   <img width="195" alt="Screen Shot 2022-07-22 at 2 42 22 PM" src="https://user-images.githubusercontent.com/20211771/180516157-79efacdc-6cf9-4f2f-9d86-8799c3dec4c1.png">
 
-  - Click "Local Storage" and click the url where the frontend is running
+  - Click "Local Storage" and click the URL where the frontend is running
   - Get the value of the key called `access_token`
 
 ## Common Issues
-- If you see any errors saying there were issues loading the schema or something of that nature, try clicking the small `"schema" with a wrench button` and then click "Refresh Schema"
+- If you see any errors saying it had issues loading the schema or something of that nature, try clicking the small `"schema" with a wrench button` and then click "Refresh Schema"
 <img width="608" alt="Screen Shot 2022-08-18 at 4 17 56 PM" src="https://user-images.githubusercontent.com/20211771/185514514-80f039b3-6b83-4754-862f-70e17d37fa7e.png">
 
 ## Tips
 ### Environment Overrides
-You may want to create "Environment Overrides" for your collection of requests so you do not have to manually update the bearer token on each request. To do so, do the following:
-1. Right click your collection of requests in the sidebar and that should open a dropdown
+You may want to create "Environment Overrides" for your collection of requests, so you do not have to update the bearer token on each request manually. To do so, do the following:
+1. Right-click your collection of requests in the sidebar, and that should open a dropdown
 2. Click "Environment"
 
 <img width="238" alt="Screen Shot 2022-08-18 at 6 56 49 PM" src="https://user-images.githubusercontent.com/20211771/185515170-22d1b43c-b0f0-401f-b185-f2e417064a05.png">
 
-3. That should open up a pop up called "Environment Overrides (JSON Format)"
+3. That should open up a pop-up called "Environment Overrides (JSON Format)"
 
 <img width="779" alt="Screen Shot 2022-08-18 at 7 01 26 PM" src="https://user-images.githubusercontent.com/20211771/185515254-4b77364b-32a1-4e78-bb60-1f9a6e8a794a.png">
 
