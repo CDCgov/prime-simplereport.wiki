@@ -1,5 +1,5 @@
 ## Intro
-This page guides through setting up IntelliJ's run configurations to run the app via IntelliJ
+This page guides us through setting up IntelliJ's run configurations to run the app via IntelliJ.
 
 ## Prerequisites
 - complete all [setup steps](https://github.com/CDCgov/prime-simplereport/wiki/Running-outside-of-docker#setup) in [[Running outside of Docker]]
@@ -8,10 +8,10 @@ This page guides through setting up IntelliJ's run configurations to run the app
 ## Setup
 ### Caveat
 - Make sure you didn't already open the repo in IntelliJ
-- If you mess up somewhere do  `sudo rm -rf .idea` in the project root to start from scratch
+- If you mess up somewhere, do  `sudo rm -rf .idea` in the project root to start from scratch
 
 After opening the project,
-- You should see the following alerts, appear in the lower right hand corner.
+- You should see the following alerts appear in the lower right-hand corner.
 <img width="521" alt="Screen Shot 2022-05-06 at 3 38 48 PM" src="https://user-images.githubusercontent.com/20211771/167213935-13efb00f-5964-4b5d-927a-79621e39ef88.png">
 
 - Click "Load"
@@ -21,7 +21,7 @@ After opening the project,
 - You should see a banner near the top of the editor, saying "Module JDK is not defined", click "Setup SDK".
 <img width="1411" alt="Screen Shot 2022-05-06 at 3 40 39 PM" src="https://user-images.githubusercontent.com/20211771/167453416-b743f88d-a346-4cc9-87d2-218d99992439.png">
 
-- That should open a dropdown, you should click the appropriate "Oracle OpenJDK version"
+- That should open a dropdown. You should click the appropriate "Oracle OpenJDK version"
 <img width="717" alt="Screen Shot 2022-05-06 at 3 47 03 PM" src="https://user-images.githubusercontent.com/20211771/167454128-a858cde9-006d-4905-ab00-bf5d5c41664f.png">
 
 - Once that is done, you should start seeing green arrows to the right of the line numbers in that file
@@ -38,13 +38,13 @@ After opening the project,
 
 - Set the following:
   - "Active profiles:" to `okta-local,local`
-  - "Environment variables:" to the values in the repository's `.env` file as a comma separated list and without the double quotes (e.g. `SMARTY_AUTH_ID=123,SMARTY_AUTH_TOKEN=123,OKTA_API_KEY=123`)
+  - "Environment variables:" to the values in the repository's `.env` file as a comma-separated list and without the double quotes (e.g. `SMARTY_AUTH_ID=123,SMARTY_AUTH_TOKEN=123,OKTA_API_KEY=123`)
   - Ask a developer for these values
 
 ### Without Okta
 - Ensure the "Backend" run configuration only has the "Active profiles:" set to `dev` (This should be the default)
 
-### Prevent browser from opening when starting app (optional)
+### Prevent the browser from opening when starting the app (optional)
 - open the "npm" tab and click "Frontend" or "Frontend with Okta".
 
 - Set "Environment:" to `BROWSER=none` and click "Apply". Ignore the other options.
