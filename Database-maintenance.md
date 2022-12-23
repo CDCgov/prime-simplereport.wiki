@@ -3,7 +3,7 @@ This page helps guide you through maintaining your local database.
 
 ### Restart & Clean
 
-When the DB schema change,s the backend may throw an error and fail to start.
+When the DB schema changes, the backend may throw an error and fail to start.
 
 Restarting the docker way:
 
@@ -60,7 +60,7 @@ Our [changelog](https://github.com/CDCgov/prime-simplereport/blob/main/backend/s
 
 To get around this issue, we decided only to test the last 20 rollbacks; that way, we don't hit the problematic migrations. As you can see [here](https://github.com/CDCgov/prime-simplereport/blob/95359686370ace3763d8873bdc90c9112b87622d/.github/workflows/testDBChangelog.yml#L45)
 
-We don't see a case where we will ever rollback to the problematic migrations, thus, this compromise is acceptable.
+We don't see a case where we will ever rollback to the problematic migrations. This compromise is acceptable.
 
 
 ## Local database manipulation
