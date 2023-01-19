@@ -90,7 +90,7 @@ We welcome contributions to this wiki. All team members are encouraged to write 
 
 7/5/22: Added a [Spring Wiring](https://github.com/CDCgov/prime-simplereport/wiki/GraphQL-Flow#spring-wiring) section to the GraphQL page.
 
-7/5/22: Added a page on how [[Accessing patient experience on local dev]].
+7/5/22: Added a page on [[Accessing patient experience on local dev]].
 
 6/27/22: Added a page on the differences between [TestOrders and TestEvents](https://github.com/CDCgov/prime-simplereport/wiki/TestOrder-vs-TestEvent).
 
