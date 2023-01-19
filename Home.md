@@ -4,7 +4,7 @@ We welcome contributions to this wiki. All team members are encouraged to write 
 
 ## Recent Edits
 1/19/2023
-- Added a note on [[Accessing patient bulk uploader in local dev]]
+- Added a note on [[Accessing patient bulk uploader on local dev]]
 
 12/15/2022
 - Added how to [[Update Touchpoints]]
