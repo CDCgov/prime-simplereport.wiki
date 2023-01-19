@@ -3,6 +3,9 @@ Welcome to the SimpleReport wiki!
 We welcome contributions to this wiki. All team members are encouraged to write new docs, edit out-of-date docs, reorganize, and explore.
 
 ## Recent Edits
+1/19/2023
+- Added a note on [[Accessing patient bulk uploader in local dev]]
+
 12/15/2022
 - Added how to [[Update Touchpoints]]
 
