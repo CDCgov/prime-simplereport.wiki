@@ -6,6 +6,7 @@
 * [[Setup] Running nginx locally (optional)](https://github.com/CDCgov/prime-simplereport/wiki/Running-nginx-locally)
 * [[Setup] Running outside of docker](https://github.com/CDCgov/prime-simplereport/wiki/Running-outside-of-docker)
 * [Accessing patient experience on local dev](https://github.com/CDCgov/prime-simplereport/wiki/Patient-Experience-access)
+* [[Accessing patient bulk uploader on local dev]]
 * [[API Testing with Insomnia]]
 * [[Cypress]]
 * [[Accessibility Auditing]]
