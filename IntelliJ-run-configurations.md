@@ -49,3 +49,18 @@ After opening the project,
 
 - Set "Environment:" to `BROWSER=none` and click "Apply". Ignore the other options.
 <img width="1035" alt="Screen Shot 2022-05-06 at 3 57 50 PM" src="https://user-images.githubusercontent.com/20211771/167461901-d0f841b5-7ee0-4187-8e70-64f6ea469050.png">
+
+## Running the debugger for the frontend
+1. Have the appropriate backend running
+2. Start the frontend by selecting the frontend run configuration you want, and pressing the green play button
+<img width="513" alt="Screen Shot 2023-01-24 at 11 34 30" src="https://user-images.githubusercontent.com/20211771/214366238-81e42b1d-7d78-4c12-8452-93b61f99dd6b.png">
+
+3. In the "Run" tab for the frontend run configuration you just started, find the URL that the console prints:
+
+<img width="539" alt="Screen Shot 2023-01-24 at 11 36 58" src="https://user-images.githubusercontent.com/20211771/214366736-07d482fc-6d86-4ede-98e3-d84787b8bba5.png">
+
+4. On a Mac, CMD + Shift + click that URL
+5. A new browser window should open.
+6. Set breakpoints on the frontend code in IntelliJ where you would like the application to break on.
+7. Your debugger should now be working! 
+
