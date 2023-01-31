@@ -1,25 +1,61 @@
-# How-To Guides
+# Local Development
+* [Getting Started](https://github.com/CDCgov/prime-simplereport/wiki/Getting-Started)
+* [[Setup] Docker and docker compose development](https://github.com/CDCgov/prime-simplereport/wiki/Docker-and-docker-compose-development)
+* [[Setup] IntelliJ run configurations](https://github.com/CDCgov/prime-simplereport/wiki/IntelliJ-run-configurations)
+* [[Setup] Running DB outside of Docker (optional)](https://github.com/CDCgov/prime-simplereport/wiki/Running-DB-outside-of-Docker)
+* [[Setup] Running nginx locally (optional)](https://github.com/CDCgov/prime-simplereport/wiki/Running-nginx-locally)
+* [[Setup] Running outside of docker](https://github.com/CDCgov/prime-simplereport/wiki/Running-outside-of-docker)
+* [[Accessing patient experience on local dev]]
+* [[Accessing patient bulk uploader on local dev]]
+* [[API Testing with Insomnia]]
+* [[Cypress]]
+* [[Accessibility Auditing]]
+* [[Database maintenance]]
+* [[Database anonymization]]
+* [[MailHog]]
+* [[Non-deterministic test tracker]]
+* [[Running tests]]
+* [[SimpleReport Style Guide]]
+* [[Sonar]]
+* [[Spring Profile Management]]
+* [[Storybook and Chromatic]]
+* [[Twilio]]
+* [[User roles]]
+* [[Wiremock]] 
+* [[CSV Uploader]]
 
-* [[Adding a Developer]]
-* [[Alert Response]] 
+# Oncall
+* [[Alert Response]]
+* [[Monitoring]]
+* [[Container Debugging]]
+* [[Debugging the ReportStream Uploader]]
+* [[Renew Azure Service Principal Credentials]]
+
+# Environments/Azure
 * [[Creating a New Environment Within a Resource Group]]
 * [[How to Add and Use Environment Variables in Azure]]
-* [[Monitoring]]
-* [[Removing a developer]]
-* [[Running outside of docker]]
-* [[SimpleReport Style Guide]]
-* [[Spring Profile Management]]
-* [[Test Metadata and how we store it]]
-* [WIP: Local development setup (outside Docker & IntelliJ)](https://github.com/CDCgov/prime-simplereport/wiki/WIP:-Local-development-setup-(outside-Docker-&-IntelliJ)) 
-* [[Wiremock]] 
+* [[Web Application Firewall (WAF) Troubleshooting and Maintenance]]
 
-# Architecture
+# How It Works
 * [[Architectural Decision Records]]
 * [[Backend Stack Overview]]
+* [[Cloud Architecture]]
 * [[Cloud Environments]]
 * [[Database ERD]]
 * [[External IDs]]
+* [[Frontend Overview]]
 * [[GraphQL Flow]]
 * [[Hibernate Lazy fetching and nested models]]
 * [[Identity Verification (Experian)]]
+* [[Test Metadata and how we store it]]
+* [[TestOrder vs TestEvent]]
 * [[Okta]]
+* [[ReportStream Integration]] 
+
+# How-To Guides
+* [[Code review and PR conventions]]
+* [[Adding a Developer]]
+* [[Deploy]]
+* [[Getting Started]]
+* [[Removing a developer]]
+* [[Update Touchpoints]]

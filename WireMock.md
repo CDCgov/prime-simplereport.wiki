@@ -4,6 +4,26 @@
 When running in record mode, WireMock acts as a proxy for all your requests to the third-party service and generates mappings based off the actual responses from the service. In later runnings of the test, WireMock will serve up the mappings instead of calling the third party service again. (This is particularly important with Okta because we're rate-limited and they don't have a test instance, so we can't just hit a real Okta endpoint every time we want to run a test.)
 
 ## Generating new mappings
+### Using wiremock studio
+Wiremock studio offers a full UI to assist in creating, recording, and modifying existing stubs. To get started follow the simple [getting started guide](https://wiremock.org/studio/docs/getting-started/desktop/). 
+#### Creating new stubs
+In the UI, you may create the new [stubs](https://wiremock.org/studio/docs/stubbing/) with ease and even add [request matching](https://wiremock.org/studio/docs/request-matching/matcher-types/) on different parts of the url, headers, or body of the request .
+
+Once complete with modifying the stubs, you can [export](https://wiremock.org/studio/docs/import-export/wiremock/) the stubs using wiremock studio and just simply place it back in the correct `mapping` folder. 
+
+#### Modifying existing stubs
+In order to modify existing stubs with wiremock studio, you will have to [export](https://wiremock.org/studio/docs/import-export/wiremock/) the existing stubs from wiremock standalone. 
+```
+cd frontend/
+./cypress/support/wiremock/download-wiremock.sh
+./cypress/support/wiremock/start-wiremock.sh folder
+curl --output stubs.json http://localhost:8088/__admin/mappings
+```
+You can now create a new mock api, go to stubs, and then import the file.
+
+Similarly, once complete with modifying the stubs, you can [export](https://wiremock.org/studio/docs/import-export/wiremock/) the stubs using wiremock studio and just simply place it back in the correct `mapping` folder. 
+
+### Using wiremock standalone
 If you are writing a new Cypress test for a flow that uses an external service, you can generate new mappings by using Wiremock's [recording feature](http://wiremock.org/docs/record-playback/). To use it, start Wiremock in [standalone mode](http://wiremock.org/docs/running-standalone/):
 ```
 cd frontend
@@ -127,3 +147,23 @@ curl -v -X DELETE \
 
 
 The reason for the nonsense with creating/activating/deleting a user on every run of the recording is that there's a test which verifies that a user's password has never been set before. If you just de-activate the user, their previous setPassword information will be kept, and the test will fail.
+
+## Troubleshooting Wiremock
+When using wiremock, the response will usually be given with what wiremock is attempting to match
+![image](https://user-images.githubusercontent.com/10108172/185184718-c319813b-0c9e-4a7f-adef-9b2e8fe64e9d.png)
+When the Cypress tests are running, you may not be able to see the wiremock logs because Cypress will restart wiremock each time. In order to see those logs, you must capture the output in the startWireMock method in [frontend/cypress/plugins/index.js](https://github.com/CDCgov/prime-simplereport/blob/9232098915c89b4c6dea4aec729dab28fbb3eea6/frontend/cypress/plugins/index.js#L64)
+
+```javascript
+let scriptOutput = "";
+wm.stdout.setEncoding("utf8");
+wm.stdout.on("data", function (data) {
+  scriptOutput += data.toString();
+});
+wm.stderr.setEncoding("utf8");
+wm.stderr.on("data", function (data) {
+  scriptOutput += data.toString();
+});
+wm.on("close", function (code) {
+  console.log(scriptOutput);
+});
+```
