@@ -61,7 +61,7 @@ CYPRESS_OKTA_USERNAME=
 CYPRESS_OKTA_PASSWORD=
 CYPRESS_OKTA_SECRET=
 
-CYPRESS_BACKEND_URL=
+CYPRESS_BACKEND_URL=https://localhost.simplereport.gov/api #(or whatever your `REACT_APP_BACKEND_URL` is set to)
 ```
 
 #### If you're running e2e tests against a set of local apps without Okta enabled, you only need the following.
@@ -72,7 +72,7 @@ CYPRESS_BACKEND_URL=
 SMARTY_AUTH_ID=
 SMARTY_AUTH_TOKEN=
 
-CYPRESS_BACKEND_URL=
+CYPRESS_BACKEND_URL=https://localhost.simplereport.gov/api #(or whatever your `REACT_APP_BACKEND_URL` is set to)
 ```
 
 The `.env` file has a template at `.env.cypress.sample` for running cypress against your local setup or `.env.cypress.remote.sample` to run against a remote environment.
