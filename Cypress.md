@@ -61,7 +61,7 @@ CYPRESS_OKTA_USERNAME=
 CYPRESS_OKTA_PASSWORD=
 CYPRESS_OKTA_SECRET=
 
-//(or whatever your `REACT_APP_BACKEND_URL` is set to)
+//(or whatever your REACT_APP_BACKEND_URL is set to)
 CYPRESS_BACKEND_URL=https://localhost.simplereport.gov/api 
 ```
 
@@ -73,7 +73,7 @@ CYPRESS_BACKEND_URL=https://localhost.simplereport.gov/api
 SMARTY_AUTH_ID=
 SMARTY_AUTH_TOKEN=
 
-//(or whatever your `REACT_APP_BACKEND_URL` is set to)
+//(or whatever your REACT_APP_BACKEND_URL is set to)
 CYPRESS_BACKEND_URL=https://localhost.simplereport.gov/api
 ```
 
