@@ -32,6 +32,8 @@ Once the request is resolved at the API layer, it's sent to the [service](https:
 
 This package is where all the actual business logic of the application lives. These classes will generally be making database modifications, so will generally need to be annotated with Spring's `@Transactional`. 
 
+> **_NOTE:_**  `@Transactional` has some gotchas! [Watch out for self-invocation in particular.](https://www.baeldung.com/transaction-configuration-with-jpa-and-spring#:~:text=Any%20self%2Dinvocation%20calls%20will%20not%20start%20any%20transaction)
+
 Most resolvers at the API layer should only require a single service call, though of course there may be multiple sub-calls within the main function.
 
 This layer also holds some of our third-party API calls that don't interact with the database at all. For example, the [SendGrid](https://github.com/CDCgov/prime-simplereport/blob/b87b595768ec5e4ab8fcdb593e000b2ed39f44ff/backend/src/main/java/gov/cdc/usds/simplereport/service/email/EmailService.java) and [Experian](https://github.com/CDCgov/prime-simplereport/blob/b87b595768ec5e4ab8fcdb593e000b2ed39f44ff/backend/src/main/java/gov/cdc/usds/simplereport/service/idverification/LiveExperianService.java) integrations live here.
@@ -70,8 +72,8 @@ These controllers generally call classes in the service layer. From there, they 
 
 ## Configuration
 
-// TODO Emma: Fill this out
+The main backend configuration lives in [`application.yaml`](https://github.com/CDCgov/prime-simplereport/blob/2d7bec1e6b6594baf3e0184aaabf81c58f0b9b48/backend/src/main/resources/application.yaml#L71-L71). The environment variables defined here may be explicitly injected using a `@Value` annotation, or they may be set up as properties automatically injected on application startup. For example, [`ExperianConfiguration`](https://github.com/CDCgov/prime-simplereport/blob/2d7bec1e6b6594baf3e0184aaabf81c58f0b9b48/backend/src/main/java/gov/cdc/usds/simplereport/properties/ExperianProperties.java#L7-L7) uses all the environment variables defined in application.yaml to create a `Configuration` that is passed to [`SimpleReportApplication`](https://github.com/CDCgov/prime-simplereport/blob/2d7bec1e6b6594baf3e0184aaabf81c58f0b9b48/backend/src/main/java/gov/cdc/usds/simplereport/SimpleReportApplication.java#L38-L38) on startup. 
 
-* config package
-* profiles
-* YAML files
+There are multiple application files that build on top of each other to determine the environment variables in a given environment. For example, `application-azure-prod`, `application-okta-prod` and `application-prod` are used in our production environment.
+
+Finally, we have defined a number of custom Spring profiles to run the app in different scenarios. These profiles are defined in [`BeanProfiles`](https://github.com/CDCgov/prime-simplereport/blob/2d7bec1e6b6594baf3e0184aaabf81c58f0b9b48/backend/src/main/java/gov/cdc/usds/simplereport/config/BeanProfiles.java#L25-L25) and utilized in the various `application-yaml` files. In some instances, the profiles indicate which code is to be run - for instance, [`DemoOktaRepository`](https://github.com/CDCgov/prime-simplereport/blob/2d7bec1e6b6594baf3e0184aaabf81c58f0b9b48/backend/src/main/java/gov/cdc/usds/simplereport/idp/repository/DemoOktaRepository.java#L38-L38) is only used if the `no-okta-mgmt` profile is enabled.
