@@ -1,5 +1,25 @@
-## Intro
-This page helps guide us through the local development setup to not use Docker or Docker Compose to run the backend and frontend. This setup is preferred for developers working on features.
+## Run on IntelliJ
+This setup is  **highly recommended**.
+Most of the team runs directly using IntelliJ. Refer to [[IntelliJ run configurations]] to set up IntelliJ to run the app.
+
+We include IntelliJ configurations in our project, so they should appear automatically once you're up and running on IntelliJ.
+
+To start the application:
+1. Run the `db up` configuration
+1. Run the `Backend` configuration
+1. Run the `Frontend` configuration
+
+To start the application using Okta (required if you're testing any authentication or user management changes)
+1. Run the `db up` configuration
+1. Run the `Backend Okta` config. You'll need to update the OKTA_API_KEY in the backend run configuration with a real key. Reach out to one of the other developers for the secret, or generate your own token. 
+1. Run the `Frontend with Okta` config. The environment variables there are: `REACT_APP_OKTA_ENABLED=true;REACT_APP_OKTA_URL=https://hhs-prime.oktapreview.com;REACT_APP_OKTA_CLIENT_ID={$CLIENT_ID};REACT_APP_OKTA_SCOPE=simple_report_dev`
+
+Note that if you run the database outside Docker, you don't need to run the `db up` configuration. See [[Setup] Running DB outside of Docker (optional)](https://github.com/CDCgov/prime-simplereport/wiki/Running-DB-outside-of-Docker).
+
+You may still need to install some dependencies, depending on your local machine. For those instructions, keep reading.
+
+## Running outside Docker
+Running outside of Docker is encouraged for developers working on feature work.
 
 There are three major components to the application:
 - a PostgreSQL database
@@ -133,24 +153,6 @@ REACT_APP_BACKEND_URL=http://localhost:8080
 REACT_APP_BASE_URL=http://localhost:3000
 REACT_APP_OKTA_ENABLED=true
 ```
-
-## Run on IntelliJ
-This setup is  **highly recommended**.
-Most of the team runs directly using IntelliJ. Refer to [[IntelliJ run configurations]] to set up IntelliJ to run the app.
-
-We include IntelliJ configurations in our project, so they should appear automatically once you're up and running on IntelliJ.
-
-To start the application:
-1. Run the `db up` configuration
-1. Run the `Backend` configuration
-1. Run the `Frontend` configuration
-
-To start the application using Okta (required if you're testing any authentication or user management changes)
-1. Run the `db up` configuration
-1. Run the `Backend Okta` config. You'll need to update the OKTA_API_KEY on the backend run configuration with a real key. Reach out to one of the other developers for the secret, or generate your own token. 
-1. Run the `Frontend with Okta` config
-
-Note that if you run the database outside Docker, you don't need to run the `db up` configuration. See [[Setup] Running DB outside of Docker (optional)](https://github.com/CDCgov/prime-simplereport/wiki/Running-DB-outside-of-Docker).
 
 ## Run outside IntelliJ
 
