@@ -1,17 +1,17 @@
 # Adding a Developer
 
-## Before getting a CDC account
+This set of instructions is for tech leads or others on the project who need to add a new developer to the team.
+
+## Before CDC access
 
 ### GitHub access
-* Invite to [application](https://github.com/CDCgov/prime-simplereport/settings/access)
-  * send new developer link: https://github.com/CDCgov/prime-simplereport/invitations
-  * after the developer accepts the invite. ask the developer to verify access to:
+* Invite to the [main repository](https://github.com/CDCgov/prime-simplereport/settings/access) (this one!)
+  * After the dev accepts the invitation, ask them to verify access to:
     * [sonarcloud](https://sonarcloud.io/dashboard?id=CDCgov_prime-data-input-client) 
     * [chromatic](https://www.chromatic.com/builds?appId=60a556a7c807cc0039ec6786)
-* Invite to [static site](https://github.com/CDCgov/SimpleReport_Public_Site/settings/access)
-  * send new developer link: https://github.com/CDCgov/SimpleReport_Public_Site/invitations
-* Invite to [internal docs](https://github.com/usds/prime-simplereport-docs/settings/access)
-  * send new developer link: https://github.com/usds/prime-simplereport-docs/invitations
+* Invite to the [static site repo](https://github.com/CDCgov/SimpleReport_Public_Site/settings/access)
+* Invite to [internal docs repo](https://github.com/cdcent/simplereport_docs/settings)
+  * You'll need to invite them as an "outside collaborator" at first - more details are in the [docs wiki](https://github.com/cdcent/simplereport_docs/wiki/Adding-users-to-this-repo).
 * Invite to [Coverity](https://scan.coverity.com/projects/cdcgov-prime-simplereport?tab=invite)
 * Invite to [Snyk](https://app.snyk.io/org/prime-simplereport/manage/members)
 
@@ -27,41 +27,46 @@ You need to make sure they've been invited to both Prod and Preview Okta.
   * SR-PENTEST-ADMINS
   * SR-TEST-ADMINS
   * SR-DEV-ADMINS
-* Add to all the SimpleReport applications (especially `SimpleReport (local dev)`)
+  * SR-DEV2-ADMINS (and any other development environments they'll need)
+* Add to all the [SimpleReport applications](https://hhs-prime-admin.oktapreview.com/admin/apps/active) (especially [`SimpleReport (local dev)`](https://hhs-prime-admin.oktapreview.com/admin/app/oidc_client/instance/0oa1k0163nAwfVxNW1d7/#tab-general))
 * Make sure they're a member of at least one organization in each environment (it's usually sufficient to add to ADMINS and NO_ACCESS for a given org - admins lets them see the full app view, and no_access ensures they're linked to the SimpleReport database)
 
 #### For Okta Prod:
-* Directly add the user on the [Okta admin portal](https://hhs-prime-admin.okta.com/admin/users)
-* Add to the Prime Team Members group
+* Directly add the user through the [Okta admin portal](https://hhs-prime-admin.okta.com/admin/users). 
+* Add to the following groups:
+  * `SR-PROD-ADMINS`
+  * `Prime Team Members`
+  * `Prime Okta Admins`
+  * `SR-STG-ADMINS`
+  * `SR-STG-TENANT:6eaeeb05-e3ab-48e0-a793-b19d71e2302a:NO-ACCESS`
+  * `SR-STG-TENANT:6eaeeb05-e3ab-48e0-a793-b19d71e2302a:ADMIN`
 
 ### Metabase
-* Invite to [production Metabase](https://prime-simple-report-prod-metabase.azurewebsites.net/browse/2-simple-report)
-* Invite to [test Metabase](https://prime-simple-report-test-metabase.azurewebsites.net/admin/people)
+* Invite to [production Metabase](https://www.simplereport.gov/metabase/admin/settings/setup)
+* Invite to [test Metabase](https://test.simplereport.gov/metabase/admin/people) (you may need to ask the DevOps team for assistance, depending on the environment)
 
-## After getting a CDC account
-* Add user to the `Prime Okta Admins` group in Okta
-* If the user is helping with support tasks, add to admin group for prod (`SR-PROD-ADMINS`)
+## After CDC access is granted
 
 ### Azure
-* set up the dev with a -su account [process doc](https://cdc.sharepoint.com/:w:/r/teams/USDSatCDC/_layouts/15/Doc.aspx?sourcedoc=%7BE83CD4B0-6B36-40A8-B822-DA9222A801A9%7D&file=Azure%20Onboarding.docx&action=default&mobileredirect=true)
-* Ask dev to sign in to portal.azure.com
-* Reach out to [CDC Active Directory](adhelpdsk@cdc.gov) team 
-  * Request access for the standard user to all appropriate `reader` groups (`CT-PRIMESIMPLEREPORT{$ENV}-DMZ-AZ-Reader`)
-  * Request access for the SU user to all appropriate `contributor` groups (`CT-PRIMESIMPLEREPORT{$ENV}-DMZ-AZ-Contributor`)
+Follow the email instructions in the [docs wiki](https://github.com/cdcent/simplereport_docs/wiki/CDC-Access#requesting-access-through-active-directory) to give Azure access.
 
-### Github Access
-* add developer to security alerts (https://github.com/CDCgov/prime-simplereport/settings/security_analysis)
+### Github
+* Request that the user be added to the CDCgov Github organization (this is required to put them on review teams.) You can request access with [this board](https://github.com/orgs/CDCgov/projects/8/views/1). 
+  * Once the user's been added to CDCgov, add them to the appropriate [review teams](https://github.com/orgs/CDCgov/teams?query=simplereport).
+* For CDCent, the user no longer needs to be an outside collaborator and can be a full member. Follow the instructions linked in the [docs wiki](https://github.com/cdcent/simplereport_docs/wiki/Adding-users-to-this-repo).
+* Add developer to [security alerts](https://github.com/CDCgov/prime-simplereport/settings/security_analysis), if appropriate
 
 ### PagerDuty
 * Add the dev to [PagerDuty](https://prime-cdc.pagerduty.com/users)
 * Prompt the dev to install the PagerDuty app and setup their notifications
-* Add the user to the [SimpleReport Escalation](https://prime-cdc.pagerduty.com/escalation_policies#PVF6645)
+* Once the developer is familiar with Azure and has completed a shadow rotation, add them to the [SimpleReport rotation](https://prime-cdc.pagerduty.com/schedules#P2AZE5W)
 
 ## Other Services
-* DAP: Ask dev to follow the [instructions](https://github.com/usds/prime-simplereport-docs/wiki/DAP-access) 
+* DAP: Ask dev to follow the [instructions](https://github.com/cdcent/simplereport_docs/wiki/DAP-access) 
 * search.gov: add the user to https://search.usa.gov/sites/8523/users
 * [Twilio](https://www.twilio.com/console/project/users) 
 * [Sendgrid](https://app.sendgrid.com/settings/teammates?)
+* [Touchpoints](https://touchpoints.app.cloud.gov/admin/forms/5b1efe87/permissions)
 
-🎉 🎉 🎉 🎉 🎉 
+Welcome to the team! 🎉 🎉 🎉 🎉 🎉 
 

@@ -36,8 +36,10 @@ Once you've completed setup, you can log in with your Okta credentials. At this 
 
 ## Setting up Okta for Prod
 
-Create an account in ["Real" Okta](https://hhs-prime.okta.com/app), and ask a team member to set you up with the necessary groups.
+Ask a developer who already has production access to add you to ["Real" Okta](https://hhs-prime.okta.com/app).
+
+See [[Adding-a-Developer]] for instructions on the specific groups to add.
 
 ## More Info
 
-For more details on Okta and how we manage settings in the Okta UI, see more documentation in our [docs repo wiki](https://github.com/cdcent/simplereport_docs/wiki/Okta-%5Bdraft%5D).
+For more information about Okta and managing support requests through the Okta UI, see the [docs repo wiki](https://github.com/cdcent/simplereport_docs/wiki/Okta-%5Bdraft%5D).
