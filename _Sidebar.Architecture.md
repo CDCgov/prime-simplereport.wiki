@@ -8,4 +8,3 @@
 * [[GraphQL Flow]]
 * [[Hibernate Lazy fetching and nested models]]
 * [[Identity Verification (Experian)]]
-* [[Okta]]

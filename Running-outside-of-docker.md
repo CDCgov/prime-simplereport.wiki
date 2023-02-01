@@ -185,4 +185,4 @@ The GraphQL playground should load after replacing the default request url with
 
 You can run the app against the "Okta Preview" instance by running the backend with the `okta-local, local` Spring profiles. Be sure to set the `OKTA_API_KEY` environment variable. You can generate an API token for yourself by logging into the Okta Preview [admin panel](https://hhs-prime-admin.oktapreview.com) and going into Security > API > Tokens.
 
-In addition to your local environment setup, you will need to do some additional setup in Okta for full access to the app locally. Follow the instructions on the [[Okta]] page to set this up.
+In addition to your local environment setup, you will need to do some additional setup in Okta for full access to the app locally. Follow the instructions on the [[Setting-up-okta]] page to set this up.

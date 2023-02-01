@@ -9,12 +9,12 @@
 * [[Accessing patient bulk uploader on local dev]]
 * [[API Testing with Insomnia]]
 * [[Cypress]]
-* [[Accessibility Auditing]]
 * [[Database maintenance]]
 * [[Database anonymization]]
 * [[MailHog]]
 * [[Non-deterministic test tracker]]
 * [[Running tests]]
+* [[Setting-up-okta]]
 * [[SimpleReport Style Guide]]
 * [[Sonar]]
 * [[Spring Profile Management]]
@@ -37,6 +37,7 @@
 * [[Web Application Firewall (WAF) Troubleshooting and Maintenance]]
 
 # How It Works
+* [[Accessibility Auditing]]
 * [[Architectural Decision Records]]
 * [[Backend Stack Overview]]
 * [[Cloud Architecture]]
@@ -49,7 +50,6 @@
 * [[Identity Verification (Experian)]]
 * [[Test Metadata and how we store it]]
 * [[TestOrder vs TestEvent]]
-* [[Okta]]
 * [[ReportStream Integration]] 
 
 # How-To Guides

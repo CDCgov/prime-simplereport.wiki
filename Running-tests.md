@@ -39,4 +39,4 @@ Tests can be configured by modifying `backend/locust/locustfile.py`.
 
 ## Smoke tests
 
-You can conduct manual tests in a deployed lower environment. Please look at [[Cloud Environments]] for more information on deploying to our lower environments. To set up your Okta permissions for testing, please look at [[Okta]].
+You can conduct manual tests in a deployed lower environment. Please look at [[Cloud Environments]] for more information on deploying to our lower environments. To set up your Okta permissions for testing, please look at [[Setting-up-okta]].

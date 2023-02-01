@@ -2,7 +2,13 @@ Welcome to the SimpleReport wiki!
 
 We welcome contributions to this wiki. All team members are encouraged to write new docs, edit out-of-date docs, reorganize, and explore.
 
+Don't forget about the [docs repo wiki](https://github.com/cdcent/simplereport_docs/wiki) as well - some more sensitive information is kept there.
+
 ## Recent Edits
+2/1/2023
+- Updated [[Adding a Developer]] page to reflect current practices
+- Renamed "Okta" to [[Setting up Okta]]
+
 1/19/2023
 - Added a note on [[Accessing patient bulk uploader on local dev]]
 
