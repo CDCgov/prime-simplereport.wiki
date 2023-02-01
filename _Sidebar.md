@@ -14,7 +14,7 @@
 * [[MailHog]]
 * [[Non-deterministic test tracker]]
 * [[Running tests]]
-* [[Setting-up-okta]]
+* [[Setting up okta]]
 * [[SimpleReport Style Guide]]
 * [[Sonar]]
 * [[Spring Profile Management]]
