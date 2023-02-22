@@ -31,7 +31,7 @@ You'll also need the following environment variables set for the backend configu
 Ask another developer for the Okta and Smarty secrets to populate the environment variables.
 
 ## Running Cypress
-Now that you have your environment set up, you are ready for a test run! There are a few ways to run the tests from the `frontend` directory, including:
+Now that you have your environment set up, you are ready for a test run! There are a few ways to run the tests from the `cypress` directory, including:
 
 - `yarn e2e:local`
   - This will open an interactive test runner that lets you select browsers and run your desired specs.
