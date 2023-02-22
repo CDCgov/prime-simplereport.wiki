@@ -70,7 +70,7 @@ Using the database tool in IntelliJ, you can view and modify entries in your dat
 
 ![image](https://user-images.githubusercontent.com/10108172/188950153-816ae805-cce5-4b71-9b26-b26964c6600c.png)
 
-To add your database, go to `+ > Data Source > Postgres`. Set the jdbc URL to `jdbc:postgresql://localhost:5432/simple_report` and the password to `api123`. In the schema tab, ensure the correct schema is selected. Typically you can just set the Schema Pattern to `simple_report:simple_report`. The connection may now be tested; you can apply the configuration if it's valid.
+To add your database, go to `+ > Data Source > Postgres`. Set the jdbc URL to `jdbc:postgresql://localhost:5432/simple_report`, the user to `simple_report_app` and the password to `api123`. In the schema tab, ensure the correct schema is selected. Typically you can just set the Schema Pattern to `simple_report:simple_report`. The connection may now be tested; you can apply the configuration if it's valid.
 
 To access the data, you may go to `simple_report@localhost > simple_report > tables` and double-click the table you wish to view.
 To access data via query, you can open the query console and run any query. For example, to get all test_events you can use this query `select * from simple_report.test_event;`
