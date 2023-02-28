@@ -31,6 +31,7 @@
 * [[Container Debugging]]
 * [[Debugging the ReportStream Uploader]]
 * [[Renew Azure Service Principal Credentials]]
+* [[Releasing Changelog Locks]]
 * [[Muting Alerts]]
 
 # Environments/Azure
