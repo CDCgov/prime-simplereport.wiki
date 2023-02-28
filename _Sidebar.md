@@ -28,6 +28,7 @@
 * [[Alert Response]] - When You Know What is Wrong
 * [[What to Do When You Have No Idea What is Wrong]]
 * [[Maintenance Mode]]
+* [[Swapping Slots]]
 * [[Monitoring]]
 * [[Container Debugging]]
 * [[Debugging the ReportStream Uploader]]
