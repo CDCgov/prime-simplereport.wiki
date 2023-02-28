@@ -25,7 +25,7 @@
 * [[CSV Uploader]]
 
 # Oncall
-* [[Alert Response - When You Know What is Wrong]]
+* [[Alert Response]] - When You Know What is Wrong
 * [[What to Do When You Have No Idea What is Wrong]]
 * [[Monitoring]]
 * [[Container Debugging]]
