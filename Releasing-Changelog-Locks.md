@@ -13,8 +13,8 @@ select * from public.databasechangeloglock;
 You will be met with a response that looks like the following:
 
 ```
-|id	|locked	|lockgranted	|lockedby
-|1	|TRUE	|2021-04-26T22:25:47.304	|localhost (127.0.0.1)
+id	locked	lockgranted	lockedby
+1	TRUE	2021-04-26T22:25:47.304	localhost (127.0.0.1)
 ```
 
 To clear the lock, first **verify that the application does not hold a legitimate lock**. Removing a lock in the middle of an active process may result in data corruption.
