@@ -28,6 +28,7 @@ _If Azure is NOT the problem_: Proceed to the next section.
 If Azure is working, we need to run a sanity check to make sure our Azure subscription is properly allocated.
 
 **What to Check**
+
 Fetch a fresh SU password from the CDC network. Once you have that, log into Azure with your credentials.
 
 What you do next depends on what results from your login.
@@ -53,6 +54,7 @@ _If none of the above_:
 The backend consists of our SimpleReport App Service and PostgreSQL Flexible Server instance. Logs from the former should indicate problems with the latter, and will provide you with helpful debugging information.
 
 **What to Check**
+
 Follow the steps in our[Container Debugging](https://github.com/CDCgov/prime-simplereport/wiki/Container-Debugging) document.
 
 **How to Respond**
@@ -79,11 +81,13 @@ _If none of the above work_:
 Without our database running the show, SimpleReport will grind to a halt. This is arguably our most critical component outside of the code itself.
 
 **What to Check**
+
 First, make sure the database isn't in a maintenance window. Full documentation for the managed maintenance, and how to find out when it is scheduled, can be found in [Microsoft's documentation](https://learn.microsoft.com/en-us/azure/postgresql/flexible-server/how-to-maintenance-portal).
 
 Next, check the basics. Does the database exist? Is the server started and running? Perform your standard sanity checks. If you need detailed instructions for troubleshooting, including diagnosing metrics that are outside of expected ranges, [start here](https://learn.microsoft.com/en-us/azure/postgresql/flexible-server/how-to-high-cpu-utilization?tabs=postgres-13).
 
 **How to Respond**
+
 _If the database is in a maintenance window_:
 * Monitor. There's nothing more you can do until maintenance is finished. Maintenance should be happening on a weekend outside of business hours, and usually lasts no more than an hour, so you won't need to worry about maintenance mode for this.
 
@@ -145,17 +149,19 @@ _If you see the Akamai error screen, and the origin link DOES NOT LOAD_:
 We use Okta as our central clearinghouse for authentication and authorization throughout the app. If Okta goes down, we're dead in the water.
 
 **What to Check**
+
 To see if Okta is reporting an outage, you can check [their status page](https://status.okta.com/). They tend to be pretty good about providing updates, and will likely send notifications via email, as well.
 
 You can also leverage [DownDetector](https://downdetector.com/status/okta/) as an early-warning system for potential issues.
 
 **How to Respond**
+
 _If Okta reports an outage_:
 * Turn on [[Maintenance Mode]].
 * Monitor. There's nothing more you can do until Okta comes back up.
 
 _If Okta is up, but authorization and authentication are still broken_:
-* Call DevSecOps. There is likely a configuration issue that needs to be taken care of, or Terraform decided to nuke something. Regardless, time to make this their problem.
+* Call DevSecOps. There is likely a configuration issue that needs to be taken care of, or Terraform decided to nuke something. Regardless, it's time to make this their problem.
 
 <br />
 <br />
