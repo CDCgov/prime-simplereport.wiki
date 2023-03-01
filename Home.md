@@ -5,6 +5,12 @@ We welcome contributions to this wiki. All team members are encouraged to write 
 Don't forget about the [docs repo wiki](https://github.com/cdcent/simplereport_docs/wiki) as well - some more sensitive information is kept there.
 
 ## Recent Edits
+2/28/2023
+- Added [[What to Do When You Have No Idea What is Wrong]]
+- Added [[Muting Alerts]]
+- Added [[Releasing Changelog Locks]]
+- Added [[Swapping Slots]]
+
 2/1/2023
 - Updated [[Adding a Developer]] page to reflect current practices
 - Renamed "Okta" to [[Setting up Okta]]
