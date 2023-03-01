@@ -157,6 +157,27 @@ _If Okta reports an outage_:
 _If Okta is up, but authorization and authentication are still broken_:
 * Call DevSecOps. There is likely a configuration issue that needs to be taken care of, or Terraform decided to nuke something. Regardless, time to make this their problem.
 
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
 
 # Politely Panic
 If you've reached this part of the document...now you can start to panic. But, let's panic constructively! 
