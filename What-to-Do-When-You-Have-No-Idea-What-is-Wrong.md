@@ -1,6 +1,6 @@
 Sometimes, things crash, and we have no idea why. SimpleReport is a system that depends on several external pieces of infrastructure, and any one of them can run into issues.
 
-Consider this document a "Choose Your Own Adventure" guide to navigating an incident. If you run into a situation that isn't covered here, congratulations! You're going to have an amazing story to tell. Once you've recovered, make sure you add your knowledge to this document. Even the smallest of contributions will help others as we move forward.
+Consider this document a "Choose Your Own Adventure" guide to navigating an incident. If you run into a situation that isn't covered here, congratulations! You're going to have an amazing story to tell. Once you've recovered from the ordeal, make sure you add your knowledge to this document. Even the smallest of contributions will help others as we move forward.
 
 Let's get started, shall we?
 
@@ -14,7 +14,7 @@ Your first stop will be to check the [Azure Status](https://azure.status.microso
 
 Unfortunately...Microsoft is notorious for not updating this status page until after an incident has already been resolved...or, in the case of a very bad incident, they won't update until they get enough pressure on Twitter. They may also not be able to update the page at all if any of its dependencies are hosted on their ailing cloud.
 
-To get a better idea of Azure's condition, check out [DownDetector](https://downdetector.com/status/windows-azure/) This status is crowdsourced, and it can usually tell you that Microsoft is having a problem before Microsoft knows about it.
+To get a better idea of Azure's condition, check out [DownDetector](https://downdetector.com/status/windows-azure/). This status is crowdsourced, and it can usually tell you that Microsoft is having a problem before Microsoft knows about it.
 
 **How to Respond**
 
@@ -55,7 +55,7 @@ The backend consists of our SimpleReport App Service and PostgreSQL Flexible Ser
 
 **What to Check**
 
-Follow the steps in our[Container Debugging](https://github.com/CDCgov/prime-simplereport/wiki/Container-Debugging) document.
+Follow the steps in our [Container Debugging](https://github.com/CDCgov/prime-simplereport/wiki/Container-Debugging) document.
 
 **How to Respond**
 
