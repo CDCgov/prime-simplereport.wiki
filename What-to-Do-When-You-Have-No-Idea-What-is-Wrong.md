@@ -101,7 +101,7 @@ _If the database is started, but isn't responding_:
 * [Restart](https://learn.microsoft.com/en-us/azure/postgresql/flexible-server/how-to-restart-server-portal) the database.
 
 _If the restart doesn't fix the issue_:
-* Attempt to connect to the database using the Bastion procedure. More information about that is included in our secure docset.
+* Attempt to connect to the database using the [Bastion procedure](https://github.com/cdcent/simplereport_docs/blob/main/azure/query-db.md). More information about that is included in our secure docset, which can only be accessed with a CDC account and if you are a part of the CDCent org.
 
 _If you are unable to Bastion into the database_:
 * See [this section](#politely-panic).
