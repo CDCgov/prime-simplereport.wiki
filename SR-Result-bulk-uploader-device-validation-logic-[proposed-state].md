@@ -15,6 +15,5 @@ SR Result bulk uploader requires two fields that helps us identify the device us
    * if no match was found: then device is invalid
 
 
-
-![Flow-chart](https://user-images.githubusercontent.com/4952042/224124734-56a467ac-985e-499a-8bbd-ace3728377a5.png)
+![Flow-chart](https://user-images.githubusercontent.com/4952042/224130620-f62f5845-c5ed-4fa8-bb86-bd1b7158e366.png)
 
