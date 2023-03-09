@@ -11,7 +11,7 @@ SR Result bulk uploader requires two fields that helps us identify the device us
 * if match was found: then its a valid covid/multiplex device
 * if no match was found: 
    #### Check the short list of flu-only loincs, 
-   * if the loinc matches: then its a flu only device
+   * if the loinc matches: then its a valid flu-only device
    * if no match was found: then device is invalid
 
 
