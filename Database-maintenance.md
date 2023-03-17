@@ -91,7 +91,7 @@ To connect to the Postgres server, use the following credentials.
 
 ---
 
-# Create a new db server from a backup
+# Create a new DB server from a backup
   - Click into the database that needs to be restored
   - Click into the "Backup and restore" blade
   - Select the backup that you want to restore to (check the dates but the highest number is the latest)
@@ -100,13 +100,14 @@ To connect to the Postgres server, use the following credentials.
   - Click "Review + Create" OR update DB settings if you know what you're doing.
   - Click "Create"
 
-# (**DANGER**) DB upgrades in deployed environments (**DANGER**)
-  - Wait for latest backup to prod
-  - Create a database server from latest backup using the instructions [Create a db instance from a db server backup](#create-a-new-db-server-from-a-backup)
-    - Name it `prod-db-backup`
-    - Wait until a backup is created for this instance before upgrading the prod db server
-  -  Upgrade the production database server
-    - If the upgrade goes well, delete the backup instance `prod-db-backup`
-    - If the upgrade needs to be reverted
-      - Delete the prod instance
-      - Restore a new instance with the original prod db server name from the `prod-db-backup` backup
+# (**DANGER**) DB version upgrades in deployed environments (**DANGER**)
+
+- If this is planned, I suggest you wait for latest backup to prod
+- [Create a db instance from a db server backup](#create-a-new-db-server-from-a-backup)
+- Name it after the environment you're working in `test-db-backup`
+- Wait until the server is running and azure has created a backup from the `test-db-backup` instance before moving on
+-  Upgrade the database server either by using `pg_dump/pg_restore` or by using fancy azure portal button
+  - If you're sure the upgrade went well, delete the backup instance `test-db-backup`
+  - If something with the upgrade went terribly wrong and you want your old version back
+    - Delete the db instance you just upgraded (this needs to happen because of name collisions, we want to keep all our original settings)
+    - Restore a new instance with the original name from the `test-db-backup` backup instance you created earlier
