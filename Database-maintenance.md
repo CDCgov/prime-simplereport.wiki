@@ -100,7 +100,7 @@ To connect to the Postgres server, use the following credentials.
   - Click "Review + Create" OR update DB settings if you know what you're doing.
   - Click "Create"
 
-# (**DANGER**) Run down for db upgrades in deployed environments (**DANGER**)
+# (**DANGER**) DB upgrades in deployed environments (**DANGER**)
   - Wait for latest backup to prod
   - Create a database server from latest backup using the instructions [Create a db instance from a db server backup](#create-a-new-db-server-from-a-backup)
     - Name it `prod-db-backup`
