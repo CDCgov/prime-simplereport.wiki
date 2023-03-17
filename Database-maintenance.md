@@ -101,7 +101,7 @@ To connect to the Postgres server, use the following credentials.
   - Click "Create"
 
 # (**DANGER**) DB version upgrades in deployed environments (**DANGER**)
-
+### ** Please be sure to check Terraform plans before applying them to any environment you've upgraded. Depending on what you've done you may either need to update the Terraform configuration or remove/import state to get things lined back up **
 - If this is planned, I suggest you wait for latest backup to prod
 - [Create a db instance from a db server backup](#create-a-new-db-server-from-a-backup)
 - Name it after the environment you're working in `test-db-backup`
