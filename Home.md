@@ -5,6 +5,9 @@ We welcome contributions to this wiki. All team members are encouraged to write 
 Don't forget about the [docs repo wiki](https://github.com/cdcent/simplereport_docs/wiki) as well - some more sensitive information is kept there.
 
 ## Recent Edits
+3/17/2023
+- Update [Database maintenance](https://github.com/CDCgov/prime-simplereport/wiki/Database-maintenance#create-a-new-db-server-from-a-backup) to include info about db servers in azure portal
+
 2/28/2023
 - Added [[What to Do When You Have No Idea What is Wrong]]
 - Added [[Muting Alerts]]
