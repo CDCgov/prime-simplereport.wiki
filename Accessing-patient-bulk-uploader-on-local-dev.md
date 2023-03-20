@@ -1,1 +1,0 @@
-The patient bulk uploader needs a db running with MailHog in order to work properly. Use the provided IntelliJ configuration or refer to the [Mailhog setup instructions](https://github.com/CDCgov/prime-simplereport/wiki/MailHog) for more info
