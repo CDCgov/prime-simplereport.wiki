@@ -91,7 +91,7 @@ To connect to the Postgres server, use the following credentials.
 
 ---
 
-# Create a new DB server from a backup
+# Create a new database server from a backup
   - Click into the database that needs to be restored
   - Click into the "Backup and restore" blade
   - Select the backup that you want to restore to (check the dates but the highest number is the latest)
@@ -100,7 +100,7 @@ To connect to the Postgres server, use the following credentials.
   - Click "Review + Create" OR update DB settings if you know what you're doing.
   - Click "Create"
 
-# (**DANGER**) DB version upgrades in deployed environments (**DANGER**)
+# (**DANGER**) Database version upgrades in deployed environments (**DANGER**)
 ### ** Please be sure to check Terraform plans before applying them to any environment you've upgraded. Depending on what you've done you may either need to update the Terraform configuration or remove/import state to get things lined back up **
 - If this is planned, I suggest you wait for latest backup to prod. Azure sets the daily backup time internally, this is not something we control.
 - [Create a db instance from a db server backup](#create-a-new-db-server-from-a-backup)
