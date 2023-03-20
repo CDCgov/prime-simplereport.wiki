@@ -14,3 +14,6 @@ The patient bulk uploader needs a db running with MailHog in order to work prope
 
 ## Application insight logs
 To test our log output to application insights, add an [App Insights connection string](https://learn.microsoft.com/en-us/azure/azure-monitor/app/sdk-connection-string?tabs=net) value for a lower environment to the `REACT_APP_APPLICATIONINSIGHTS_CONNECTION_STRING` env variable to the frontend `env.local` variable. If done correctly, accessing the relevant parts of the app locally should get logged to the insights for that environment
+
+## Okta
+See the [relevant page](https://github.com/CDCgov/prime-simplereport/wiki/Setting-up-Okta#setting-up-okta-for-local-development) in the Okta setup page for more details
