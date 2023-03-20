@@ -6,7 +6,7 @@ Don't forget about the [docs repo wiki](https://github.com/cdcent/simplereport_d
 
 ## Recent Edits
 3/20/2023
-- Created the [[Accessing and testing weird parts of the app on local dev]] and consolidated some pages into that page.
+- Created the [[Accessing and testing weird parts of the app on local dev]] and consolidated the [[Accessing patient experience on local dev]] and [[Accessing patient bulk uploader on local dev]] into that page.
 
 3/17/2023
 - Update [Database maintenance](https://github.com/CDCgov/prime-simplereport/wiki/Database-maintenance#create-a-new-db-server-from-a-backup) to include info about db servers in azure portal
