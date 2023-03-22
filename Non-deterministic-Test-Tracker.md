@@ -22,3 +22,4 @@ Below, please document any such automated tests. Unit tests, integration tests, 
 | File      | Test label | Description
 | ----------- | ----------- | ----------- |
 | PendingOrganizationsContainer.test.tsx  | organizations loaded › confirm/edit modal acts correctly › submitting an edit › saves information on change      |     TestingLibraryElementError: Unable to find an element with the text: DC Space Camp. This could be because the text is broken up by multiple elements. In this case, you can provide a function for your text matcher to make your matcher more flexible. |
+| testQueue/TestTimer.test.tsx | TestTimerWidget › telemetry › tracks a custom event when the timer reaches zero | Timed out in waitForElementToBeRemoved. - await waitForElementToBeRemoved(() => screen.queryByText("0:00"));
