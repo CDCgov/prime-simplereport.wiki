@@ -5,6 +5,9 @@ We welcome contributions to this wiki. All team members are encouraged to write 
 Don't forget about the [docs repo wiki](https://github.com/cdcent/simplereport_docs/wiki) as well - some more sensitive information is kept there.
 
 ## Recent Edits
+3/23/2023
+- Create [[SendGrid]] page
+
 3/20/2023
 - Created the [[Accessing and testing weird parts of the app on local dev]] and consolidated the "Accessing patient experience on local dev" and "Accessing patient bulk uploader on local dev" into that page. Added some instructions about testing and working with application insight logs in that page.
 
