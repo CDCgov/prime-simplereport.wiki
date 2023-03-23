@@ -13,6 +13,7 @@
 * [[MailHog]]
 * [[Non-deterministic test tracker]]
 * [[Running tests]]
+* [[SendGrid]]
 * [[Setting up okta]]
 * [[SimpleReport Style Guide]]
 * [[Sonar]]
