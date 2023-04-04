@@ -55,7 +55,8 @@
 * [[Identity Verification (Experian)]]
 * [[Test Metadata and how we store it]]
 * [[TestOrder vs TestEvent]]
-* [[ReportStream Integration]] 
+* [[ReportStream Integration]]
+* [[Feature Flag Setup]]
 
 # How-To Guides
 * [[Code review and PR conventions]]
