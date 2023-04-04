@@ -12,7 +12,7 @@ The setup consists of 3 main pieces:
 
 
 ### FeatureFlagsConfig object
-When the server starts [this object](https://github.com/CDCgov/prime-simplereport/blob/main/backend/src/main/java/gov/cdc/usds/simplereport/config/FeatureFlagsConfig.java) loads the flag values that have been setup in the application yaml under the features property. To have access to the feature flags on the Java code import this object as part of the Java class that needs access. 
+When the server starts [this object](https://github.com/CDCgov/prime-simplereport/blob/main/backend/src/main/java/gov/cdc/usds/simplereport/config/FeatureFlagsConfig.java) loads the flag values that have been setup in the application yaml under the features property. To have access to the feature flags on the Java code import this object as part of the Java class that needs access ([example of integration with Java class](https://github.com/CDCgov/prime-simplereport/blob/18d1fbb53b4ae3d6edcfc02d7695fcb5f8ce1db1/backend/src/main/java/gov/cdc/usds/simplereport/service/DiseaseService.java#L22)).
 
 When creating a new flag, besides adding the flag and its value as a property to the yaml file, you also need to add it as a new property of this object.
 
@@ -22,4 +22,4 @@ As an optional capability this configuration object can be set up to retrieve th
 The backend exposes a GET /feature-flags endpoint (through the [FeatureFlagsController.java](https://github.com/CDCgov/prime-simplereport/blob/main/backend/src/main/java/gov/cdc/usds/simplereport/api/featureflags/FeatureFlagsController.java)) which returns a JSON with all the flags and their values to the UI. No change is needed in this service when adding a new flag as it will automatically reflect the new additions in the response.
 
 ### WithFeatureFlags context
-In the UI side the application uses the `flagged` library to implement a react context called [WithFeatureFlags.tsx](https://github.com/CDCgov/prime-simplereport/blob/main/frontend/src/featureFlags/WithFeatureFlags.tsx) that takes care of calling the /feature-flags endpoint on load and injecting the flag values in the application's root component. Through the use of the `useFeature` hook any component in SimpleReport can access any flag value.
+In the UI side the application uses the `flagged` library to implement a react context called [WithFeatureFlags.tsx](https://github.com/CDCgov/prime-simplereport/blob/main/frontend/src/featureFlags/WithFeatureFlags.tsx) that takes care of calling the /feature-flags endpoint on load and injecting the flag values in the application's root component. Through the use of the `useFeature` hook any component in SimpleReport can access any flag value ([example of integration with react component](https://github.com/CDCgov/prime-simplereport/blob/main/frontend/src/featureFlags/WithFeatureFlags.tsx)).
