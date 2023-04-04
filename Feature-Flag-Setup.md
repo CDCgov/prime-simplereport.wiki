@@ -23,3 +23,8 @@ The backend exposes a GET /feature-flags endpoint (through the [FeatureFlagsCont
 
 ### WithFeatureFlags context
 In the UI side the application uses the `flagged` library to implement a react context called [WithFeatureFlags.tsx](https://github.com/CDCgov/prime-simplereport/blob/main/frontend/src/featureFlags/WithFeatureFlags.tsx) that takes care of calling the /feature-flags endpoint on load and injecting the flag values in the application's root component. Through the use of the `useFeature` hook any component in SimpleReport can access any flag value ([example of integration with react component](https://github.com/CDCgov/prime-simplereport/blob/main/frontend/src/featureFlags/WithFeatureFlags.tsx)).
+
+### Additional: DB models and feature_flag table
+As mentioned in the FeatureFlagsConfig section, this setup also has the capability to set the flag value in the database to allow the launch of a feature without the need of code changes (updates to the yaml) and redeployments.
+
+To support this load of values the backend also counts with a FeatureFlag.java which is the model to represent an entry from the feature_flag table, and the FeatureFlagRepository.Java with is the object used to connect and retrieve the values to the database.
