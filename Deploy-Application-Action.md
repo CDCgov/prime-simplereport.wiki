@@ -1,6 +1,6 @@
 ## Deploy SimpleReport Application
 
-The Deploy SimpleReport Application GitHub Action is used to promote the API from the secondary slot and deploy client code from the tarball.
+The deployment process involves promoting API from the secondary slot to production, verifying its readiness, and deploying the client/frontend application to Azure storage. The process ensures the application is fully operational and available to end users.
 
 ### Inputs
 
