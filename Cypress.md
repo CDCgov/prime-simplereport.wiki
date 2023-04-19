@@ -9,6 +9,9 @@
 
 #### If you're using the docker-compose e2e setup, you'll need to fill out all of these variables in the `.env` file.
 
+**Caution**
+If you are using a Mac with the newer arm64 CPU architecture, this setup will not work, as first noticed on 04/18/2023. Please refer to
+[the local setup](https://github.com/CDCgov/prime-simplereport/wiki/Cypress/#if-youre-running-e2e-tests-against-a-set-of-local-apps-without-okta-enabled-you-only-need-the-following) instead.
 ```
 # .env
 
