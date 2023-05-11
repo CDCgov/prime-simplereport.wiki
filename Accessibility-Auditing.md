@@ -12,6 +12,37 @@ Manual audits are a good way to confirm that automated testing catches errors pr
 Other helpful browser extensions for local testing:
 - [ARIA dev tools](https://chrome.google.com/webstore/detail/aria-devtools/dneemiigcbbgbdjlcdjjnianlikimpck)
 
+### Quarterly Audits with Deque Axe Dev Tool
+#### General Tips
+1. Depending on the page and functionality being tested, feel free to test against a lower environment or your local environment. (Just make sure you are on the latest and greatest of `main`.)
+
+2. Make sure you are logged in to your Enterprise Deque account. You should have been granted access after completing all the Deque courses.
+
+**Not logged in**
+
+<img width="519" alt="Screenshot 2023-05-10 at 18 59 41" src="https://github.com/CDCgov/prime-simplereport/assets/20211771/03018f4a-3ae4-4103-a3e4-90cc466c731a">
+
+**Logged in**
+
+<img width="500" alt="Screenshot 2023-05-10 at 19 00 28" src="https://github.com/CDCgov/prime-simplereport/assets/20211771/6f22dcb1-ffa1-4dd7-8c3f-555ddf630bcc">
+
+3. If you want to test a section of the webpage, select the "Scan PART of my page" option. Otherwise, errors in parts of the site (e.g. header) that are repeated on every page will get flagged again.
+
+**"Scan PART of my page" option**
+
+<img width="858" alt="Screenshot 2023-05-10 at 19 14 04" src="https://github.com/CDCgov/prime-simplereport/assets/20211771/39e8af82-5f1f-4f49-8a36-5d1e22c11465">
+
+**Select area you wish to run audit on**
+
+<img width="886" alt="Screenshot 2023-05-10 at 19 14 48" src="https://github.com/CDCgov/prime-simplereport/assets/20211771/ba6fc98d-f583-4318-9af7-aa330fb3ca54">
+
+4. Ensure under Settings > Advanced > "Server settings" > "axe Server URL" is pointing to the cdc dequecloud url
+
+5. You can view all previously saved tests so when you go to "Save test" (which is required when running the "Guided Tests") provide a helpful title
+
+<img width="630" alt="Screenshot 2023-05-10 at 19 29 09" src="https://github.com/CDCgov/prime-simplereport/assets/20211771/4d41dea5-00d9-4ae8-be5d-72839273c948">
+
+
 ## 💡 Lighthouse Testing
 
 ### Background
