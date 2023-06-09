@@ -85,4 +85,6 @@ AzureDiagnostics
 
 To do so, you can run the psql connection command with a `-c` containing the query you want to run, then pipe that into a file for viewing or export.
 
-`psql "FILL_IN_DB_CONNECTION_DETAILS" -c "select userid::regrole, dbid, query from pg_stat_statements order by (blk_read_time+blk_write_time)/calls desc limit 10;" > /export/io_intensive_queries.txt`
+```
+psql "FILL_IN_DB_CONNECTION_DETAILS" -c "select userid::regrole, dbid, query from pg_stat_statements order by (blk_read_time+blk_write_time)/calls desc limit 10;" > /export/io_intensive_queries.txt
+```
