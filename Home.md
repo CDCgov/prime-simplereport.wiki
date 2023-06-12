@@ -6,6 +6,9 @@ Don't forget about the [docs repo wiki](https://github.com/cdcent/simplereport_d
 
 ## Recent Edits
 
+06/12/2023
+- Create [[Database investigation tools]] page
+
 5/25/2023
 - Create [[Update Github Slack user map]] page
 
