@@ -1,6 +1,6 @@
 # PENDING REVIEW
 
-# My database is running slow, and I think queries are the issue
+# Query Performance Investigations
 
 That is a bummer, but it'll be ok! You'll get through this. We've set up a few things to help you get some data about your queries to act on.
 
