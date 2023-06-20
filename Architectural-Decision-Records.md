@@ -110,3 +110,26 @@ A valid solution will ensure that 1) a single  source of truth exists for all en
 ### Consequences
 
 Implementing scheduled automation for Training and Demo will create a prod-like experience for new SimpleReport users, and adding similar automation to Test will create consistency and reliability for e2e tests run against Test. 
+
+# Workflows
+
+## Notification to support team when maintenance banner is updated
+
+**Date:** 06/2032
+
+**Status:** Accepted
+
+
+### Context
+
+As part of the support research effort, it was mentioned that when the banner goes up indicating a prod outage or other active issue with the application’s functionality; the support folks aren't notified and are sometimes taken by surprise. We have an existing GitHub action that we run, so it makes sense to extend that to some sort of notification system that notifies support. This ticket captures the effort to research what notifications make sense / are feasible.
+
+### Decision
+
+The team decided to implement a custom GitHub action that sends a notification email to the support team whenever the maintenance workflow runs successfully and a change to the banner is done. The custom action will be taking advantage of the SimpleReport SendGrid account to send the email. A new API token with restricted email sending access was created for this.
+
+The email notification was chosen over a slack notification because it requires less external dependencies. In order to set up the slack-send action we would need to create an application in the cdc slack workspace. This action is only possible if you are the admin of the workspace and because the workspace expands to the entire cdc organization, getting approvals and coordinating this setup would require more involvement than a notification by email.
+
+### Consequences
+
+An email will be send to the support team as part of the maintenance workflow. The email will indicate whetherthe banner is being displayed or taken down, as well as, the content of the banner itself.
