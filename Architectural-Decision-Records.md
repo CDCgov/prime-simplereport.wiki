@@ -7,6 +7,10 @@
 - [Multiplex changes for Flu A and B](#multiplex-changes-for-flu-a-and-b)
 - [Device Addition Automation and Standardization](#device-addition-automation-and-standardization)
 
+[Workflows](#workflows)
+- [Notification to support team when maintenance banner is updated](Notification to support team when maintenance banner is updated)
+
+
 
 # Database
 
