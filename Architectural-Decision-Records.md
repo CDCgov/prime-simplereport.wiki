@@ -136,4 +136,4 @@ The email notification was chosen over a slack notification because it requires 
 
 ### Consequences
 
-An email will be send to the support team as part of the maintenance workflow. The email will indicate whetherthe banner is being displayed or taken down, as well as, the content of the banner itself.
+An email will be send to the support team as part of the maintenance workflow. The email will indicate whether the banner is being displayed or taken down, as well as, the content of the banner itself.
