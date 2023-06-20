@@ -8,7 +8,7 @@
 - [Device Addition Automation and Standardization](#device-addition-automation-and-standardization)
 
 [Workflows](#workflows)
-- [Notification to support team when maintenance banner is updated](Notification to support team when maintenance banner is updated)
+- [Notification to support team when maintenance banner is updated](#notification-to-support-team-when-maintenance-banner-is-updated)
 
 
 
