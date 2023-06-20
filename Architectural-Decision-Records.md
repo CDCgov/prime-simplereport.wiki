@@ -126,7 +126,7 @@ Implementing scheduled automation for Training and Demo will create a prod-like 
 
 ### Context
 
-As part of the support research effort, it was mentioned that when the banner goes up indicating a prod outage or other active issue with the application’s functionality; the support folks aren't notified and are sometimes taken by surprise. We have an existing GitHub action that we run, so it makes sense to extend that to some sort of notification system that notifies support. This ticket captures the effort to research what notifications make sense / are feasible.
+As part of the support research effort, it was mentioned that when the banner goes up indicating a prod outage or other active issue with the application’s functionality the support folks aren't notified and are sometimes taken by surprise. We have an existing GitHub workflow that takes care of posting and removing the maintenance banner in the application so it makes sense to extend that workflow to include logic that notifies support team of those changes.
 
 ### Decision
 
