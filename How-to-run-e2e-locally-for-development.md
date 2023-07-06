@@ -9,7 +9,7 @@ We use cypress to run e2e locally - without okta or
 
 * once started, run the cyress in either open or headless mode
   * `e2e local headless`: this will run e2e in headless mode (like how ci runs it)
-  * `e2e local open`: this will open the UI for cypress, you will need to run the test sequentially since they depend on each other
+  * `e2e local open`: this will open the UI for cypress, you will need to run the tests sequentially since they depend on each other
 ![image](https://github.com/CDCgov/prime-simplereport/assets/4952042/d2d78705-a918-4821-8069-4d6096d87bd9)
  
 
