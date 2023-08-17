@@ -5,6 +5,8 @@ We welcome contributions to this wiki. All team members are encouraged to write 
 Don't forget about the [docs repo wiki](https://github.com/cdcent/simplereport_docs/wiki) as well - some more sensitive information is kept there.
 
 ## Recent Edits
+08/17/12 
+- Create [[Slack notifications for support escalations]] page
 
 06/12/2023
 - Create [[Database investigation tools]] page
