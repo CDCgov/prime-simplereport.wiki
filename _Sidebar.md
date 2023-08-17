@@ -23,6 +23,7 @@
 * [[User roles]]
 * [[Wiremock]] 
 * [[CSV Uploader]]
+* [[Slack notifications for support escalations]]
 
 # Oncall
 * [[Alert Response]] - When You Know What is Wrong
