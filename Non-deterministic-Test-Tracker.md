@@ -9,3 +9,7 @@ Below, please document any such automated tests. Unit tests, integration tests, 
 ## Tests
 
 A log of flaky tests are kept [here](https://docs.google.com/spreadsheets/d/1jfvvVQfqXZUDiouaB2l1dRDo9vtNQX30s9jNxv28ucU/edit#gid=0)
+
+## Reproducing
+- Java, use [Intellij's repeat until failure](https://www.jetbrains.com/help/idea/run-debug-configuration-junit.html#tests) can help make it troubleshoot
+- Javascript, use [jest's test.each()](https://stackoverflow.com/a/75979095) to repeat the test many times.
