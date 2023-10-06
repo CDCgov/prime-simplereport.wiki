@@ -60,9 +60,10 @@
 * [[Feature Flag Setup]]
 
 # How-To Guides
-* [[Code review and PR conventions]]
 * [[Adding a Developer]]
+* [[Code review and PR conventions]]
 * [[Deploy]]
 * [[Getting Started]]
+* [[LIVD device sync]]
 * [[Removing a developer]]
 * [[Update Touchpoints]]
