@@ -34,6 +34,7 @@ This page provides a walkthrough and tips on how to run a LIVD device sync in pr
    - cross-reference the [LIVD API](https://prime.cdc.gov/api/metadata/livd)
    - check [metabase](https://www.simplereport.gov/metabase/) for the environment you ran the sync in to ensure devices being created don't already exist
    - check the [blocklist](https://github.com/CDCgov/prime-simplereport/blob/295bb12754a8f740634cd16d7a3442d18f5d0216/backend/src/main/java/gov/cdc/usds/simplereport/service/DeviceTypeSyncService.java#L43) to ensure no devices here are being created
+   - a device that is created can be updated in the same sync if they have multiple entries in the LIVD table (i.e. for multiplex devices, or if it has different equipment uids)
 
 4. If the above looks, good hit the following API endpoint `.../api/devices/sync?dryRun=false`
    - As a `curl` command for prod, it would look like:
