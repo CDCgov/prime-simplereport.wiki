@@ -5,6 +5,8 @@
 - [Alerts](#alerts)
 - [Frontend](#Frontend)
 
+A recording in our Engineering Resources Google Drive also walks through some useful places to be aware of in our Azure setup.
+
 ## Application Map
 
 [Application Map](https://portal.azure.com/#@cdc.onmicrosoft.com/resource/subscriptions/7d1e3999-6577-4cd5-b296-f518e5c8e677/resourceGroups/prime-data-hub-prod/providers/microsoft.insights/components/prime-data-hub-prod/applicationMap)
