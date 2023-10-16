@@ -58,6 +58,7 @@
 * [[TestOrder vs TestEvent]]
 * [[ReportStream Integration]]
 * [[Feature Flag Setup]]
+* [[FHIR
 
 # How-To Guides
 * [[Adding a Developer]]
