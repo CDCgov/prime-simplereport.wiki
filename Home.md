@@ -5,6 +5,9 @@ We welcome contributions to this wiki. All team members are encouraged to write 
 Don't forget about the [docs repo wiki](https://github.com/cdcent/simplereport_docs/wiki) as well - some more sensitive information is kept there.
 
 ## Recent Edits
+10/16/2023
+- Create the [[FHIR Resources]] page that lists some useful background for our FHIR implementation and make note of a couple of recordings added to our Google Drive.
+
 10/06/2023
 - Create [[LIVD device sync]] page
 
