@@ -1,6 +1,6 @@
 # Backend Stack Overview
 
-There's a tech talk video of our backend architecture available [here](https://us02web.zoom.us/rec/share/erhDcnWIlRMMoaBglxMTOGtUgKUeNauwjci41fpqL2e1A6ai-vX0OnZHia3SjFOy.Ot7-_Qf5bjvy5ZZj). You'll need to get the password from another engineer on the team.
+There's a tech talk video of our backend architecture available [here](https://us02web.zoom.us/rec/share/erhDcnWIlRMMoaBglxMTOGtUgKUeNauwjci41fpqL2e1A6ai-vX0OnZHia3SjFOy.Ot7-_Qf5bjvy5ZZj). The password is within our Engineering Resources Google Drive.
 
 ## General Structure
 We use a Java SpringBoot application backed by a PostgreSQL database. The frontend and backend interact largely through [GraphQL](https://github.com/CDCgov/prime-simplereport/wiki/GraphQL-Flow), instead of explicitly defined API or REST calls like you've probably seen elsewhere. We do have some direct HTTP calls from the frontend to the backend, but these are largely for unauthenticated endpoints (the patient experience or initial application signup, for example).
