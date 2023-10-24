@@ -15,7 +15,10 @@ Restarting the docker way:
 Restarting the SQL way:
 
 1. run `db-setup/nuke-db.sh`
-2. restart the spring app `gradle bootRun --args='--spring.profiles.active=dev'`
+1. delete the `simple_report_no_phi` database role by running 
+    - `docker exec -it db -U postgres -a simple_report` to get in to PSQL within your docker container
+    - Running `DROP ROLL IF EXISTS 'simple_report_no_phi'
+2. restart the spring app `gradle bootRun --args='--spring.profiles.active=dev'` or via your backend run config
 
 ## Rollbacks
 
