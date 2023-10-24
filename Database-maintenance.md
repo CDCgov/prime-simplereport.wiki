@@ -14,7 +14,7 @@ Restarting the docker way:
 
 Restarting the SQL way:
 
-1. run `db-setup/nuke-db.sh`
+1. In the backend directory, run `db-setup/nuke-db.sh`
 1. delete the `simple_report_no_phi` database role by running 
     - `docker exec -it db -U postgres -a simple_report` to get in to PSQL within your docker container
     - Running `DROP ROLL IF EXISTS 'simple_report_no_phi'`
