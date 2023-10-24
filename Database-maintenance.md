@@ -18,7 +18,8 @@ Restarting the SQL way:
 1. We need to delete one of the db view roles so that the migration written to add it can recreate it. Delete the `simple_report_no_phi` database role by running 
     - `docker exec -it db psql -U postgres -a simple_report` to get in to psql within your docker container
     - Running `DROP ROLE IF EXISTS simple_report_no_phi;` and then `quit` to get out of psql.
-2. restart the spring app `gradle bootRun --args='--spring.profiles.active=dev'` or via your backend run config. If you regularly run the Okta-enabled backend, you may want to run the one without Okta first so that you reload the default dummy orgs into your local db.
+2. Restart the spring app `gradle bootRun --args='--spring.profiles.active=dev'` or via the provided backend run configs. 
+    - If you regularly run the Okta-enabled backend, you may want to run the one without Okta first so that you reload the default dummy orgs into your local db.
 
 ## Rollbacks
 
