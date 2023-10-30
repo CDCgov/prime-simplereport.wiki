@@ -4,7 +4,7 @@
 When running in record mode, WireMock acts as a proxy for all your requests to the third-party service and generates mappings based off the actual responses from the service. In later runnings of the test, WireMock will serve up the mappings instead of calling the third party service again. (This is particularly important with Okta because we're rate-limited and they don't have a test instance, so we can't just hit a real Okta endpoint every time we want to run a test.)
 
 ## Generating new mappings
-### Using wiremock studio
+### Using wiremock studio (DEPRECATED)
 Wiremock studio offers a full UI to assist in creating, recording, and modifying existing stubs. To get started follow the simple [getting started guide](https://wiremock.org/studio/docs/getting-started/desktop/). 
 #### Creating new stubs
 In the UI, you may create the new [stubs](https://wiremock.org/studio/docs/stubbing/) with ease and even add [request matching](https://wiremock.org/studio/docs/request-matching/matcher-types/) on different parts of the url, headers, or body of the request .
@@ -23,22 +23,25 @@ You can now create a new mock api, go to stubs, and then import the file.
 
 Similarly, once complete with modifying the stubs, you can [export](https://wiremock.org/studio/docs/import-export/wiremock/) the stubs using wiremock studio and just simply place it back in the correct `mapping` folder. 
 
-### Using wiremock standalone
+### Using wiremock standalone (RECOMMENDED)
 If you are writing a new Cypress test for a flow that uses an external service, you can generate new mappings by using Wiremock's [recording feature](http://wiremock.org/docs/record-playback/). To use it, start Wiremock in [standalone mode](http://wiremock.org/docs/running-standalone/):
+- [Download wiremock](https://wiremock.org/docs/download-and-installation/). There should be a link at the very bottom of that page to download the wiremock jar file.
+- Move the downloaded jar file to the root of the `prime-simplereport` directory
+- Start wiremock
+  - the jar filename may be different based on the version you are using
 ```
-cd frontend
-./cypress/support/wiremock/download-wiremock.sh
-./cypress/support/wiremock/start-wiremock.sh
+java -jar ./wiremock-standalone-3.2.0.jar --local-response-templating --port 8088 --root-dir ./wiremock/stubs/$1
 ```
-Then navigate to http://localhost:8088/__admin/recorder. That will open a page where you can point Wiremock at the external service you wish to record for. You'll then need to configure the app to point at Wiremock for the service, which will then proxy the requests to the real service through the recorder. For example, if you are generating mappings for Okta, you would set the following in `application-local.yml`:
+- Then navigate to http://localhost:8088/__admin/recorder. That will open a page where you can point Wiremock at the external service you wish to record for. You'll then need to configure the app to point at Wiremock for the service, which will then proxy the requests to the real service through the recorder. For example, if you are generating mappings for Okta, you would set the following in `application-local.yml`:
 ```
 okta:
   client:
     org-url: http://localhost:8088
 ```
-And point the Wiremock recorder at https://hhs-prime.oktapreview.com. **NOTE:** since Okta requires https, you'll need to run the backend with the following environment variable `OKTA_TESTING_DISABLEHTTPSCHECK=true` (or serve Wiremock via https if you wanna get real fancy)
+- Point the Wiremock recorder at https://hhs-prime.oktapreview.com. **NOTE:** since Okta requires https, you'll need to run the backend with the following environment variable `OKTA_TESTING_DISABLEHTTPSCHECK=true` (or serve Wiremock via https if you wanna get real fancy)
+- Start the backend and frontend with `Okta local` configurations
 
-Then you can open up the app in your browser and take whatever actions you plan on doing in the test (or write the test first and actually run it). When you're done, click "Stop" on the Wiremock recording page. Your new mappings should then appear in `frontend/cypress/stubs`! You can then organize them into their own subfolder (see existing mappings for example).
+- Then you can open up the app in your browser and take whatever actions you plan on doing in the test (or write the test first and actually run it). When you're done, click "Stop" on the Wiremock recording page. Your new mappings should then appear in `frontend/cypress/stubs`! You can then organize them into their own subfolder (see existing mappings for example).
 
 You may need to make adjustments to make the mappings a little more broad so that they can cover more test cases, for example by using regex matching. See the doc pages on [stubbing](http://wiremock.org/docs/stubbing/) and [request matching](http://wiremock.org/docs/request-matching/) for more info on this.
 
