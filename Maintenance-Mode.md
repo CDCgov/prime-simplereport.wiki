@@ -1,5 +1,7 @@
 In the course of oncall work, you may need to enable the maintenance banner to announce an outage or issue to end users. 
 
+[Document on maintenance banner copy guidelines/suggestions.](https://docs.google.com/spreadsheets/d/12ZgrNl7Cdnxd-T1nO7XDuiSVVLKH7sOkfGYJ_wYtjro/edit#gid=389599023).
+
 **To enable the banner:**
 
 1. Find the Maintenance Mode [Github action](https://github.com/CDCgov/prime-simplereport/actions/workflows/maintenance.yml)
