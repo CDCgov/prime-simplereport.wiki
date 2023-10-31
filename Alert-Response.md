@@ -6,6 +6,8 @@ Don't forget the on-call engineer also needs to address any support requests dur
 
 Are you getting a ton of alerts and not sure what to do? [See our escalation policy](https://github.com/cdcent/simplereport_docs/wiki/On-call-Escalation).
 
+Don't forget to put up the [maintenance banner](https://github.com/CDCgov/prime-simplereport/wiki/Maintenance-Mode) if needed.
+
 ## Table of Contents
 * [10+ DB queries with durations over 1.25s in the past 5 minutes](#10-db-queries-with-durations-over-125s-in-the-past-5-minutes)
 * [GraphQL query validation failures](#graphql-query-validation-failures)
