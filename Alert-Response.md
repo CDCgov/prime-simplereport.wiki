@@ -92,7 +92,7 @@ It is recommended to check the following:
 The ReportStream Batched Publisher has a built-in timer function, `QueueBatchedReportStreamUploader`. The function was successfully triggered, but failed to either pull messages from the queue, or properly perform an upload.
 
 **What Should You Do?**
-* Check the [function history](https://portal.azure.com/#blade/WebsitesExtension/FunctionMenuBlade/monitor/resourceId/%2Fsubscriptions%2F7d1e3999-6577-4cd5-b296-f518e5c8e677%2FresourceGroups%2Fprime-simple-report-prod%2Fproviders%2FMicrosoft.Web%2Fsites%2Freportstream-batched-publisher-prod%2Ffunctions%2FQueueBatchedReportStreamUploader). You can see at a glance what the most recent set of runs looks like.
+* Check the [function history](https://portal.azure.com/#view/WebsitesExtension/FunctionMenuBlade/~/monitor/resourceId/%2Fsubscriptions%2F7d1e3999-6577-4cd5-b296-f518e5c8e677%2FresourceGroups%2Fprime-simple-report-prod%2Fproviders%2FMicrosoft.Web%2Fsites%2Frs-batch-publisher-prod%2Ffunctions%2FQueueBatchedReportStreamUploader). You can see at a glance what the most recent set of runs looks like.
 * For the failed run, take note of the **Operation Id**. You can cross-reference this value in **Application Insights** to get a better picture of what caused the failure.
 * If necessary, reach out to the ReportStream team. We will need to confirm whether the issue is on the SimpleReport side, or whether it originates from ReportStream.
 
