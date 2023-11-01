@@ -86,7 +86,7 @@ It is recommended to check the following:
 
 
 ## QueueBatchedReportStreamUploader failed to successfully complete
-**Affected Component:** `reportstream-batched-publisher-prod` [function app](https://portal.azure.com/#@cdc.onmicrosoft.com/resource/subscriptions/7d1e3999-6577-4cd5-b296-f518e5c8e677/resourceGroups/prime-simple-report-prod/providers/Microsoft.Web/sites/rs-batch-publisher-prod/appServices)
+**Affected Component:** Look for the Function App resource > `rs-batch-publisher-prod` 
 
 **What Went Wrong?**
 The ReportStream Batched Publisher has a built-in timer function, `QueueBatchedReportStreamUploader`. The function was successfully triggered, but failed to either pull messages from the queue, or properly perform an upload.
