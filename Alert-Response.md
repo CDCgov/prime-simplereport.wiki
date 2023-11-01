@@ -81,12 +81,10 @@ It is recommended to check the following:
   - click the "Overview" tab to explore the graphs for failed requests, etc...
   - click the "Failures" tab to explore the 500 failures and it may be helpful to get the call stack of the errors
 
-
 ***
 
-
 ## QueueBatchedReportStreamUploader failed to successfully complete
-**Affected Component:** Look for the Function App resource > `rs-batch-publisher-prod` 
+**Affected Component:** `rs-batch-publisher-prod` [function app](https://portal.azure.com/#@cdc.onmicrosoft.com/resource/subscriptions/7d1e3999-6577-4cd5-b296-f518e5c8e677/resourceGroups/prime-simple-report-prod/providers/Microsoft.Web/sites/rs-batch-publisher-prod/appServices)
 
 **What Went Wrong?**
 The ReportStream Batched Publisher has a built-in timer function, `QueueBatchedReportStreamUploader`. The function was successfully triggered, but failed to either pull messages from the queue, or properly perform an upload.
@@ -101,14 +99,14 @@ The ReportStream Batched Publisher has a built-in timer function, `QueueBatchedR
 
 
 ## QueueBatchedReportStreamUploader is not triggering on schedule
-**Affected Component:** `reportstream-batched-publisher-prod` [function app](https://portal.azure.com/#@cdc.onmicrosoft.com/resource/subscriptions/7d1e3999-6577-4cd5-b296-f518e5c8e677/resourceGroups/prime-simple-report-prod/providers/Microsoft.Web/sites/reportstream-batched-publisher-prod/appServices)
+**Affected Component:** `rs-batch-publisher-prod` [function app](https://portal.azure.com/#@cdc.onmicrosoft.com/resource/subscriptions/7d1e3999-6577-4cd5-b296-f518e5c8e677/resourceGroups/prime-simple-report-prod/providers/Microsoft.Web/sites/rs-batch-publisher-prod/appServices)
 
 **What Went Wrong?**
 The ReportStream Batched Publisher has a built-in timer function, `QueueBatchedReportStreamUploader`. If this alert fires, chances are high that the code for the function is missing or corrupt.
 
 **What Should You Do?**
-* Check the [function history](https://portal.azure.com/#blade/WebsitesExtension/FunctionMenuBlade/monitor/resourceId/%2Fsubscriptions%2F7d1e3999-6577-4cd5-b296-f518e5c8e677%2FresourceGroups%2Fprime-simple-report-prod%2Fproviders%2FMicrosoft.Web%2Fsites%2Freportstream-batched-publisher-prod%2Ffunctions%2FQueueBatchedReportStreamUploader). You can see at a glance what the most recent set of runs looks like. Runs should take place every two minutes; a gap of longer than this confirms that the fired alert is valid.
-* Take a look at the [Code + Test](https://portal.azure.com/#blade/WebsitesExtension/FunctionMenuBlade/code/resourceId/%2Fsubscriptions%2F7d1e3999-6577-4cd5-b296-f518e5c8e677%2FresourceGroups%2Fprime-simple-report-prod%2Fproviders%2FMicrosoft.Web%2Fsites%2Freportstream-batched-publisher-prod%2Ffunctions%2FQueueBatchedReportStreamUploader) pane. Ensure that the files present here match what currently exists in the codebase.
+* Check the [function history](https://portal.azure.com/#view/WebsitesExtension/FunctionMenuBlade/~/monitor/resourceId/%2Fsubscriptions%2F7d1e3999-6577-4cd5-b296-f518e5c8e677%2FresourceGroups%2Fprime-simple-report-prod%2Fproviders%2FMicrosoft.Web%2Fsites%2Frs-batch-publisher-prod%2Ffunctions%2FQueueBatchedReportStreamUploader). You can see at a glance what the most recent set of runs looks like. Runs should take place every two minutes; a gap of longer than this confirms that the fired alert is valid.
+* Take a look at the [Code + Test](https://portal.azure.com/#view/WebsitesExtension/FunctionMenuBlade/~/code/resourceId/%2Fsubscriptions%2F7d1e3999-6577-4cd5-b296-f518e5c8e677%2FresourceGroups%2Fprime-simple-report-prod%2Fproviders%2FMicrosoft.Web%2Fsites%2Frs-batch-publisher-prod%2Ffunctions%2FQueueBatchedReportStreamUploader) pane. Ensure that the files present here match what currently exists in the codebase.
 * If there are discrepancies between what files _should be_ present, and what files _are_ present, re-deploy the functions using the corresponding GitHub Action.
 
 
