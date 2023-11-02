@@ -12,7 +12,7 @@ For general information about our ReportStream connection, see [[ReportStream In
 # Detailed Investigation Guide
 First, log into your CDC superuser account.
 
-Navigate to the function app [reportstream-batched-publisher-prod](https://portal.azure.com/#@cdc.onmicrosoft.com/resource/subscriptions/7d1e3999-6577-4cd5-b296-f518e5c8e677/resourceGroups/prime-simple-report-prod/providers/Microsoft.Web/sites/reportstream-batched-publisher-prod/appServices). 
+Navigate to the function app [rs-batch-publisher-prod](https://portal.azure.com/#@cdc.onmicrosoft.com/resource/subscriptions/7d1e3999-6577-4cd5-b296-f518e5c8e677/resourceGroups/prime-simple-report-prod/providers/Microsoft.Web/sites/reportstream-batched-publisher-prod/appServices) . 
 
 Then, navigate to "functions" on the left-hand side:
 <img width="1505" alt="Screen Shot 2022-07-25 at 3 10 37 PM" src="https://user-images.githubusercontent.com/80282552/180882436-7dbcd66c-b17f-4a80-ae14-96b24039be2b.png">
