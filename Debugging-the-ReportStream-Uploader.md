@@ -12,19 +12,16 @@ For general information about our ReportStream connection, see [[ReportStream In
 # Detailed Investigation Guide
 First, log into your CDC superuser account.
 
-Navigate to the function app [rs-batch-publisher-prod](https://portal.azure.com/#@cdc.onmicrosoft.com/resource/subscriptions/7d1e3999-6577-4cd5-b296-f518e5c8e677/resourceGroups/prime-simple-report-prod/providers/Microsoft.Web/sites/reportstream-batched-publisher-prod/appServices) . 
+Navigate to the function app [rs-batch-publisher-prod](https://portal.azure.com/#@cdc.onmicrosoft.com/resource/subscriptions/7d1e3999-6577-4cd5-b296-f518e5c8e677/resourceGroups/prime-simple-report-prod/providers/Microsoft.Web/sites/rs-batch-publisher-prod/appServices) and click on ["QueueBatchedReportStreamUploader"](https://portal.azure.com/#view/WebsitesExtension/FunctionMenuBlade/~/monitor/resourceId/%2Fsubscriptions%2F7d1e3999-6577-4cd5-b296-f518e5c8e677%2FresourceGroups%2Fprime-simple-report-prod%2Fproviders%2FMicrosoft.Web%2Fsites%2Frs-batch-publisher-prod%2Ffunctions%2FQueueBatchedReportStreamUploader):
 
-Then, navigate to "functions" on the left-hand side:
-<img width="1505" alt="Screen Shot 2022-07-25 at 3 10 37 PM" src="https://user-images.githubusercontent.com/80282552/180882436-7dbcd66c-b17f-4a80-ae14-96b24039be2b.png">
-
-Click on ["QueueBatchedReportStreamUploader"](https://portal.azure.com/#view/WebsitesExtension/FunctionMenuBlade/~/functionOverview/resourceId/%2Fsubscriptions%2F7d1e3999-6577-4cd5-b296-f518e5c8e677%2FresourceGroups%2Fprime-simple-report-prod%2Fproviders%2FMicrosoft.Web%2Fsites%2Freportstream-batched-publisher-prod%2Ffunctions%2FQueueBatchedReportStreamUploader):
-<img width="1175" alt="Screen Shot 2022-07-25 at 3 13 20 PM" src="https://user-images.githubusercontent.com/80282552/180882869-7e934cfc-9e68-4ded-bf40-72c417b8625c.png">
+<img width="1438" alt="Screenshot 2023-11-02 at 12 34 43 PM" src="https://github.com/CDCgov/prime-simplereport/assets/29645040/77ca60f4-4adb-42a8-b364-7b1bf90f8944">
 
 This will bring you to a page with basic monitoring information.
-<img width="1293" alt="Screen Shot 2022-07-25 at 3 14 00 PM" src="https://user-images.githubusercontent.com/80282552/180882915-5a185ee7-3eb3-47eb-bf31-d5bd848081da.png">
 
-To see recent runs, click ["monitor"](https://portal.azure.com/#view/WebsitesExtension/FunctionMenuBlade/~/monitor/resourceId/%2Fsubscriptions%2F7d1e3999-6577-4cd5-b296-f518e5c8e677%2FresourceGroups%2Fprime-simple-report-prod%2Fproviders%2FMicrosoft.Web%2Fsites%2Freportstream-batched-publisher-prod%2Ffunctions%2FQueueBatchedReportStreamUploader) on the navigation bar:
-<img width="1056" alt="Screen Shot 2022-07-25 at 3 14 58 PM" src="https://user-images.githubusercontent.com/80282552/180883088-b12f7b9b-d24c-40b6-8698-cb446bad0c49.png">
+<img width="1438" alt="Screenshot 2023-11-02 at 12 35 17 PM" src="https://github.com/CDCgov/prime-simplereport/assets/29645040/be08ca5f-a7a3-462b-a19e-dd04888ab83d">
+
+To see recent runs, click ["monitor"](https://portal.azure.com/#view/WebsitesExtension/FunctionMenuBlade/~/monitor/resourceId/%2Fsubscriptions%2F7d1e3999-6577-4cd5-b296-f518e5c8e677%2FresourceGroups%2Fprime-simple-report-prod%2Fproviders%2FMicrosoft.Web%2Fsites%2Frs-batch-publisher-prod%2Ffunctions%2FQueueBatchedReportStreamUploader) on the navigation bar:
+<img width="1425" alt="Screenshot 2023-11-02 at 12 36 07 PM" src="https://github.com/CDCgov/prime-simplereport/assets/29645040/6145ff47-88a8-410e-a38e-a2f322ca1c7f">
 
 This will bring you to a screen with a list of the 20 most recent runs, and you can see at a glance if these were successes or failures.
 
@@ -44,8 +41,8 @@ On the left-hand side, look for "Queues" and then select "test-event-publishing"
 Tada! That's our storage queue. Clicking on a message's ID will pull up a more detailed view that enables you to see the actual message text.
 
 ## Viewing the configuration
-The secrets and configuration settings for the function application are in the ["Configuration"](https://portal.azure.com/#@cdc.onmicrosoft.com/resource/subscriptions/7d1e3999-6577-4cd5-b296-f518e5c8e677/resourceGroups/prime-simple-report-prod/providers/Microsoft.Web/sites/reportstream-batched-publisher-prod/configuration) section of the main function application:
-<img width="1750" alt="Screen Shot 2022-07-25 at 3 50 50 PM" src="https://user-images.githubusercontent.com/80282552/180887919-018f110b-c511-4861-a388-a565fb695347.png">
+The secrets and configuration settings for the function application are in the ["Configuration"](https://portal.azure.com/#@cdc.onmicrosoft.com/resource/subscriptions/7d1e3999-6577-4cd5-b296-f518e5c8e677/resourceGroups/prime-simple-report-prod/providers/Microsoft.Web/sites/rs-batch-publisher-prod/configuration) section of the main function application:
+<img width="1436" alt="Screenshot 2023-11-02 at 12 37 34 PM" src="https://github.com/CDCgov/prime-simplereport/assets/29645040/a18a2e68-5657-41de-a9b9-334a7f42832e">
 
 Please do not edit these values directly in Azure! If you do, your changes will be overwritten on the next deployment as we also encapsulate these values in [Terraform](https://github.com/CDCgov/prime-simplereport/blob/72587ba4efdd04a4e7b02e4a19062a64ccd4a4e7/ops/services/app_functions/report_stream_batched_publisher/infra/main.tf#L73-L73).
 
