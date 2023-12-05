@@ -6,7 +6,7 @@ SimpleReport uses a continuous deployment (CD) deployment process
 
 Once a PR is merged into `main`, the changes are deployed following the process below:
 
-![SimpleReport's continuous deployment (CD) process](https://github.com/CDCgov/prime-simplereport/assets/4952042/231a3d47-2cec-4c9e-9341-06f25b1acfc6)
+![SimpleReport's continuous deployment (CD) process](https://github.com/CDCgov/prime-simplereport/assets/4952042/03fe5e12-3371-48d5-bb4e-01f8142334a7)
 
 
 ## Revert to a Previous Release
