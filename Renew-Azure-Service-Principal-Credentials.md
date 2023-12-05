@@ -8,6 +8,6 @@ To get new service principal credentials, ask our team leads for help contacting
 
 ## Where do I put these?
 
-To update the service principle credentials, update the `AZURE_CREDENTIALS` secret in our GitHub actions.
+To update the service principle credentials, update the azure credentials and the terraform arm client secrets in our GitHub actions.
 
 For formatting, you can refer to the [Github Azure login](https://github.com/Azure/login#login-with-a-service-principal-secret) docs.
