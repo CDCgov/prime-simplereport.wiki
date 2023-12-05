@@ -4,8 +4,10 @@ Our service credentials are used in our automated pipelines; without these crede
 
 ## Where to get them
 
-To get new service principal credentials, ask our team leads for help getting into contact with an admin that can generate these credentials, and reach out to the `proj-cdc-prime-devops` slack channel for support.
+To get new service principal credentials, ask our team leads for help contacting an admin who can generate these credentials, and contact the `proj-cdc-prime-devops` slack channel for support.
 
 ## Where do I put these?
 
-To update the service principle credentials, update the `AZURE_CREDENTIALS` secret in our Github actions.
+To update the service principle credentials, update the `AZURE_CREDENTIALS` secret in our GitHub actions.
+
+For formatting, you can refer to the [Github Azure login](https://github.com/Azure/login#login-with-a-service-principal-secret) docs.
