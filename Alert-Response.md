@@ -112,6 +112,12 @@ The ReportStream Batched Publisher has a built-in timer function, `QueueBatchedR
 
 ***
 
+## Prod deploy health alert
+**Affected Component:** We set up a post-prod deploy health check workflow that fires up [a Selenium browser](https://www.selenium.dev/) to ping a frontend page at `/app/health/deploy-smoke-test`. That page returns a success / failure status based on the status of `/api/actuator/health/backend-and-db-smoke-test` to verify the front and backend can talk to each other after a deploy.
+
+**What Should You Do?**
+* If you see an alert relating to the health of the app post prod deploy, verify that these pages load with the UP / success statuses. Otherwise, check to see that the deploy didn't break communication between the front and backends either some sort of terraform config / Azure change.
+
 
 ## Twilio Alert
 
