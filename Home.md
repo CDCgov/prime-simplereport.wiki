@@ -5,6 +5,9 @@ We welcome contributions to this wiki. All team members are encouraged to write 
 Don't forget about the [docs repo wiki](https://github.com/cdcent/simplereport_docs/wiki) as well - some more sensitive information is kept there.
 
 ## Recent Edits
+12/15/2023
+- Added a subsection about [the post-prod deploy alert](https://github.com/CDCgov/prime-simplereport/wiki/Alert-Response#prod-deploy-health-alert) 
+
 10/24/2023
 - Update the [[Database maintenance]] db nuke instructions to compile / build correctly.
 
