@@ -1,0 +1,1 @@
+See the writeup details here: https://github.com/cdcent/simplereport_docs/wiki/E2E-Okta-Integration
