@@ -5,6 +5,9 @@ We welcome contributions to this wiki. All team members are encouraged to write 
 Don't forget about the [docs repo wiki](https://github.com/cdcent/simplereport_docs/wiki) as well - some more sensitive information is kept there.
 
 ## Recent Edits
+12/19/2023
+- Added a page for our E2E Okta Integration that links to the actual writeup in the CDC Enterprise repo
+
 12/15/2023
 - Added a subsection about [the post-prod deploy alert](https://github.com/CDCgov/prime-simplereport/wiki/Alert-Response#prod-deploy-health-alert) 
 
