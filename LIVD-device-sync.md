@@ -24,10 +24,11 @@ This page provides a walkthrough and tips on how to run a LIVD device sync in pr
    - Run a new query
      ```
       traces
-      | where message contains "device created" or message contains "updating device"
+      | where message has "device created" or message has "updating device"
      ```
-     
-     <img width="949" alt="Screenshot 2023-10-06 at 11 02 59" src="https://github.com/CDCgov/prime-simplereport/assets/20211771/85144f00-068a-42bf-8bfb-c1b6f4acf739">
+
+<img width="909" alt="Screenshot 2023-12-19 at 12 36 26" src="https://github.com/CDCgov/prime-simplereport/assets/20211771/dc903b59-5dd9-4403-8353-ef21cf9af284">
+
 
 
 3. Check some of the devices being updated and created to make sure they look correct. Things to check:
