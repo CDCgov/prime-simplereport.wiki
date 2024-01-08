@@ -27,12 +27,13 @@ The url for each environment follows the pattern `{env}.simplereport.gov/app`.
 * `dev2`
 * `dev3`
 * `dev4`
-* `dev4`
-* `dev4`
+* `dev5`
+* `dev6`
+* `dev7`
 
 **Update Strategy:** These environments are updated on-demand with GitHub Actions. They should not be relied upon to be in sync with `main`.
 
-**Intended Use:** Developers should use these environments to test enhancements and bug fixes, and to verify deployment behavior in a cloud environment. This environment's data is volatile, and should not be relied upon for feature testing or demonstration.
+**Intended Use:** Developers should use these environments to test enhancements and bug fixes and to verify deployment behavior in a cloud environment. This environment's data is volatile and should not be relied upon for feature testing or demonstration.
 
 ## Testing Environments
 **Name:** `test`
@@ -40,7 +41,7 @@ The url for each environment follows the pattern `{env}.simplereport.gov/app`.
 
 **Update Strategy:** This environment is automatically updated on a push to `main`.
 
-**Intended Use:** Used for automated end-to-end and load testing. This environment's data is volatile, and should not be relied upon for feature testing or demonstration.
+**Intended Use:** Used for automated end-to-end and load testing. This environment's data is volatile and should not be relied upon for feature testing or demonstration.
 
 <br>
 
@@ -48,7 +49,7 @@ The url for each environment follows the pattern `{env}.simplereport.gov/app`.
 
 **Update Strategy:** This environment is updated on-demand with GitHub Actions. It should not be relied upon to be in sync with `main`.
 
-**Intended Use:** Used for security and penetration testing, including by automated toolsets. To facilitate testing, alerting is disabled in this environment. This environment's data is volatile, and should not be relied upon for feature testing or demonstration.
+**Intended Use:** Used for security and penetration testing, including by automated toolsets. Alerting is disabled in this environment to facilitate testing. This environment's data is volatile and should not be relied upon for feature testing or demonstration.
 
 ## Training/Demonstration Environments
 
@@ -56,7 +57,7 @@ The url for each environment follows the pattern `{env}.simplereport.gov/app`.
 
 **Update Strategy:** This environment is automatically updated on a push to `main`, contingent on a successful automated deployment to `stg`.
 
-**Intended Use:** Used externally by potential and onboarding users to get a better understanding of the product. This environment's data is ephemeral; the database is wiped and re-seeded every 24 hours.
+**Intended Use:** Used externally by potential and onboarding users to better understand the product. This environment's data is ephemeral; the database is wiped and re-seeded every 24 hours.
 
 <br>
 
