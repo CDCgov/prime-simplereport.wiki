@@ -110,15 +110,15 @@ If the above errors persist, or if additional errors result, modify your Terrafo
 1. Update the `Makefile` to include the new environment within the `.valid-env-%` target.
 1. Within GitHub, update the Wiki page "Cloud Environments" with information about the new environment.
 1. Push your completed branch to the `prime-simplereport` repository.
-1. Create a new PR for your changes. It is highly recommended to create this PR as a draft, to allow the suite of automated checks to run.
-1. If checks fail, push required changes. Pay special attention to the Terraform Checks workflow that is run; errors with `terraform fmt` or `terraform validate` will appear here.
+1. Create a new PR for your changes. Creating this PR as a draft is highly recommended to allow the suite of automated checks to run.
+1. If checks fail, push the required changes. Pay special attention to the Terraform Checks workflow that is run; errors with `terraform fmt` or `terraform validate` will appear here.
 1. Closely inspect the results of the `terraform plan` check run as part of the Terraform Checks workflow. This check runs against `prod`, and we do **NOT** want changes made to production unless they are intentional. If something unexpected has changed here, **STOP**, verify your code, and see what has caused the change. (Please don't be afraid to ask for a second set of eyes from a teammate; we're all here to help!)
 1. Once all checks are passing, mark your PR as "Ready for Review", and add reviewers.
 
 ### Phase 6: DNS Association/SSL Binding
 The CDC controls DNS entries for all SimpleReport environments. Modifying these values requires intervention from a CDC representative.
 
-To complete this process, reach out to SimpleReport's DevSecOps lead for assistance. (Currently, that individual is Rin Concordia.)
+To complete this process, contact SimpleReport's DevSecOps lead for assistance. (Currently, that individual is Alis Akers; previously, it was Rin Concordia.)
 
 Detailed steps for this part of the process will be added in a future update to this document.
 
