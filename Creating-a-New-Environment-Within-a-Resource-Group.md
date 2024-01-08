@@ -44,7 +44,7 @@ Once your TF changes are complete, it is *highly recommended* to repeat steps 3-
 
 Once your results are satisfactory, commit your changes to your local branch.
 
-### Phase 2: GitHub Action Changes
+### Phase 2: GitHub Action Changes  (This is very much out of date and needs attention)
 1. Copy a `deploy<Env>.yml` file from `.github/workflows` that you wish to use for a base. (As an example, if you wish to create `dev5`, copy `deployDev.yml` or `deployDev2.yml`.)
 1. Paste this file into `.github/workflows`, renaming it to incorporate the name of the new environment of your choosing.
 1. Scan the file for any non-parameterized instances the source environment name, changing them as necessary.
