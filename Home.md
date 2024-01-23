@@ -2,11 +2,11 @@ Welcome to the SimpleReport wiki!
 
 We welcome contributions to this wiki. All team members are encouraged to write new docs, edit out-of-date docs, reorganize, and explore.
 
-Don't forget about the [docs repo wiki](https://github.com/cdcent/simplereport_docs/wiki) as well - some more sensitive information is kept there.
+Remember the [docs repo wiki](https://github.com/cdcent/simplereport_docs/wiki); some more sensitive information is kept there.
 
 ## Recent Edits
 01/23/2024
-- Updated [Swapping slots](https://github.com/CDCgov/prime-simplereport/wiki/Swapping-Slots)
+- Updated [[Swapping slots]]
 
 12/19/2023
 - Added a page for our [E2E Okta Integration](https://github.com/CDCgov/prime-simplereport/wiki/Okta-E2E-Integration)
