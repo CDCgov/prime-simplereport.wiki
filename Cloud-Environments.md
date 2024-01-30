@@ -15,7 +15,6 @@ SimpleReport is spread across multiple environments for the purposes of developm
 |   dev4   |   [/app/static/commit.txt](https://dev4.simplereport.gov/app/static/commit.txt)   |   [/api/actuator/info](https://dev4.simplereport.gov/api/actuator/info)   |     [Action](#deploy-with-action)     |           Development testing/PR validation before merging to `main`           |
 |   dev5   |   [/app/static/commit.txt](https://dev5.simplereport.gov/app/static/commit.txt)   |   [/api/actuator/info](https://dev5.simplereport.gov/api/actuator/info)   |     [Action](#deploy-with-action)     |           Development testing/PR validation before merging to `main`           |
 |   dev6   |   [/app/static/commit.txt](https://dev6.simplereport.gov/app/static/commit.txt)   |   [/api/actuator/info](https://dev6.simplereport.gov/api/actuator/info)   |     [Action](#deploy-with-action)     |           Development testing/PR validation before merging to `main`           |
-|   dev7   |   [/app/static/commit.txt](https://dev7.simplereport.gov/app/static/commit.txt)   |   [/api/actuator/info](https://dev7.simplereport.gov/api/actuator/info)   |     [Action](#deploy-with-action)     |           Development testing/PR validation before merging to `main`           |
 |   test   |   [/app/static/commit.txt](https://test.simplereport.gov/app/static/commit.txt)   |   [/api/actuator/info](https://test.simplereport.gov/api/actuator/info)   |            Push to `main`             |                   Automated testing agsinst `main` (e2e/load)                  |
 |  pentest | [/app/static/commit.txt](https://pentest.simplereport.gov/app/static/commit.txt)  | [/api/actuator/info](https://pentest.simplereport.gov/api/actuator/info)  |     [Action](#deploy-with-action)     |                   Penetration testing (no alerting enabled)                    |
 
@@ -29,7 +28,6 @@ The url for each environment follows the pattern `{env}.simplereport.gov/app`.
 * `dev4`
 * `dev5`
 * `dev6`
-* `dev7`
 
 **Update Strategy:** These environments are updated on-demand with GitHub Actions. They should not be relied upon to be in sync with `main`.
 
