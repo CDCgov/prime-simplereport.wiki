@@ -46,5 +46,5 @@ The secrets and configuration settings for the function application are in the [
 
 Please do not edit these values directly in Azure! If you do, your changes will be overwritten on the next deployment as we also encapsulate these values in [Terraform](https://github.com/CDCgov/prime-simplereport/blob/72587ba4efdd04a4e7b02e4a19062a64ccd4a4e7/ops/services/app_functions/report_stream_batched_publisher/infra/main.tf#L73-L73).
 
-# Resending Messages
-Sometimes, we'll be asked to resend test events to ReportStream for reprocessing (either by a public health department or by ReportStream themselves, if there was a pipeline issue). Follow this [guide on the docs repo](https://github.com/usds/prime-simplereport-docs/blob/main/runbooks/Resend%20test%20event%20to%20ReportStream.md) to complete these requests.
+# Investigating pipeline failures
+Some other details about investigating pipeline failures is available in [the docs repo](https://github.com/cdcent/simplereport_docs/wiki/Debugging-failed-RS-message-sends).
