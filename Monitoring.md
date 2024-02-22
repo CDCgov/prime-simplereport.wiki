@@ -5,7 +5,7 @@
 - [Alerts](#alerts)
 - [Frontend](#Frontend)
 
-A recording in our Engineering Resources Google Drive also walks through some useful places to be aware of in our Azure setup.
+A recording in our Engineering Resources Google Drive [here](https://drive.google.com/file/d/1I4EIZKyWKAABhcHNxb084LBn63Uha8eE/view?usp=drive_link) also walks through some useful places to be aware of in our Azure setup 
 
 ## Application Map
 
