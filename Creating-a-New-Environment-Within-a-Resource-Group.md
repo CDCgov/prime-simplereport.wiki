@@ -1,9 +1,16 @@
+***
+
+# **Warning**
+### **If this is used for production regional recovery, create a new state file for the new region and update the new directory to point to the new region.**
+
+***
+
 ## Prerequisites
-* A functional CDC superuser account, with Azure access.
+* A functional CDC superuser account with Azure access.
 * A fresh copy of your SU password, obtained at the beginning of your change window.
 * `terraform` installed on your development environment. Installation instructions can be found at [this link](https://learn.hashicorp.com/tutorials/terraform/install-cli).
 * The Azure CLI installed on your development environment. Installation instructions can be found at [this link](https://docs.microsoft.com/en-us/cli/azure/install-azure-cli).
-* A repository branch on your local machine from which to work. Use a branch that is based on `main`, with no other commits or feature work.
+* A repository branch on your local machine from which to work. Use a branch based on `main`, with no other commits or feature work.
 
 > This document assumes the use of a *nix-based system. Windows users may need to tweak command syntax to suit their needs. As an alternative, Windows users can also leverage the [Windows Subsystem for Linux](https://docs.microsoft.com/en-us/windows/wsl/install) to run commands from a *nix environment within their system.
 
@@ -12,7 +19,7 @@
 ### Phase 1: Terraform Changes
 Each environment within SimpleReport has its own folder within the `ops` subdirectory. These environments are not currently grouped by level; each one is unique. There are future plans to group these into environment level folders, at which time this document will be updated. (Note to self: create this) 
 
-At the time of writing, each environment is slightly different in its Terraform structure, with certain elements that are present or missing depending on environment purpose. There are future plans to refactor our Terraform to enforce standardization across environments, at which time this document will be updated; in the meantime, it is recommended that an environment from the same hierarchical level be used as a source for TF code.
+At the time of writing, each environment is slightly different in its Terraform structure, with certain elements that are present or missing depending on the environment's purpose. There are plans to refactor our Terraform to enforce standardization across environments, at which time this document will be updated; in the meantime, it is recommended that an environment from the same hierarchical level be used as a source for TF code.
 
 > As an example, if a new `dev` environment is to be created, you can source TF code from `dev2`, `dev3`, or `dev4`. Do not use something like `prod` or `test`, as these will produce unpredictable results.
 
