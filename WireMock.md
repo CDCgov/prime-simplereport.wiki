@@ -4,26 +4,7 @@
 When running in record mode, WireMock acts as a proxy for all your requests to the third-party service and generates mappings based off the actual responses from the service. In later runnings of the test, WireMock will serve up the mappings instead of calling the third party service again. (This is particularly important with Okta because we're rate-limited and they don't have a test instance, so we can't just hit a real Okta endpoint every time we want to run a test.)
 
 ## Generating new mappings
-### Using wiremock studio (DEPRECATED)
-Wiremock studio offers a full UI to assist in creating, recording, and modifying existing stubs. To get started follow the simple [getting started guide](https://wiremock.org/studio/docs/getting-started/desktop/). 
-#### Creating new stubs
-In the UI, you may create the new [stubs](https://wiremock.org/studio/docs/stubbing/) with ease and even add [request matching](https://wiremock.org/studio/docs/request-matching/matcher-types/) on different parts of the url, headers, or body of the request .
-
-Once complete with modifying the stubs, you can [export](https://wiremock.org/studio/docs/import-export/wiremock/) the stubs using wiremock studio and just simply place it back in the correct `mapping` folder. 
-
-#### Modifying existing stubs
-In order to modify existing stubs with wiremock studio, you will have to [export](https://wiremock.org/studio/docs/import-export/wiremock/) the existing stubs from wiremock standalone. 
-```
-cd frontend/
-./cypress/support/wiremock/download-wiremock.sh
-./cypress/support/wiremock/start-wiremock.sh folder
-curl --output stubs.json http://localhost:8088/__admin/mappings
-```
-You can now create a new mock api, go to stubs, and then import the file.
-
-Similarly, once complete with modifying the stubs, you can [export](https://wiremock.org/studio/docs/import-export/wiremock/) the stubs using wiremock studio and just simply place it back in the correct `mapping` folder. 
-
-### Using wiremock standalone (RECOMMENDED)
+### Using wiremock standalone
 If you are writing a new Cypress test for a flow that uses an external service, you can generate new mappings by using Wiremock's [recording feature](http://wiremock.org/docs/record-playback/). To use it, start Wiremock in [standalone mode](http://wiremock.org/docs/running-standalone/):
 - [Download wiremock](https://wiremock.org/docs/download-and-installation/). There should be a link at the very bottom of that page to download the wiremock jar file.
 - Move the downloaded jar file to the root of the `prime-simplereport` directory
