@@ -80,6 +80,18 @@ SMARTY_AUTH_TOKEN=
 CYPRESS_BACKEND_URL=https://localhost.simplereport.gov/api
 ```
 
+You'll also need to run the backend locally with the following demo config in your `application-local.yaml`
+
+```
+simple-report:
+  demo-users:
+    default-user:
+      authorization:
+        granted-roles: ADMIN
+    site-admin-emails:
+      - bob@example.com
+```
+
 The `.env` file has a template at `.env.cypress.sample` for running cypress against your local setup or `.env.cypress.remote.sample` to run against a remote environment.
 
 ### Running Cypress
