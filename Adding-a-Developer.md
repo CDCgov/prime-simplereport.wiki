@@ -36,7 +36,7 @@ You need to make sure they've been invited to both Prod and Preview Okta.
 * Add to the following groups:
   * `SR-PROD-ADMINS`
   * `Prime Team Members`
-  * `Prime Okta Admins`
+  * `Prime Okta Admins` (only add if the developer will be in the on-call rotation)
   * `SR-STG-ADMINS`
   * `SR-STG-TENANT:6eaeeb05-e3ab-48e0-a793-b19d71e2302a:NO-ACCESS`
   * `SR-STG-TENANT:6eaeeb05-e3ab-48e0-a793-b19d71e2302a:ADMIN`
