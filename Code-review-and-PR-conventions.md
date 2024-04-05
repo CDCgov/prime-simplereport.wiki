@@ -41,4 +41,4 @@ For most changes (e.g. feature work, dependency updates that affect how the app 
 
 For all changes, please ensure the PR checklist is completed before sending out for review. If you're making UI changes, make sure to screenshot and get approval from a designer or product manager, in addition to engineers.
 
-We require two reviewers per changeset, and you cannot merge until all comments have been reviewed.
+We require two reviewers per changeset in the `prime-simplereport` repo and one reviewer in the `prime-simplereport-site` repo, and you cannot merge until all comments have been reviewed.
