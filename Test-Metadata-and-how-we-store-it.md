@@ -39,7 +39,7 @@ And that's why we need a wiki page to explain it.
 
 We then expanded to support multiplex devices that support multiple diseases. The eng design for this was pretty complicated, but is documented [here](https://docs.google.com/document/d/11QpgPUGDM1HTqHEjae7roeJaynkcJ_15MoQ8jGaTphs/edit#heading=h.gltdn7lhpdmf)
 
-*** A note on our SNOMED codes for positive / negative / inconclusive.
+## A note on our SNOMED codes for positive / negative / inconclusive.
 In day-to-day language, we use "positive" to represent a certain result on a device that indicates the device has picked up some sort of biochemical marker related to a disease and "negative" to indicate the inverse. In public health however, more technical terms are used for higher levels of precision. 
 
 There is a technical difference between a test device reporting a _positive_ result and detecting the presence of antibodies. This difference goes back to the CDC's [condition case definitions](https://ndc.services.cdc.gov/), but a TL;DR is that for all diseases, only certain tests can tell conclusively that a patient has a condition. Since SimpleReport deals primarily with rapid tests, most (though not all!) of our test devices can only report presumptive positives / reactive / detected status of a disease (and the corresponding negative counterparts) rather than a strict positive / negative like we use day-to-day. The exception is some of our RT-PCR devices for COVID (there may be others once you're reading this!) that can report strict positives, but generally, our devices technically report detected status and not positive ones.
