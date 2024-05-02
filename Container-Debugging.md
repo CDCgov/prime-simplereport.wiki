@@ -18,7 +18,7 @@ The correct option is highlighted below:
 ![Screen Shot 2022-07-18 at 5 35 47 PM](https://user-images.githubusercontent.com/93527746/179629582-49a586c8-a0cd-4112-b319-241675bea0d9.png)
 
 ## Step 4: Choose Your Tool
-You will be presented with a collection of tool blades along the left sidebar. "Container Crash" keeps a record of recent container crashes, and is a great place to see, at-a-glance, what may be causing the problem.
+You will be presented with a collection of tool blades along the left sidebar. "Container Issues" keeps a record of recent container crashes, and is a great place to see, at-a-glance, what may be causing the problem.
 
 # Deployment Debugging
 If you run into continued deployment failures for an environment, use the above process on the `staging` slot's App Service. The "Container Crash" blade will indicate exactly why a container is failing to start.
