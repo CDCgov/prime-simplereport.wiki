@@ -69,3 +69,4 @@
 * [[LIVD device sync]]
 * [[Removing a developer]]
 * [[Update Touchpoints]]
+* [[How to Review and Test Pull Requests]]
