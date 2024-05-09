@@ -1,4 +1,4 @@
-## How to review Pull Requests that involve terraform changes.
+## How to review Pull Requests that include terraform changes.
 
 Select Details to the right of Terraform Checks / check-terraform-formatting (pull_request)
 
