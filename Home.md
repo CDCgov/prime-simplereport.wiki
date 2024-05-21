@@ -5,6 +5,9 @@ We welcome contributions to this wiki. All team members are encouraged to write 
 Remember the [docs repo wiki](https://github.com/cdcent/simplereport_docs/wiki); some more sensitive information is kept there.
 
 ## Recent Edits
+05/09/24
+- Added a page on [how to test terraform PR's](https://github.com/CDCgov/prime-simplereport/wiki/How-to-Review-and-Test-Pull-Requests-with-Terraform-Changes)
+
 04/09/2024
 - Added a note on [how we handle SNOMED codes](https://github.com/CDCgov/prime-simplereport/wiki/Test-Metadata-and-how-we-store-it#a-note-on-how-we-represent-positive--negative--inconclusive-results)
 
