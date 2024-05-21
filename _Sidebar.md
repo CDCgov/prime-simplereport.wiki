@@ -41,6 +41,7 @@
 * [[Creating a New Environment Within a Resource Group]]
 * [[How to Add and Use Environment Variables in Azure]]
 * [[Web Application Firewall (WAF) Troubleshooting and Maintenance]]
+* [[How to Review and Test Pull Requests with Terraform Changes]]
 
 # How It Works
 * [[Accessibility Auditing]]
