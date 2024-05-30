@@ -17,7 +17,7 @@ Don't forget to put up the [maintenance banner](https://github.com/CDCgov/prime-
 * [QueueBatchedReportStreamUploader is not triggering on schedule](#queuebatchedreportstreamuploader-is-not-triggering-on-schedule)
 * [Twilio Alert](#twilio-alert)
 * [Prod deploy health alert](#prod-deploy-health-alert)
-
+* [CDC Redirect Alert](#cdc-redirect-alert)
 ***
 
 
@@ -118,6 +118,12 @@ The ReportStream Batched Publisher has a built-in timer function, `QueueBatchedR
 **What Should You Do?**
 * Verify that the health pages load with the UP / success statuses. If they don't, check to see that the deploy didn't break communication between the front and backends. This will probably be caused by a change to the Terraform config in a recent commit or some sort of manual Azure change.
 
+## CDC Redirect Alert
+**Affected Component:** We have healthchecks setup in Azure for a number of URLs corresponding to SimpleReport, one of them is simplereport.cdc.gov (which redirects to simplereport.gov).  The infrastructure for this endpoint/redirect sits outside of SimpleReport and is not something we can directly affect.
+
+**What Should You Do?**
+* Most of these alerts are intermittent and will be automatically resolved by PagerDuty/Azure.
+* If the alert does not autoresolve within a matter of minutes (most resolve within 5-10 minutes) escalate via email to the CDC team that owns this infrastructure (TODO: get an email for escalation)
 
 ## Twilio Alert
 
