@@ -38,7 +38,7 @@ To run locally, you need a JDK, Node, and some way of running PostgreSQL.
 To install Java on a Mac:
 ```sh
 brew tap adoptopenjdk/openjdk
-brew install --cask adoptopenjdk11
+brew install --cask adoptopenjdk17
 brew install gradle
 ```
 
@@ -46,8 +46,8 @@ To install Java on Linux, install with [jabba](https://github.com/shyiko/jabba),
 
 ```sh
 curl -sL https://github.com/shyiko/jabba/raw/master/install.sh | bash && . ~/.jabba/jabba.sh
-jabba install adopt@1.11-0
-jabba use adopt@1.11-0
+jabba install zulu@1.17.0-0
+jabba use zulu@1.17.0-0
 ```
 Note you can also install with jabba on Mac.
 
