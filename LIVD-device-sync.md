@@ -44,3 +44,6 @@ This page provides a walkthrough and tips on how to run a LIVD device sync in pr
       --header 'Authorization: Bearer yourToken'
      ```
    - Or use an API testing tool of your choice
+
+5. If a new specimen type was created during the sync (tip: check the table in Metabase for any newly created specimen types), notify the ReportStream team in the #shared-simple-report-universal-pipeline channel, providing them the name and code of the new specimen type.
+   - Example message: "Hello ReportStream folks! SimpleReport is now supporting a new specimen type `Plasma specimen` with type code `119361006` for our results."
