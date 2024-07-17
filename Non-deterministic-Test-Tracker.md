@@ -13,3 +13,6 @@ A log of flaky tests are kept [here](https://docs.google.com/spreadsheets/d/1jfv
 ## Reproducing
 - Java, use [Intellij's repeat until failure](https://www.jetbrains.com/help/idea/run-debug-configuration-junit.html#tests) can help make it troubleshoot
 - Javascript, use [jest's test.each()](https://stackoverflow.com/a/75979095) to repeat the test many times.
+
+## E2E Tests
+Periodically our Cypress test user gets locked out and CI runs will fail in bulk with a 401 Unauthorized error. We suspect something is wrong with the way we're programmatically generating our MFA logins during e2e runs but can't be bothered to fix it. In those cases, go into Okta and unlock that user (ask an engineer for the account details) and rerun the test.
