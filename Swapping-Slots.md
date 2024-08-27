@@ -22,4 +22,8 @@ This process has been automated using our GitHub actions. To perform a slot swap
 - [Dev slot swap workflow](https://github.com/CDCgov/prime-simplereport/actions/workflows/slotSwapDevAPI.yml)
 
 
+# This GitHub action resolves the following error message:
+
+![Screenshot 2024-08-27 at 14 45 17](https://github.com/user-attachments/assets/2d58e4e5-a696-45c4-8ad6-d5cdbe7d6aef)
+
 If this job fails or you need additional information, consult [Microsoft's official documentation](https://learn.microsoft.com/en-us/azure/app-service/deploy-staging-slots#swap-two-slots).
