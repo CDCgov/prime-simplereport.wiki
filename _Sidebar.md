@@ -1,21 +1,25 @@
-# Local Development
-* [Getting Started](https://github.com/CDCgov/prime-simplereport/wiki/Getting-Started)
+# Local development
+## Onboarding/offboarding
+* [[Adding a Developer]]
+* [[Getting Started]]
+* [[Removing a developer]]
+## Setup
 * [[Setup] Docker and docker compose development](https://github.com/CDCgov/prime-simplereport/wiki/Docker-and-docker-compose-development)
 * [[Setup] IntelliJ run configurations](https://github.com/CDCgov/prime-simplereport/wiki/IntelliJ-run-configurations)
 * [[Setup] Running DB outside of Docker (optional)](https://github.com/CDCgov/prime-simplereport/wiki/Running-DB-outside-of-Docker)
 * [[Setup] Running nginx locally (optional)](https://github.com/CDCgov/prime-simplereport/wiki/Running-nginx-locally)
 * [[Setup] Running outside of docker](https://github.com/CDCgov/prime-simplereport/wiki/Running-outside-of-docker)
+## How to
 * [[Accessing and testing weird parts of the app on local dev]]
+* [[Accessing patient experience in local dev]]
 * [[API Testing with Insomnia]]
 * [[Cypress]]
 * [[Database maintenance]]
-* [[Database anonymization]]
 * [[MailHog]]
 * [[Non-deterministic test tracker]]
 * [[Running tests]]
 * [[SendGrid]]
 * [[Setting up okta]]
-* [[SimpleReport Style Guide]]
 * [[Sonar]]
 * [[Spring Profile Management]]
 * [[Storybook and Chromatic]]
@@ -24,6 +28,10 @@
 * [[Wiremock]] 
 * [[CSV Uploader]]
 * [[Slack notifications for support escalations]]
+
+# Development process and standards
+* [[Code review and PR conventions]]
+* [[SimpleReport Style Guide]]
 
 # Oncall
 * [[Alert Response]] - When You Know What is Wrong
@@ -37,21 +45,14 @@
 * [[Releasing Changelog Locks]]
 * [[Muting Alerts]]
 
-# Environments/Azure
-* [[Creating a New Environment Within a Resource Group]]
-* [[How to Add and Use Environment Variables in Azure]]
-* [[Web Application Firewall (WAF) Troubleshooting and Maintenance]]
-* [[How to Review and Test Pull Requests with Terraform Changes]]
-
-# How It Works
-* [[Accessibility Auditing]]
+# Technical resources
 * [[Architectural Decision Records]]
 * [[Backend Stack Overview]]
+* [[Frontend Overview]]
 * [[Cloud Architecture]]
 * [[Cloud Environments]]
 * [[Database ERD]]
 * [[External IDs]]
-* [[Frontend Overview]]
 * [[GraphQL Flow]]
 * [[Hibernate Lazy fetching and nested models]]
 * [[Identity Verification (Experian)]]
@@ -63,11 +64,17 @@
 * [[Okta E2E Integration]]
 
 # How-To Guides
-* [[Adding a Developer]]
-* [[Code review and PR conventions]]
+## Environments/Azure
+* [[Creating a New Environment Within a Resource Group]]
+* [[How to Add and Use Environment Variables in Azure]]
+* [[Web Application Firewall (WAF) Troubleshooting and Maintenance]]
+* [[How to Review and Test Pull Requests with Terraform Changes]]
+## Misc
+* [[Accessibility Auditing]]
 * [[Deploy]]
-* [[Getting Started]]
 * [[LIVD device sync]]
-* [[Removing a developer]]
 * [[Update Touchpoints]]
 * [[How to Review and Test Pull Requests]]
+
+# ?
+* [[Database anonymization]]
