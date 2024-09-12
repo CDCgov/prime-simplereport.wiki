@@ -1,9 +1,6 @@
 # Local development
-## Onboarding/offboarding
-* [[Adding a Developer]]
-* [[Getting Started]]
-* [[Removing a developer]]
 ## Setup
+* [[Getting Started]]
 * [[Setup] Docker and docker compose development](https://github.com/CDCgov/prime-simplereport/wiki/Docker-and-docker-compose-development)
 * [[Setup] IntelliJ run configurations](https://github.com/CDCgov/prime-simplereport/wiki/IntelliJ-run-configurations)
 * [[Setup] Running DB outside of Docker (optional)](https://github.com/CDCgov/prime-simplereport/wiki/Running-DB-outside-of-Docker)
@@ -35,6 +32,8 @@
 * [[SimpleReport Style Guide]]
 * [[How to Review and Test Pull Requests for Dependabot]]
 * [[How to Review and Test Pull Requests with Terraform Changes]]
+* [[Adding a Developer]]
+* [[Removing a developer]]
 
 # Oncall
 * [[Alert Response]] - When You Know What is Wrong
