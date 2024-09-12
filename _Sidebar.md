@@ -14,6 +14,7 @@
 * [[Accessing patient experience in local dev]]
 * [[API Testing with Insomnia]]
 * [[Cypress]]
+* [[How to run e2e locally for development]]
 * [[Database maintenance]]
 * [[MailHog]]
 * [[Non-deterministic test tracker]]
@@ -32,6 +33,8 @@
 # Development process and standards
 * [[Code review and PR conventions]]
 * [[SimpleReport Style Guide]]
+* [[How to Review and Test Pull Requests for Dependabot]]
+* [[How to Review and Test Pull Requests with Terraform Changes]]
 
 # Oncall
 * [[Alert Response]] - When You Know What is Wrong
