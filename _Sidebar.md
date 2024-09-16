@@ -19,13 +19,11 @@
 * [[SendGrid]]
 * [[Setting up okta]]
 * [[Sonar]]
-* [[Spring Profile Management]]
 * [[Storybook and Chromatic]]
 * [[Twilio]]
 * [[User roles]]
 * [[Wiremock]] 
 * [[CSV Uploader]]
-* [[Slack notifications for support escalations]]
 * [[Log local DB queries]]
 
 # Development process and standards
@@ -62,6 +60,8 @@
 * [[GraphQL Flow]]
 * [[Hibernate Lazy fetching and nested models]]
 * [[Identity Verification (Experian)]]
+* [[Spring Profile Management]]
+* [[SR Result bulk uploader device validation logic]]
 * [[Test Metadata and how we store it]]
 * [[TestOrder vs TestEvent]]
 * [[ReportStream Integration]]
@@ -70,6 +70,7 @@
 * [[FHIR Conversions]]
 * [[Okta E2E Integration]]
 * [[Deploy Application Action]]
+* [[Slack notifications for support escalations]]
 
 # How-to guides
 ## Environments/Azure
@@ -83,6 +84,8 @@
 * [[Update Touchpoints]]
 * [[Database investigation tools]]
 * [[Postman Collection to Create Bulk Data]]
+* [[Seeding New Envs with SpecimenType and DeviceTypes]]
+* [[Update Github Slack user map]]
 
 # ?
 * [[Database anonymization]]
