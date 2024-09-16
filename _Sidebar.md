@@ -12,9 +12,9 @@
 * [[API Testing with Insomnia]]
 * [[Cypress]]
 * [[How to run e2e locally for development]]
+* [[E2E tests]]
 * [[Database maintenance]]
 * [[MailHog]]
-* [[Non-deterministic test tracker]]
 * [[Running tests]]
 * [[SendGrid]]
 * [[Setting up okta]]
@@ -26,18 +26,22 @@
 * [[Wiremock]] 
 * [[CSV Uploader]]
 * [[Slack notifications for support escalations]]
+* [[Log local DB queries]]
 
 # Development process and standards
 * [[Code review and PR conventions]]
 * [[SimpleReport Style Guide]]
 * [[How to Review and Test Pull Requests for Dependabot]]
 * [[How to Review and Test Pull Requests with Terraform Changes]]
+* [[SimpleReport Deployment Process]]
 * [[Adding a Developer]]
 * [[Removing a developer]]
+* [[Non-deterministic test tracker]]
 
 # Oncall
 * [[Alert Response]] - When You Know What is Wrong
 * [[What to Do When You Have No Idea What is Wrong]]
+* [[Main Branch Status]]
 * [[Maintenance Mode]]
 * [[Swapping Slots]]
 * [[Monitoring]]
@@ -63,9 +67,11 @@
 * [[ReportStream Integration]]
 * [[Feature Flag Setup]]
 * [[FHIR Resources]]
+* [[FHIR Conversions]]
 * [[Okta E2E Integration]]
+* [[Deploy Application Action]]
 
-# How-To Guides
+# How-to guides
 ## Environments/Azure
 * [[Creating a New Environment Within a Resource Group]]
 * [[How to Add and Use Environment Variables in Azure]]
@@ -73,10 +79,10 @@
 * [[How to Review and Test Pull Requests with Terraform Changes]]
 ## Misc
 * [[Accessibility Auditing]]
-* [[Deploy]]
 * [[LIVD device sync]]
 * [[Update Touchpoints]]
-* [[How to Review and Test Pull Requests]]
+* [[Database investigation tools]]
+* [[Postman Collection to Create Bulk Data]]
 
 # ?
 * [[Database anonymization]]
