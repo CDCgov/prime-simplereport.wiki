@@ -1,7 +1,46 @@
 ## Intro
-This page explains the various user roles and how to modify them
+This page explains the various user roles and how to modify them.
 
-## User Roles
+## User roles: functional perspective
+These are the way roles are described from a functional perspective. Non-technical folks, including support, use the following names and descriptions when talking about user roles.
+
+* Global Admin (Global Scope)
+  * Authenticated account via Okta
+  * Also sometimes called support admin
+  * Access to support admin page and ability to use all tools on that page
+    * Can assume org admin permissions at any org using tenant data access feature
+    * Able to add/edit devices
+    * Update org ID verification flag for new orgs (done after verifying identity)
+    * User/patient/admin management
+  * Granted only to SimpleReport and support team members
+  * This role is not described in user-facing documentation or made visible on the app because it's not relevant to them
+* Org Admin (Organization Scope)
+  * Authenticated account via Okta
+  * To SimpleReport users, this role is just called Admin
+  * Has all permissions of standard user with all facility access, plus any others listed here
+  * Can see the dashboard view
+  * Can update org information
+  * Can manage individual facilities, inc devices and ordering provider info
+  * Can manage users in that org
+* Standard User (Facility Staff Member)
+  * Authenticated account via Okta
+  * Has all permissions of entry-only user, plus any others listed here
+  * Can view Results page and filter results by facilities they have access to
+    * Can manage results they can view (send to patient, print, correct)
+  * Can upload results via bulk upload tool
+  * Can add/edit patients
+  * Permission is granted on a facility basis, or user can be given all-facility access to be able to perform actions for patients in all facilities in the org
+* Entry-only user (Facility Staff Member)
+  * Authenticated account via Okta
+  * Can see the Conduct tests page and test cards
+  * Can add test cards by searching for a patient on the Conduct tests page
+  * Permission is granted on a facility basis, or user can be given all-facility access to be able to perform actions for patients in all facilities in the org
+* Patient - for accessing Patient Experience Pages (PXP)
+  * Does not have an account, authenticated by verifying DOB when accessed via a unique URL (and link is only sent to patient contact info on file)
+  * Not managed by org admins, granted to any patient who authenticates
+  * View-only of individual test result record for that person
+
+## User roles: technical perspective
 The available user role types are `ADMIN`, `USER`, `ENTRY_ONLY`, `ALL_FACILITIES`, `TEST_RESULT_UPLOAD_USER` and `NO_ACCESS`. You can check [`backend/src/main/java/gov/cdc/usds/simplereport/config/authorization/OrganizationRole.java`](https://github.com/CDCgov/prime-simplereport/blob/main/backend/src/main/java/gov/cdc/usds/simplereport/config/authorization/OrganizationRole.java) for a list of available roles
 
 - `ADMIN` - an organization admin with full access to their organization
