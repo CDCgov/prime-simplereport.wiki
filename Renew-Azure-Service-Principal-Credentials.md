@@ -23,7 +23,7 @@ The format for the `azure_credentials` secret is a json blob that includes the i
     `"clientId":  "******"`
 `}`
 
-The `terraform_arm_client_secret` only requires the clientSecret value in plaintext format.
+The `terraform_arm_client_secret` secret only requires the clientSecret value in plaintext format.
 
 
 For formatting, you can refer to the [Github Azure login](https://github.com/Azure/login#login-with-a-service-principal-secret) docs.
