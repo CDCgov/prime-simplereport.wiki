@@ -48,7 +48,7 @@ The available user role types are `ADMIN`, `USER`, `ENTRY_ONLY`, `ALL_FACILITIES
 - `ENTRY_ONLY` - a site user that only has access to the Conduct Test tab
 - `ALL_FACILITIES` - a site user that can access all facilities in their organization
 - `NO_ACCESS` - a member of an organization who has no permissions without possessing other roles. Every member of an org has this role, so it is used to list all users in an organization
-- `TEST_RESULT_UPLOAD_USER` - a member of the CSV Uploader pilot program, active as of 8/23/22. See more information about this role [here](https://github.com/CDCgov/prime-simplereport/wiki/CSV-Uploader/)
+- `TEST_RESULT_UPLOAD_USER` - a deprecated role for members of the CSV Uploader pilot program, active as of 8/23/22. You should not see this role in the app but may see references to it in doc or in Okta
 
 These roles are controlled via Okta groups (in deployed environments and if you are running the app locally with Okta) or through the `application-local.yaml` file (if you are running the app locally without Okta)
 
